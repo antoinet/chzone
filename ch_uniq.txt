@@ -1257,6 +1257,7 @@
 100ans.ch.
 100anscatellani.ch.
 100ansetplus.ch.
+100aud1.ch.
 100bestbarkeeper.ch.
 100besthoteliers.ch.
 100bestseller.ch.
@@ -1605,7 +1606,6 @@
 108sys.ch.
 109-degres.ch.
 109.ch.
-10946.ch.
 1095.ch.
 1099.ch.
 10a.ch.
@@ -8079,6 +8079,7 @@
 2mrrw.ch.
 2ms.ch.
 2ms1203gva.ch.
+2msd.ch.
 2mservices.ch.
 2mt-holding.ch.
 2mt.ch.
@@ -8820,7 +8821,6 @@
 3-oceans.ch.
 3-offerten.ch.
 3-ok.ch.
-3-on-3-hockey.ch.
 3-p-korthals.ch.
 3-p-x.ch.
 3-p.ch.
@@ -12849,7 +12849,6 @@
 3x0.ch.
 3x1.ch.
 3x2.ch.
-3x3-hockey.ch.
 3x30.ch.
 3x3aarau.ch.
 3x3allschwil.ch.
@@ -14730,6 +14729,7 @@
 4lin.ch.
 4linden.ch.
 4line.ch.
+4linerdrachen.ch.
 4linguas.ch.
 4lingue.ch.
 4little.ch.
@@ -15541,7 +15541,6 @@
 4wheels-audio.ch.
 4wheels-on-line.ch.
 4wheels.ch.
-4wheels4life.ch.
 4wheelsonline.ch.
 4wicki.ch.
 4wicks.ch.
@@ -15892,7 +15891,6 @@
 500wantsyou.ch.
 500web.ch.
 500womenscientistsfribourgbern.ch.
-501.ch.
 5010.ch.
 5012.ch.
 5013.ch.
@@ -18813,6 +18811,7 @@
 7linden-advisory.ch.
 7linden-capital.ch.
 7linden.ch.
+7lives.ch.
 7lodge.ch.
 7log-in.ch.
 7login.ch.
@@ -18852,6 +18851,7 @@
 7melons-bern.ch.
 7melons-casino.ch.
 7melons-casinoo.ch.
+7melons-ch.ch.
 7melons-test.ch.
 7melons.ch.
 7melonsaffiliates.ch.
@@ -20341,6 +20341,7 @@
 90phut.ch.
 90plan.ch.
 90plus.ch.
+90plus1.ch.
 90prozent.ch.
 90s-booking.ch.
 90s-megashow.ch.
@@ -22718,7 +22719,6 @@ a320-shop.ch.
 a320-sim.ch.
 a320-simulator.ch.
 a320.ch.
-a320challenge.ch.
 a320online.ch.
 a322.ch.
 a33-medien.ch.
@@ -23732,6 +23732,7 @@ aaliyahknight.ch.
 aalizzwell.ch.
 aalma.ch.
 aalmatten.ch.
+aalo.ch.
 aaloft.ch.
 aalpha.ch.
 aalr.ch.
@@ -24097,7 +24098,6 @@ aaraurohr.ch.
 aarausal.ch.
 aaraushiatsu.ch.
 aaraushop.ch.
-aaraushopping.ch.
 aarausingt.ch.
 aarausitzungszimmer.ch.
 aarauslaufshop.ch.
@@ -25464,7 +25464,6 @@ aaryan.ch.
 aas-aez.ch.
 aas-ag.ch.
 aas-architecture.ch.
-aas-career.ch.
 aas-consulting.ch.
 aas-consultrading.ch.
 aas-digital.ch.
@@ -29017,6 +29016,7 @@ abgabenrecht-rechtsanwalt.ch.
 abgabenterror.ch.
 abgabepartner.ch.
 abgaberecht.ch.
+abgabereif.ch.
 abgabereinigung-in-bern.ch.
 abgabereinigung-in-biel.ch.
 abgabereinigung-in-burgdorf.ch.
@@ -31589,8 +31589,6 @@ abseiz.ch.
 absen.ch.
 absence.ch.
 absences.ch.
-absencescan.ch.
-absencescanner.ch.
 absender.ch.
 absenkkeil.ch.
 absenkkeile.ch.
@@ -35961,6 +35959,7 @@ achatplus.ch.
 achatpme.ch.
 achatpublicdurable.ch.
 achatrepriseauto.ch.
+achats-automobiles-r-k.ch.
 achats-immobiliers.ch.
 achats-pair.ch.
 achats-rembourses.ch.
@@ -36833,6 +36832,7 @@ ackbank.ch.
 ackbru.ch.
 ackck.ch.
 ackcs.ch.
+ackdev.ch.
 ackdialbertocrugnola.ch.
 ackee.ch.
 ackehrsatz.ch.
@@ -37022,6 +37022,7 @@ ackinvest.ch.
 ackis.ch.
 ackisays.ch.
 ackisreisen.ch.
+acklab.ch.
 ackle-gartenbau.ch.
 ackle-gmbh.ch.
 ackle-immoservice.ch.
@@ -37050,6 +37051,7 @@ ackpro.ch.
 ackr.ch.
 ackriens.ch.
 acksa.ch.
+ackstudio.ch.
 acktao.ch.
 acku.ch.
 ackua.ch.
@@ -37103,6 +37105,7 @@ aclasta-infos.ch.
 aclasta.ch.
 aclastainfos.ch.
 aclasurlai.ch.
+aclauditor.ch.
 aclavigliaradons.ch.
 aclb.ch.
 aclbasel-airport.ch.
@@ -38830,7 +38833,6 @@ actessud.ch.
 actest.ch.
 actesur.ch.
 actesy.ch.
-actetheatre.ch.
 actetorny.ch.
 acteur.ch.
 acteurdesavie.ch.
@@ -38946,7 +38948,6 @@ actikids.ch.
 actil.ch.
 actilampe.ch.
 actilens.ch.
-actilife-nutrition.ch.
 actilife.ch.
 actilink.ch.
 actilog.ch.
@@ -39452,6 +39453,7 @@ active-coaching.ch.
 active-color.ch.
 active-construction.ch.
 active-consulting.ch.
+active-crush.ch.
 active-cyber-program.ch.
 active-days.ch.
 active-dogs.ch.
@@ -39633,8 +39635,6 @@ activefishing.ch.
 activefit.ch.
 activefitness.ch.
 activeflow.ch.
-activefood.ch.
-activefoods.ch.
 activeforanimals.ch.
 activefrench.ch.
 activefusion.ch.
@@ -40191,6 +40191,7 @@ actufiches.ch.
 actufinance.ch.
 actugeneve.ch.
 actuia.ch.
+actuimmo.ch.
 actukid.ch.
 actuluxpartner.ch.
 actum-digital.ch.
@@ -45643,6 +45644,7 @@ adolf-lundin.ch.
 adolf-meyer.ch.
 adolf-weber.ch.
 adolf.ch.
+adolfbitz.ch.
 adolfdietrich.ch.
 adolffrei.ch.
 adolfhitler.ch.
@@ -47718,7 +47720,6 @@ adultwork.ch.
 adumasa.ch.
 adumelin.ch.
 adumex.ch.
-adumo-fitness.ch.
 adumo.ch.
 aduna-cafm.ch.
 aduna-capoeira.ch.
@@ -48219,6 +48220,7 @@ adventjugend.ch.
 adventjugendevents.ch.
 adventlan.ch.
 adventli.ch.
+adventliebe.ch.
 advently.ch.
 adventmail.ch.
 adventman.ch.
@@ -48747,6 +48749,7 @@ advicum-finance.ch.
 advicum.ch.
 advidera.ch.
 advidia.ch.
+advie.ch.
 advieh.ch.
 adviesruimte.ch.
 adview.ch.
@@ -51427,7 +51430,6 @@ aentg.ch.
 aentlebuch.ch.
 aentlibuechair.ch.
 aentlibuecher-giele.ch.
-aentlibuecher-hueftgoud.ch.
 aentlistube.ch.
 aentschberghof.ch.
 aenutri.ch.
@@ -53946,6 +53948,7 @@ aevum-longevity.ch.
 aevum-vorsorgestiftung.ch.
 aevum.ch.
 aevumqr.ch.
+aevynx.ch.
 aew-ag.ch.
 aew-edm.ch.
 aew-energie.ch.
@@ -57337,6 +57340,7 @@ agence-performances.ch.
 agence-phi.ch.
 agence-phoenix.ch.
 agence-photographe.ch.
+agence-pic.ch.
 agence-polomarco.ch.
 agence-pont.ch.
 agence-poolp.ch.
@@ -60216,6 +60220,7 @@ agogische-ausbildung.ch.
 agogisinsos.ch.
 agoglittaumbau.ch.
 agogly.ch.
+agogo.ch.
 agogon.ch.
 agogsui.ch.
 agoimports.ch.
@@ -60560,7 +60565,6 @@ agraliviotrading.ch.
 agralytics.ch.
 agram.ch.
 agrama.ch.
-agramag.ch.
 agramarkt.ch.
 agramet.ch.
 agramgessatura.ch.
@@ -60912,6 +60916,7 @@ agri-productions.ch.
 agri-promo.ch.
 agri-protect.ch.
 agri-pv-schweiz.ch.
+agri-pv.ch.
 agri-qodo.ch.
 agri-romandie.ch.
 agri-run.ch.
@@ -63693,6 +63698,7 @@ ai-bot.ch.
 ai-bots.ch.
 ai-boutique.ch.
 ai-box.ch.
+ai-brain.ch.
 ai-brains.ch.
 ai-breakfast.ch.
 ai-brevet-federal.ch.
@@ -65219,7 +65225,6 @@ aicons.ch.
 aiconservices.ch.
 aiconsole.ch.
 aiconsult.ch.
-aiconsultancy.ch.
 aiconsultant.ch.
 aiconsultants.ch.
 aiconsulting.ch.
@@ -65251,7 +65256,6 @@ aicoworkers.ch.
 aicr.ch.
 aicr2018.ch.
 aicreate.ch.
-aicreation.ch.
 aicreative.ch.
 aicreativescout.ch.
 aicreator.ch.
@@ -65715,9 +65719,6 @@ aidetox.ch.
 aidev-eau.ch.
 aidev.ch.
 aidevalerie.ch.
-aideveloper.ch.
-aidevelopers.ch.
-aidevelopment.ch.
 aidevia.ch.
 aidevita.ch.
 aidevops.ch.
@@ -66756,7 +66757,6 @@ ailathoma.ch.
 ailaun.ch.
 ailaunchpad.ch.
 ailautohandel.ch.
-ailaw.ch.
 ailawohl.ch.
 ailawyer.ch.
 ailawyers.ch.
@@ -66789,7 +66789,6 @@ aileena.ch.
 aileenlongevity.ch.
 aileenmazenauer.ch.
 aileenstudio.ch.
-ailegal.ch.
 ailegalexpert.ch.
 ailegis.ch.
 ailegna.ch.
@@ -66865,7 +66864,6 @@ ailo-verein.ch.
 ailo.ch.
 ailoc.ch.
 ailogic.ch.
-ailogo.ch.
 ailogus.ch.
 ailoop.ch.
 ailora.ch.
@@ -67155,7 +67153,6 @@ aimo-sensing.ch.
 aimo.ch.
 aimobile.ch.
 aimockups.ch.
-aimodel.ch.
 aimodels.ch.
 aimodelsagency.ch.
 aimoga.ch.
@@ -68514,7 +68511,6 @@ airechtsanwalt.ch.
 airechtschweiz.ch.
 airecotech-swiss.ch.
 airecruiting.ch.
-airecruitment.ch.
 airedados.ch.
 airedale-basel.ch.
 airedale-bern.ch.
@@ -70033,7 +70029,6 @@ aiseo.ch.
 aiseoagentur.ch.
 aisepe.ch.
 aiser.ch.
-aiserver.ch.
 aiservice.ch.
 aiservices.ch.
 aisetup.ch.
@@ -70430,6 +70425,7 @@ aiumsetzer.ch.
 aiun-thaimassage.ch.
 aiuniverse.ch.
 aiuno.ch.
+aiup.ch.
 aiuris.ch.
 aiurveda.ch.
 aius.ch.
@@ -70556,7 +70552,6 @@ aiviatics.ch.
 aivideo.ch.
 aivideogenie.ch.
 aivideolabs.ch.
-aivideos.ch.
 aivie-marketing.ch.
 aivie.ch.
 aiviemarketing.ch.
@@ -72373,8 +72368,11 @@ akib.ch.
 akiba-z.ch.
 akiba.ch.
 akiba123.ch.
+akibacards.ch.
 akibadeals.ch.
+akibagames.ch.
 akibaprod.ch.
+akibastore.ch.
 akibawin.ch.
 akicita.ch.
 akicom.ch.
@@ -75888,7 +75886,6 @@ alaistudio.ch.
 alaix.ch.
 alaj-bau.ch.
 alaj-gips.ch.
-alaj-gmbh.ch.
 alajarmend.ch.
 alajcleanservices.ch.
 alajonquille.ch.
@@ -80882,6 +80879,7 @@ alexanderschreyer.ch.
 alexanderschroeter.ch.
 alexanderschuetz.ch.
 alexanderseiler.ch.
+alexanderson.ch.
 alexandersport.ch.
 alexanderstoeckl.ch.
 alexanderstohr.ch.
@@ -81310,6 +81308,7 @@ alexandredevaud.ch.
 alexandredunand.ch.
 alexandrefarine.ch.
 alexandrefavre.ch.
+alexandrefavrecuisine.ch.
 alexandreferreira.ch.
 alexandregabriel.ch.
 alexandregaida.ch.
@@ -82981,6 +82980,7 @@ algomind.ch.
 algona.ch.
 algonag.ch.
 algonaute.ch.
+algonavi.ch.
 algonet.ch.
 algonetic.ch.
 algonext.ch.
@@ -83672,7 +83672,6 @@ alig-kunst.ch.
 alig.ch.
 aligaga.ch.
 aligante.ch.
-aligate-shop.ch.
 aligator.ch.
 aligdaniela.ch.
 aligea.ch.
@@ -84742,6 +84741,7 @@ alixpeeters.ch.
 alixr.ch.
 alixraconte.ch.
 alixspeed.ch.
+alixtransfers.ch.
 alixtranslation.ch.
 alixwatkins.ch.
 alixyz.ch.
@@ -85451,7 +85451,6 @@ all-sports-one.ch.
 all-star.ch.
 all-stars-discount.ch.
 all-stars-essentials.ch.
-all-stars-fitness.ch.
 all-stars-nutrition.ch.
 all-stars-products.ch.
 all-stickerei.ch.
@@ -88684,6 +88683,7 @@ alllithium.ch.
 alllive.ch.
 allm.ch.
 allma.ch.
+allmach.ch.
 allmacher.ch.
 allmaend.ch.
 allmaendcode.ch.
@@ -89682,7 +89682,6 @@ allssa.ch.
 allstage.ch.
 allstar-casino.ch.
 allstar-fechtshop.ch.
-allstar-nutrition.ch.
 allstar.ch.
 allstar1.ch.
 allstarbasketballcamp.ch.
@@ -90442,7 +90441,6 @@ alma-energie.ch.
 alma-exclusive.ch.
 alma-experience.ch.
 alma-famille.ch.
-alma-fleurs-sion.ch.
 alma-food.ch.
 alma-gastroteca.ch.
 alma-geneve.ch.
@@ -90450,6 +90448,7 @@ alma-gestion.ch.
 alma-horizon.ch.
 alma-hotel.ch.
 alma-hypnose.ch.
+alma-hypnosepraxis.ch.
 alma-immobilien.ch.
 alma-impact.ch.
 alma-interiors.ch.
@@ -91131,6 +91130,7 @@ alni.ch.
 alniba.ch.
 alnibo.ch.
 alnier.ch.
+alnilam-studio.ch.
 alnilam.ch.
 alnimo.ch.
 alnis.ch.
@@ -91625,7 +91625,6 @@ alomarstudio.ch.
 alombre.ch.
 alombredelamontagne.ch.
 alombredunolivier.ch.
-alombredyggdrasil.ch.
 alomed.ch.
 alomet.ch.
 alomoves.ch.
@@ -92350,6 +92349,7 @@ alpakaweidli.ch.
 alpakawolle.ch.
 alpakawollshop.ch.
 alpakayoga.ch.
+alpakazone.ch.
 alpakazucht-jud.ch.
 alpakazucht.ch.
 alpakazuerich.ch.
@@ -93908,6 +93908,7 @@ alpenscope.ch.
 alpenscreen.ch.
 alpensecure.ch.
 alpenseed.ch.
+alpenseele.ch.
 alpenseer.ch.
 alpensegler-thun.ch.
 alpenseife.ch.
@@ -95774,7 +95775,6 @@ alpholding.ch.
 alpholz.ch.
 alpholzgarten.ch.
 alphom.ch.
-alphome.ch.
 alphomega.ch.
 alphomegadevices.ch.
 alphomegaengines.ch.
@@ -98813,7 +98813,6 @@ alpschweiz.ch.
 alpscigar.ch.
 alpscleaning.ch.
 alpscoffee.ch.
-alpscon-ai.ch.
 alpscon-ki.ch.
 alpscon.ch.
 alpscontainer.ch.
@@ -98856,6 +98855,7 @@ alpsfiber.ch.
 alpsfishingtour.ch.
 alpsflow.ch.
 alpsfreeride.ch.
+alpsgames.ch.
 alpsgenai.ch.
 alpsglider.ch.
 alpsgrc.ch.
@@ -104215,6 +104215,7 @@ alvetern.ch.
 alvetherapy.ch.
 alvetica.ch.
 alvetis.ch.
+alveto74.ch.
 alvetrin.ch.
 alvetris-broker.ch.
 alvetris-group.ch.
@@ -104441,7 +104442,6 @@ alwaysbeautiful.ch.
 alwaysbefit.ch.
 alwaysbhuman.ch.
 alwaysbhutan.ch.
-alwayscampingfeeling.ch.
 alwayscasa.ch.
 alwayscat.ch.
 alwayscinema.ch.
@@ -104954,6 +104954,7 @@ am-events.ch.
 am-expertentalk.ch.
 am-expo.ch.
 am-fahrschule.ch.
+am-fahrzeuge.ch.
 am-fahrzeugzentrum.ch.
 am-fenster.ch.
 am-fernandez.ch.
@@ -107876,6 +107877,7 @@ ambossrampe.ch.
 ambosstoys.ch.
 ambossundsteigbuegel.ch.
 ambossundsteigbugel.ch.
+ambossweb.ch.
 ambotec.ch.
 ambotraining.ch.
 ambox.ch.
@@ -108900,6 +108902,7 @@ ameliestievenart.ch.
 ameliestrobino.ch.
 ameliethurnheer.ch.
 amelievalentine.ch.
+amelieviret.ch.
 ameliewyss.ch.
 amelieyoga.ch.
 ameliezoe.ch.
@@ -110346,7 +110349,6 @@ amina-sakib.ch.
 amina-treuhand.ch.
 amina.ch.
 aminabank.ch.
-aminabeauty.ch.
 aminacards.ch.
 aminacharging.ch.
 aminachaudri.ch.
@@ -110536,7 +110538,6 @@ amirobeauty.ch.
 amirofastfoodpizzeria.ch.
 amirrastyetfilles-news.ch.
 amirrastyetfilles.ch.
-amirtakeles.ch.
 amirtam.ch.
 amirtham-zh.ch.
 amirtham.ch.
@@ -110912,7 +110913,6 @@ amlatlas.ch.
 amlavit.ch.
 amlbot.ch.
 amlchat.ch.
-amlcomp.ch.
 amlconsulting.ch.
 amlcreation.ch.
 amleben.ch.
@@ -114762,6 +114762,7 @@ anania-ton.ch.
 anania.ch.
 ananiadis.ch.
 ananina.ch.
+ananke.ch.
 ananki.ch.
 ananne.ch.
 anannegroup.ch.
@@ -115498,6 +115499,7 @@ and-now.ch.
 and-one.ch.
 and-or.ch.
 and-people.ch.
+and-rea.ch.
 and-reas.ch.
 and-renovation.ch.
 and-s.ch.
@@ -120562,7 +120564,6 @@ angebotsplanung.ch.
 angebotsplattform.ch.
 angebotsprofi.ch.
 angebotsverfahren.ch.
-angebracht.ch.
 angebunden.ch.
 angecreations.ch.
 angedacht.ch.
@@ -121756,6 +121757,7 @@ angewandter-schamanismus.ch.
 angewandtes-coaching.ch.
 angewandtes-fengshui.ch.
 angewandtes-mentaltraining.ch.
+angeweb.ch.
 angezogen-wolhusen.ch.
 angezogen.ch.
 anggetlin.ch.
@@ -122113,7 +122115,6 @@ angolodelgusto.ch.
 angolodellaluce.ch.
 angolodelvino.ch.
 angolodianubi.ch.
-angolodiros.ch.
 angoloditalia.ch.
 angoloergo-ergoterapia.ch.
 angoloergo.ch.
@@ -122580,7 +122581,6 @@ anicha.ch.
 anichablais.ch.
 anicheck.ch.
 anicheck24.ch.
-anichews.ch.
 anichi.ch.
 anichibum.ch.
 anicia-albisser.ch.
@@ -122849,7 +122849,6 @@ anima.ch.
 animaalpina.ch.
 animaastralis.ch.
 animabasel.ch.
-animabee.ch.
 animabiriki.ch.
 animabrick-werk.ch.
 animabrick.ch.
@@ -123696,6 +123695,7 @@ animeunity.ch.
 animeverse-basel.ch.
 animeverse.ch.
 animevillage.ch.
+animewat.ch.
 animeweb.ch.
 animeworld.ch.
 animex-consulting.ch.
@@ -125968,6 +125968,7 @@ annakiderlen.ch.
 annakin.ch.
 annakleger.ch.
 annakleider.ch.
+annaknaub.ch.
 annakoellreuter.ch.
 annakogon.ch.
 annakonda.ch.
@@ -130156,6 +130157,7 @@ antima.ch.
 antimateria.ch.
 antimatter.ch.
 antime.ch.
+antimeeting.ch.
 antimer.ch.
 antimicrobial-stewardship.ch.
 antimicrobial.ch.
@@ -133405,6 +133407,7 @@ ap-cookies.ch.
 ap-cosmetics.ch.
 ap-creations.ch.
 ap-creative-solutions.ch.
+ap-design-metall.ch.
 ap-design-studio.ch.
 ap-design.ch.
 ap-development.ch.
@@ -133578,6 +133581,7 @@ apaarchery.ch.
 apaarchitectes.ch.
 apaas.ch.
 apab.ch.
+apabo.ch.
 apac-jardins.ch.
 apac-suisse.ch.
 apac-tax.ch.
@@ -137241,7 +137245,6 @@ apotheken.ch.
 apotheken24.ch.
 apothekenagent.ch.
 apothekenamavita.ch.
-apothekenartikel.ch.
 apothekenarzt.ch.
 apothekenbau.ch.
 apothekenbedarf.ch.
@@ -137440,6 +137443,7 @@ apova.ch.
 apovault.ch.
 apovea.ch.
 apoveda.ch.
+apoveo.ch.
 apoverglei.ch.
 apovertreter.ch.
 apovertretung.ch.
@@ -143339,6 +143343,7 @@ aragon-service-center.ch.
 aragon-tu.ch.
 aragon.ch.
 aragona.ch.
+aragonconstrutora-business.ch.
 aragoncorp.ch.
 aragone.ch.
 aragonespartner.ch.
@@ -145539,6 +145544,7 @@ arcaer.ch.
 arcaesterni.ch.
 arcafe.ch.
 arcaffe.ch.
+arcafida.ch.
 arcafides.ch.
 arcafrica.ch.
 arcafterwork.ch.
@@ -153530,6 +153536,7 @@ armutsprogramm.ch.
 armutsrat.ch.
 armutszeugnis.ch.
 armuz.ch.
+armuzedi.ch.
 armuzz.ch.
 armuzzi-porlanco.ch.
 armuzzi.ch.
@@ -153787,6 +153794,7 @@ arnet-flachdach.ch.
 arnet-hairdesign.ch.
 arnet-lipp.ch.
 arnet-mail.ch.
+arnet-schuhmacherei.ch.
 arnet-transporte.ch.
 arnet-treuhand.ch.
 arnet-und-siegenthaler.ch.
@@ -158453,6 +158461,7 @@ arte.ch.
 arte2000.ch.
 arte24.ch.
 arte42.ch.
+artea-colores.ch.
 artea-messer.ch.
 artea.ch.
 arteadamo.ch.
@@ -158821,7 +158830,6 @@ artelumo.ch.
 arteluna.ch.
 artelure.ch.
 artelusa.ch.
-artelusso.ch.
 artelux.ch.
 arteluzzi.ch.
 artelya.ch.
@@ -162515,6 +162523,7 @@ artstudio-winconcept.ch.
 artstudio.ch.
 artstudio9.ch.
 artstudioalara.ch.
+artstudiooesch.ch.
 artstudioreiden.ch.
 artstuebli.ch.
 artstuff.ch.
@@ -164547,7 +164556,6 @@ as-chevalley.ch.
 as-clean.ch.
 as-coach.ch.
 as-coaching.ch.
-as-code.ch.
 as-coin.ch.
 as-communication.ch.
 as-compago.ch.
@@ -165088,7 +165096,6 @@ asag-sa.ch.
 asag-sense.ch.
 asag.ch.
 asagate.ch.
-asagbau.ch.
 asage-femme.ch.
 asage.ch.
 asagefemme.ch.
@@ -165532,6 +165539,7 @@ asbestsanierung-deutschschweiz.ch.
 asbestsanierung-schneider.ch.
 asbestsanierung-schweiz.ch.
 asbestsanierung-solothurn.ch.
+asbestsanierung-stgallen.ch.
 asbestsanierung-thurgau.ch.
 asbestsanierung-zuerich.ch.
 asbestsanierung-zug.ch.
@@ -166990,7 +166998,6 @@ ashkantra.ch.
 ashketchup.ch.
 ashla.ch.
 ashlandhillsfarm.ch.
-ashlandhillsfarms.ch.
 ashlar-vellum.ch.
 ashlar.ch.
 ashlee.ch.
@@ -167634,6 +167641,7 @@ asics-kayano.ch.
 asics-running.ch.
 asics-shop.ch.
 asics.ch.
+asicsshoes.ch.
 asicsshop.ch.
 asid.ch.
 asidag.ch.
@@ -169621,9 +169629,7 @@ assemblage.ch.
 assemblage01.ch.
 assemblage2028.ch.
 assemblagepc.ch.
-assemblagepcgeneve.ch.
 assemblages.ch.
-assemblagetour.ch.
 assemblagevinfromage.ch.
 assemblagezuerich.ch.
 assemble.ch.
@@ -169818,6 +169824,8 @@ asset-tracking.ch.
 asset-valuation.ch.
 asset.ch.
 asseta-group.ch.
+asseta-steuern.ch.
+asseta-treuhand.ch.
 asseta.ch.
 assetagent.ch.
 assetallocation.ch.
@@ -170500,6 +170508,7 @@ assitools.ch.
 assiva.ch.
 assive.ch.
 assiway.ch.
+assiwerk.ch.
 assiya.ch.
 assja.ch.
 asskicker.ch.
@@ -171732,7 +171741,6 @@ assurancefribourg.ch.
 assurancegeneve.ch.
 assurancegroup.ch.
 assurancehabitation.ch.
-assuranceia.ch.
 assuranceimmobiliere.ch.
 assuranceimmobilierebernois.ch.
 assuranceinfo.ch.
@@ -175049,6 +175057,7 @@ atecarfree.ch.
 atech-consulting.ch.
 atech-jardin.ch.
 atech-sas.ch.
+atech-sh.ch.
 atech-solutions.ch.
 atech.ch.
 atechgarage.ch.
@@ -176441,7 +176450,6 @@ atelier-otta.ch.
 atelier-oui.ch.
 atelier-outlet.ch.
 atelier-oz-creations.ch.
-atelier-p.ch.
 atelier-pamuk.ch.
 atelier-papaya.ch.
 atelier-papillon.ch.
@@ -177185,6 +177193,7 @@ atelier73point9.ch.
 atelier74.ch.
 atelier75.ch.
 atelier76.ch.
+atelier77.ch.
 atelier78.ch.
 atelier7id.ch.
 atelier8-modellbau.ch.
@@ -177401,6 +177410,7 @@ atelierbau.ch.
 atelierbauart.ch.
 atelierbaumann.ch.
 atelierbaumgartner.ch.
+atelierbauxite.ch.
 atelierbaxo.ch.
 atelierbb.ch.
 atelierbc.ch.
@@ -177963,7 +177973,6 @@ atelierdusando.ch.
 atelierdusaphirbleu.ch.
 atelierduseo.ch.
 atelierdusite.ch.
-atelierduskivaquin.ch.
 atelierdusouffle.ch.
 atelierdusourcil.ch.
 atelierdusourire.ch.
@@ -178796,6 +178805,7 @@ ateliernazaribasel.ch.
 atelierneina.ch.
 atelierneka.ch.
 atelierneltempo.ch.
+ateliernero.ch.
 atelierneroli.ch.
 atelierneuhaus.ch.
 atelierneumarkt.ch.
@@ -180613,7 +180623,6 @@ atherton.ch.
 athertonfamily.ch.
 atheryon.ch.
 athesis.ch.
-athfri-training.ch.
 athg.ch.
 athikles.ch.
 athimex.ch.
@@ -181691,6 +181700,7 @@ atlasdesign.ch.
 atlasdesk.ch.
 atlasdesvents.ch.
 atlasdev.ch.
+atlasdigital.ch.
 atlasdistribution.ch.
 atlasdog.ch.
 atlasdulogement.ch.
@@ -186552,7 +186562,6 @@ audreywiller.ch.
 audreyworldnews.ch.
 audric.ch.
 audrin.ch.
-audrino-orologeria.ch.
 audrino.ch.
 audris.ch.
 audrischen.ch.
@@ -187596,6 +187605,7 @@ auftragsverarbeitung.ch.
 auftragsvergabe.ch.
 auftragsvermittler.ch.
 auftragsvermittlung.ch.
+auftragsverwaltung.ch.
 auftragswerk.ch.
 auftragverwaltung.ch.
 auftraz.ch.
@@ -191455,11 +191465,13 @@ aureliusgroup.ch.
 aureliusweber.ch.
 aurelix.ch.
 aureljeger.ch.
+aurelkoch.ch.
 aurella-systems.ch.
 aurella.ch.
 aurelle.ch.
 aurelleevents.ch.
 aurellerebelle.ch.
+aurellerings.ch.
 aurelleritual.ch.
 aurellhomme.ch.
 aurelmaerki.ch.
@@ -191654,6 +191666,7 @@ aurevogroup.ch.
 aurevoir.ch.
 aurevoirmydarling.ch.
 aurevomanagement.ch.
+aurevoncapital.ch.
 aurevonis.ch.
 aurevum.ch.
 aurex-cars.ch.
@@ -195167,6 +195180,7 @@ auto-ecole-monbaron.ch.
 auto-ecole-montreux.ch.
 auto-ecole-morges.ch.
 auto-ecole-myluc.ch.
+auto-ecole-neuchatel.ch.
 auto-ecole-nyon-gland.ch.
 auto-ecole-nyon.ch.
 auto-ecole-olivier.ch.
@@ -195183,6 +195197,7 @@ auto-ecole-saillon.ch.
 auto-ecole-sallaz.ch.
 auto-ecole-saxon.ch.
 auto-ecole-simplon.ch.
+auto-ecole-sion.ch.
 auto-ecole-start.ch.
 auto-ecole-terence.ch.
 auto-ecole-tissieres.ch.
@@ -195663,6 +195678,7 @@ auto-motivo.ch.
 auto-moto-bateau-ecole.ch.
 auto-moto-bilingue.ch.
 auto-moto-ecole-geneve.ch.
+auto-moto-ecole-martigny.ch.
 auto-moto-ecole-nyon.ch.
 auto-moto-ecole-ormeaux.ch.
 auto-moto-ecole-romont.ch.
@@ -197572,6 +197588,7 @@ autoecole4you.ch.
 autoecoleandrea.ch.
 autoecoleaurore.ch.
 autoecolebest.ch.
+autoecolebienne.ch.
 autoecolebroye.ch.
 autoecolebulle.ch.
 autoecolecarouge.ch.
@@ -200041,8 +200058,11 @@ automotobedarf.ch.
 automotoclubamici.ch.
 automotoclubgeneroso.ch.
 automotodistrict.ch.
+automotoecole-geneve.ch.
 automotoecole.ch.
+automotoecolebulle.ch.
 automotoecolefabrice.ch.
+automotoecolefribourg.ch.
 automotoecolegeneve.ch.
 automotoecoleormeaux.ch.
 automotoextreme.ch.
@@ -202638,6 +202658,7 @@ autuvia.ch.
 autvanced.ch.
 autvis.ch.
 autx.ch.
+auty.ch.
 auu.ch.
 auuldry.ch.
 auum.ch.
@@ -203722,6 +203743,7 @@ avant-propos.ch.
 avant-scene-espace-culturel.ch.
 avant-scene.ch.
 avant-treuhand.ch.
+avant-vente.ch.
 avant.ch.
 avanta-businesscenter.ch.
 avanta-immobilier.ch.
@@ -203930,6 +203952,7 @@ avantura.ch.
 avanture.ch.
 avanturum.ch.
 avantus.ch.
+avantvente.ch.
 avantwerk.ch.
 avany.ch.
 avanza-nachhilfe.ch.
@@ -207277,6 +207300,7 @@ avosar.ch.
 avosbagages.ch.
 avoscotes-fr.ch.
 avoscotes-vaud.ch.
+avoscotes.ch.
 avoslivres.ch.
 avosmarques.ch.
 avosmo.ch.
@@ -209943,6 +209967,7 @@ axis-analytics.ch.
 axis-architecture.ch.
 axis-aviation.ch.
 axis-boats.ch.
+axis-center.ch.
 axis-conseil.ch.
 axis-conseils.ch.
 axis-construction.ch.
@@ -209982,6 +210007,7 @@ axisbiopartners.ch.
 axisbits-software.ch.
 axisbits.ch.
 axisboats.ch.
+axiscenter.ch.
 axiscore.ch.
 axiscryptosystem.ch.
 axiscryptosystems.ch.
@@ -211586,7 +211612,6 @@ ayurvedazuerichsee.ch.
 ayurvedazurich.ch.
 ayurvedia.ch.
 ayurvedic-consultations.ch.
-ayurvedic-geneva.ch.
 ayurvedic-massage-zuerich.ch.
 ayurvedic.ch.
 ayurvedica.ch.
@@ -212041,6 +212066,7 @@ azapartments.ch.
 azapiko.ch.
 azapol.ch.
 azapp.ch.
+azapps.ch.
 azar-pey.ch.
 azara-esthetique-sante.ch.
 azara.ch.
@@ -212139,6 +212165,7 @@ azd.ch.
 azdaja.ch.
 azdc.ch.
 azdeco.ch.
+azdemarches.ch.
 azdental.ch.
 azdesign.ch.
 azdetailing.ch.
@@ -222238,7 +222265,6 @@ baernsicht.ch.
 baernsport.ch.
 baernsson.ch.
 baernstein.ch.
-baerntoday.ch.
 baerntreit.ch.
 baero-leuchten.ch.
 baero-lichttechnik.ch.
@@ -228790,8 +228816,10 @@ bananbun.ch.
 bananciaga.ch.
 banandthai.ch.
 banane.ch.
+bananeabricot.ch.
 bananebrot.ch.
 bananechips.ch.
+bananeetabricot.ch.
 bananen-kiste.ch.
 bananen-kisten.ch.
 bananen-salat.ch.
@@ -229371,6 +229399,7 @@ bandspot.ch.
 bandstadt.ch.
 bandstahl.ch.
 bandstiftung.ch.
+bandstil.ch.
 bandstrom.ch.
 bandti.ch.
 bandtreff.ch.
@@ -233661,6 +233690,7 @@ baristaprofi.ch.
 baristar.ch.
 baristaroastery.ch.
 baristaroesterei.ch.
+baristas.ch.
 baristaschule.ch.
 baristasdelamontagne.ch.
 baristashop.ch.
@@ -239893,7 +239923,6 @@ batterystreet.ch.
 batterytested.ch.
 batterytogrid.ch.
 batteryupgrade.ch.
-batteryxgrid.ch.
 batteur-conseil.ch.
 battex.ch.
 battexor.ch.
@@ -242323,6 +242352,7 @@ baugli.ch.
 baugpt.ch.
 baugrad.ch.
 baugrand-perruques.ch.
+baugraph.ch.
 baugrid.ch.
 baugroup.ch.
 baugrube.ch.
@@ -249907,7 +249937,6 @@ bd-trauerzeit.ch.
 bd-treuhand.ch.
 bd-tuning.ch.
 bd-ub.ch.
-bd-umbau.ch.
 bd-versicherungen.ch.
 bd-volailles.ch.
 bd-vore.ch.
@@ -253007,6 +253036,7 @@ beatrizesain.ch.
 beatrizgreuter.ch.
 beatrizia.ch.
 beatrizjewelry.ch.
+beatrizjewerly.ch.
 beatrizmorenofotografie.ch.
 beatro.ch.
 beatroder.ch.
@@ -256515,7 +256545,6 @@ beckumweltservice.ch.
 beckumweltserviceag.ch.
 beckundhofer.ch.
 beckustator.ch.
-beckventura.ch.
 beckvodebiber.ch.
 beckvonburg.ch.
 beckwealth.ch.
@@ -256816,6 +256845,7 @@ bedahidber.ch.
 bedakafi.ch.
 bedakoch.ch.
 bedakunz.ch.
+bedalengwiler.ch.
 bedamesu.ch.
 bedamnfit.ch.
 bedampfen.ch.
@@ -257669,7 +257699,6 @@ beekeeping.ch.
 beeken.ch.
 beekepper.ch.
 beekhuis.ch.
-beekids.ch.
 beekidz.ch.
 beekind.ch.
 beeking.ch.
@@ -259576,7 +259605,6 @@ behoerdenservice.ch.
 behoerdenspiegel.ch.
 behoerdentaetigkeit.ch.
 behoerdentransparenz.ch.
-behoerdenverhalten.ch.
 behoerdenverzeichnis.ch.
 behoerdenwahnsinn.ch.
 behoerdenweiterbildung.ch.
@@ -261068,6 +261096,7 @@ belfort-immobilien.ch.
 belfort.ch.
 belfortgarage.ch.
 belfotrains.ch.
+belfri.ch.
 belfrit.ch.
 belfuma.ch.
 belga-cafe.ch.
@@ -262653,7 +262682,6 @@ bellinzona-volley.ch.
 bellinzona.ch.
 bellinzona2023.ch.
 bellinzona24.ch.
-bellinzonabasket.ch.
 bellinzonabitcoin.ch.
 bellinzonablues.ch.
 bellinzonabooking.ch.
@@ -266174,6 +266202,7 @@ benschwenk.ch.
 benschwitzphotography.ch.
 benscloud.ch.
 benscookies.ch.
+benscrap.ch.
 benscuderia.ch.
 bensegal.ch.
 bensegger.ch.
@@ -270109,6 +270138,7 @@ bergspezialitaeten.ch.
 bergspezl.ch.
 bergspion.ch.
 bergspirit.ch.
+bergspitz-immo.ch.
 bergspitz.ch.
 bergspitze.ch.
 bergspitzmedia.ch.
@@ -276807,6 +276837,7 @@ bestatter-preisvergleich.ch.
 bestatter-preiswert.ch.
 bestatter-sargans.ch.
 bestatter-schweiz.ch.
+bestatter-software.ch.
 bestatter-solothurn.ch.
 bestatter-uri.ch.
 bestatter-wynental.ch.
@@ -277926,6 +277957,7 @@ bestickt.ch.
 bestickte-caps.ch.
 bestickte-textilien.ch.
 besticktecaps.ch.
+besticktes.ch.
 besticktundzugenaeht.ch.
 bestickung.ch.
 bestico.ch.
@@ -279461,7 +279493,6 @@ betise.ch.
 betises-louise-mode.ch.
 betises.ch.
 betista-casino.ch.
-betista.ch.
 betistaa.ch.
 betistacas.ch.
 betistacasino.ch.
@@ -280334,7 +280365,6 @@ betriebs-manager.ch.
 betriebs-psychologie.ch.
 betriebs-rechtsschutz.ch.
 betriebs-register.ch.
-betriebs-seelsorger.ch.
 betriebs-versicherung.ch.
 betriebs-versicherungen.ch.
 betriebsam.ch.
@@ -280486,7 +280516,6 @@ betriebssanitaeter.ch.
 betriebsschulung.ch.
 betriebsschutz.ch.
 betriebsseelsorge.ch.
-betriebsseelsorger.ch.
 betriebssicherheit.ch.
 betriebssicht.ch.
 betriebssoftware.ch.
@@ -284901,6 +284930,7 @@ beziehungsecho.ch.
 beziehungsecht.ch.
 beziehungsexpertin.ch.
 beziehungsfaehig.ch.
+beziehungsfaktor.ch.
 beziehungsfossilien.ch.
 beziehungsfragen.ch.
 beziehungsfragenkath.ch.
@@ -288503,7 +288533,6 @@ bibliothek-turgi.ch.
 bibliothek-uitikon.ch.
 bibliothek-urdorf.ch.
 bibliothek-uznach.ch.
-bibliothek-waldegg.ch.
 bibliothek-wallbach.ch.
 bibliothek-wattwil.ch.
 bibliothek-weesen.ch.
@@ -290503,7 +290532,6 @@ bierbaum-ubm.ch.
 bierbaum.ch.
 bierbaumer-solutions.ch.
 bierbaumpro.ch.
-bierbecher.ch.
 bierbegeisterung.ch.
 bierbeisser.ch.
 bierbeiz.ch.
@@ -295502,6 +295530,7 @@ bildlich-gesprochen.ch.
 bildlich.ch.
 bildlichgesprochen.ch.
 bildlichversprochen.ch.
+bildliposter.ch.
 bildlokal.ch.
 bildmacher.ch.
 bildmacherei.ch.
@@ -301228,7 +301257,6 @@ biohoflaedeli.ch.
 biohoflaeden.ch.
 biohoflehmann.ch.
 biohofliebewil.ch.
-biohoflinde.ch.
 biohoflussi.ch.
 biohofmaedertal.ch.
 biohofmarugg.ch.
@@ -301548,6 +301576,7 @@ biolegis.ch.
 bioleguma.ch.
 biolehrstellen.ch.
 biolektion.ch.
+bioleman.ch.
 biolemantis.ch.
 biolena.ch.
 bioleni.ch.
@@ -301990,9 +302019,7 @@ biomimetic-skincare.ch.
 biomimetic.ch.
 biomimeticacademy.ch.
 biomimeticdentistry.ch.
-biomimetics.ch.
 biomimeticskincare.ch.
-biomimetik.ch.
 biomimetique.ch.
 biomimicry.ch.
 biomimicryschweiz.ch.
@@ -304956,6 +304983,8 @@ bisch.ch.
 bischa.ch.
 bischag.ch.
 bischda.ch.
+bischdebi.ch.
+bischdebii.ch.
 bischdersicher.ch.
 bischdo.ch.
 bischdrbi.ch.
@@ -311546,6 +311575,7 @@ blankinterior.ch.
 blankl.ch.
 blankloeten.ch.
 blankmedia.ch.
+blankmind.ch.
 blankmusic.ch.
 blanknas.ch.
 blanko-scheck.ch.
@@ -314385,7 +314415,6 @@ blindentauglich.ch.
 blindentelefon.ch.
 blindenunion.ch.
 blindenverband.ch.
-blindenwelten.ch.
 blindenwerkstatt-sbsw.ch.
 blindenwerkstatt.ch.
 blindfest.ch.
@@ -314524,6 +314553,7 @@ blinknu.ch.
 blinkr.ch.
 blinksailing.ch.
 blinkservices.ch.
+blinkshare.ch.
 blinkshop.ch.
 blinkswiss.ch.
 blinktheory.ch.
@@ -317997,6 +318027,7 @@ bluehland.ch.
 bluehlang.ch.
 bluehmliwiese.ch.
 bluehnetz.ch.
+bluehold.ch.
 blueholidays.ch.
 bluehome.ch.
 bluehomes.ch.
@@ -319431,6 +319462,7 @@ bluf.ch.
 blufant.ch.
 bluff-drink.ch.
 bluff.ch.
+bluffito.ch.
 blufield.ch.
 blufink.ch.
 bluflow.ch.
@@ -321785,6 +321817,7 @@ bmi-lab.ch.
 bmi-rechner.ch.
 bmi-tech.ch.
 bmi-test.ch.
+bmi-vetag.ch.
 bmi.ch.
 bmib.ch.
 bmibeyeler.ch.
@@ -326247,7 +326280,6 @@ bodybuilding-produkte.ch.
 bodybuilding-schweiz.ch.
 bodybuilding-shop.ch.
 bodybuilding-store.ch.
-bodybuilding-supps.ch.
 bodybuilding-swiss.ch.
 bodybuilding.ch.
 bodybuildingklinik.ch.
@@ -326904,7 +326936,6 @@ bodytwenty.ch.
 bodytwin.ch.
 bodyundspirit.ch.
 bodyup.ch.
-bodyupdate.ch.
 bodyvalue.ch.
 bodyversum.ch.
 bodyvibe.ch.
@@ -330107,6 +330138,7 @@ boman-suisse.ch.
 bomapasto.ch.
 bomapf.ch.
 bomaq.ch.
+bomaquest.ch.
 bomar.ch.
 bomare.ch.
 bomas.ch.
@@ -331985,6 +332017,7 @@ bonsvoisins.ch.
 bonsy.ch.
 bont-buchhaltung.ch.
 bont-energieberatung.ch.
+bont-online-treuhand.ch.
 bont-schuhe.ch.
 bont-treuhand-jobs.ch.
 bont-treuhand.ch.
@@ -333198,6 +333231,7 @@ bookyourgolf.ch.
 bookyourgranny.ch.
 bookyourlook.ch.
 bookyournurse.ch.
+bookyourpakring.ch.
 bookyourrent.ch.
 bookyoursalon.ch.
 bookyoursanta.ch.
@@ -334311,6 +334345,7 @@ bootssteg.ch.
 bootsstegbau.ch.
 bootsstellplatz.ch.
 bootstar.ch.
+bootstechnik.ch.
 bootsteile.ch.
 bootsteilete.ch.
 bootstheorie-app.ch.
@@ -337765,6 +337800,7 @@ bottshop.ch.
 bottstone.ch.
 bottstore.ch.
 bottuhren.ch.
+botturi.ch.
 botty-schuhe.ch.
 botty-shop.ch.
 botty-store.ch.
@@ -346585,6 +346621,7 @@ bravara.ch.
 bravarent.ch.
 bravas.ch.
 bravaschweiz.ch.
+bravasevents.ch.
 bravata.ch.
 bravatec-wassertechnik.ch.
 bravatec.ch.
@@ -346862,7 +346899,6 @@ brazilian-butt-lift.ch.
 brazilian-jiu-jitsu.ch.
 brazilian-jiujitsu.ch.
 brazilian-slip.ch.
-brazilian-station.ch.
 brazilian-waxing.ch.
 brazilian-zouk.ch.
 brazilianbeauty.ch.
@@ -349171,7 +349207,6 @@ brgag.ch.
 brgeo.ch.
 brggr.ch.
 brghs.ch.
-brght.ch.
 brgi.ch.
 brgips.ch.
 brglas.ch.
@@ -349658,7 +349693,6 @@ bricolus.ch.
 bricom.ch.
 bricoman.ch.
 bricomarche.ch.
-bricomat.ch.
 bricomax.ch.
 bricomen.ch.
 bricomino.ch.
@@ -355414,6 +355448,7 @@ brueggerundpartner.ch.
 brueggervermietung.ch.
 brueggervontobel.ch.
 brueggfest.ch.
+brueggfx.ch.
 bruegglen.ch.
 bruegglerweg.ch.
 brueggli-admedia.ch.
@@ -357582,6 +357617,7 @@ brunspezialtiefbau.ch.
 brunsrenovation.ch.
 brunstein-coaching.ch.
 brunster.ch.
+brunstkleber.ch.
 brunstock.ch.
 brunstrahltechnik.ch.
 brunstudios.ch.
@@ -360686,7 +360722,6 @@ bubasocks.ch.
 bubastars.ch.
 bubatz-battle.ch.
 bubatz.ch.
-bubatzmann.ch.
 bubatzpinguin.ch.
 bubatzroyale.ch.
 bubau.ch.
@@ -370442,7 +370477,6 @@ burg-pfungen.ch.
 burg-rain.ch.
 burg-reichenstein.ch.
 burg-rheineck.ch.
-burg-rychestei-laebt.ch.
 burg-schiterberg.ch.
 burg-schwyz.ch.
 burg-sins.ch.
@@ -373647,10 +373681,8 @@ businesscase.ch.
 businesscases.ch.
 businesscastle.ch.
 businesscatering.ch.
-businesscenter-baar.ch.
 businesscenter-basel.ch.
 businesscenter-bellinzona.ch.
-businesscenter-cham.ch.
 businesscenter-directory.ch.
 businesscenter-eschenbach.ch.
 businesscenter-ge.ch.
@@ -373665,7 +373697,6 @@ businesscenter-ormalingen.ch.
 businesscenter-stprex.ch.
 businesscenter-vatterland.ch.
 businesscenter-zg.ch.
-businesscenter-zug.ch.
 businesscenter.ch.
 businesscenter3000.ch.
 businesscenterbaar.ch.
@@ -376109,6 +376140,7 @@ buz.ch.
 buzag-haushaltsgeraete.ch.
 buzag.ch.
 buzar.ch.
+buzas.ch.
 buzatu.ch.
 buzcamp.ch.
 buzcamper.ch.
@@ -389497,7 +389529,6 @@ camper-zuerich.ch.
 camper.ch.
 camper11.ch.
 camper24.ch.
-camper2rent.ch.
 camper2share.ch.
 camper3000.ch.
 camper4me.ch.
@@ -392570,7 +392601,6 @@ candymen-b2b.ch.
 candymen.ch.
 candymovement.ch.
 candynation.ch.
-candyparadies.ch.
 candyparadise.ch.
 candypass.ch.
 candypeak.ch.
@@ -406285,6 +406315,7 @@ carthago.ch.
 carthagoart.ch.
 carthagomed.ch.
 carthagoswiss.ch.
+carthair.ch.
 carthalps.ch.
 cartheia-solarcarport.ch.
 carthesio.ch.
@@ -409063,7 +409094,6 @@ casamonopoli.ch.
 casamonport.ch.
 casamontegrappa.ch.
 casamonti.ch.
-casamoo.ch.
 casamoonrise.ch.
 casamorada.ch.
 casamoral.ch.
@@ -411402,7 +411432,6 @@ casinocompare.ch.
 casinoconcept.ch.
 casinoconcierge.ch.
 casinoconsultant.ch.
-casinocookie.ch.
 casinocoolzino.ch.
 casinocorgibet.ch.
 casinocourrendlin.ch.
@@ -412507,7 +412536,6 @@ casscom.ch.
 casse-cacao.ch.
 casse-croute.ch.
 casse-noisettes.ch.
-casse-tete.ch.
 casse-toi.ch.
 casse.ch.
 cassecroute.ch.
@@ -415109,7 +415137,6 @@ cautionsuisse.ch.
 cautionswiss.ch.
 cautious.ch.
 cautiousai.ch.
-cauto.ch.
 cauvarelsoinsbeaute.ch.
 cauvigne.ch.
 caux-musical.ch.
@@ -415364,6 +415391,7 @@ cavargini.ch.
 cavargna.ch.
 cavargnapatrick.ch.
 cavaria.ch.
+cavaro.ch.
 cavas-hundeschule.ch.
 cavasalix.ch.
 cavaseptmille.ch.
@@ -416109,6 +416137,7 @@ cavos-mykonos.ch.
 cavos-zuerich.ch.
 cavostar.ch.
 cavotec.ch.
+cavotzet.ch.
 cavour.ch.
 cavourpartners.ch.
 cavox.ch.
@@ -416547,7 +416576,6 @@ cbbs.ch.
 cbbuchs.ch.
 cbbure.ch.
 cbbusiness.ch.
-cbbv.ch.
 cbc-bau.ch.
 cbc-bewachung.ch.
 cbc-brandschutz.ch.
@@ -419333,7 +419361,6 @@ cdp-jura.ch.
 cdp-luzern.ch.
 cdp-neuenburg.ch.
 cdp-nidwalden.ch.
-cdp-nifi.ch.
 cdp-obwalden.ch.
 cdp-sa.ch.
 cdp-schaffhausen.ch.
@@ -426322,6 +426349,7 @@ certainty.ch.
 certalya.ch.
 certalys.ch.
 certameridian.ch.
+certamo.ch.
 certan.ch.
 certana.ch.
 certant.ch.
@@ -431081,6 +431109,7 @@ chalet-lapinou.ch.
 chalet-larix-lenk.ch.
 chalet-larix.ch.
 chalet-larva.ch.
+chalet-latzoumaz.ch.
 chalet-lauchern.ch.
 chalet-lauchernalp.ch.
 chalet-lauenen-grindelwald.ch.
@@ -434454,6 +434483,7 @@ chapter7.ch.
 chapter99.ch.
 chaptercheck.ch.
 chapterhouse.ch.
+chapterkontakte.ch.
 chapterlucerne.ch.
 chapterobjects.ch.
 chapterone.ch.
@@ -434645,7 +434675,6 @@ charge-on.ch.
 charge-pay.ch.
 charge-plus.ch.
 charge-power.ch.
-charge-quick.ch.
 charge-sil-yann.ch.
 charge-station.ch.
 charge-up-your-day.ch.
@@ -437520,6 +437549,7 @@ chavannes-residence-terre-sainte.ch.
 chavannes-sur-moudon.ch.
 chavannes-sur-moudon24.ch.
 chavannes-terre-sainte-residence.ch.
+chavannes-usl.ch.
 chavannes.ch.
 chavannes1022.ch.
 chavannes2026.ch.
@@ -438372,6 +438402,7 @@ checkpointevents.ch.
 checkpointnews.ch.
 checkpoints.ch.
 checkpointtino.ch.
+checkpointtonguetie.ch.
 checkport.ch.
 checkpot.ch.
 checkpreis.ch.
@@ -439011,7 +439042,6 @@ chefveasna.ch.
 chefvertreter.ch.
 chefvertretung.ch.
 chefvilar.ch.
-chefwayne.ch.
 chefweine.ch.
 chefwerden.ch.
 chefwerk.ch.
@@ -443525,7 +443555,6 @@ chilloutantenne.ch.
 chilloutbackup.ch.
 chilloutbasel.ch.
 chilloutboswil.ch.
-chilloutbulls.ch.
 chilloutclub.ch.
 chilloutmama.ch.
 chilloutplaces.ch.
@@ -445616,6 +445645,7 @@ chlamydia.ch.
 chlamydien.ch.
 chlanter.ch.
 chlapf-marketing.ch.
+chlapf-spiel.ch.
 chlapf.ch.
 chlapfgas.ch.
 chlapfgassfaeger.ch.
@@ -445894,6 +445924,7 @@ chlive-in.ch.
 chlive.ch.
 chliverchert.ch.
 chliwald-fledermuus.ch.
+chliwelt.ch.
 chliwild.ch.
 chlizermatt.ch.
 chliziit.ch.
@@ -447694,7 +447725,6 @@ choramhang.ch.
 chorammerswil.ch.
 chorandmore.ch.
 choranliebfrauen.ch.
-chorapp.ch.
 chorb.ch.
 chorb24.ch.
 chorbasel.ch.
@@ -449737,6 +449767,7 @@ christian-stork.ch.
 christian-stricker.ch.
 christian-stucki.ch.
 christian-stutz.ch.
+christian-suter.ch.
 christian-temperli.ch.
 christian-thomas-sanitaire.ch.
 christian-tobler.ch.
@@ -453692,7 +453723,6 @@ chumjetzt.ch.
 chumluegine.ch.
 chumm-ine.ch.
 chumm-mer-zhilf.ch.
-chumm-mit-euis-uf-weltreis.ch.
 chumm-mit.ch.
 chumm-urdorf.ch.
 chumm-verzell.ch.
@@ -454578,7 +454608,6 @@ ciaopizzarotonda.ch.
 ciaoprinto.ch.
 ciaopsy.ch.
 ciaor.ch.
-ciaoricambi.ch.
 ciaorobi.ch.
 ciaosandra.ch.
 ciaosepp.ch.
@@ -455184,6 +455213,7 @@ cielavillage.ch.
 cielbleu.ch.
 cielcat.ch.
 cielcosmetics.ch.
+cielcrochet.ch.
 cieldemenagement.ch.
 cieldetoit.ch.
 cieldor.ch.
@@ -458500,7 +458530,6 @@ citest.ch.
 citestaish77777777aaa.ch.
 citestudio.ch.
 citeu.ch.
-citex.ch.
 citexivir.ch.
 citg.ch.
 citgroup.ch.
@@ -460012,7 +460041,6 @@ cityprax.ch.
 citypraxen.ch.
 citypraxis-thun.ch.
 citypraxis.ch.
-cityprice.ch.
 cityprint.ch.
 cityproductions.ch.
 cityprojekt.ch.
@@ -465527,6 +465555,7 @@ cleaningangel.ch.
 cleaningbasel.ch.
 cleaningbees.ch.
 cleaningbutler.ch.
+cleaningbyalice.ch.
 cleaningcar.ch.
 cleaningcard.ch.
 cleaningcars.ch.
@@ -467133,7 +467162,6 @@ clever-soft.ch.
 clever-solar.ch.
 clever-sport.ch.
 clever-statt-bueffeln.ch.
-clever-stay.ch.
 clever-steuern-sparen.ch.
 clever-steuern.ch.
 clever-strom.ch.
@@ -467527,7 +467555,6 @@ cleversport.ch.
 cleverstart.ch.
 cleverstarten.ch.
 cleverstattbueffeln.ch.
-cleverstay.ch.
 cleverstep.ch.
 cleversteuer.ch.
 cleversteuern.ch.
@@ -469172,7 +469199,6 @@ clinicagent.ch.
 clinicai.ch.
 clinical-ai-index.ch.
 clinical-communications.ch.
-clinical-dp.ch.
 clinical-forms.ch.
 clinical-intelligence.ch.
 clinical-it.ch.
@@ -469804,7 +469830,6 @@ cliolix.ch.
 cliomorfino.ch.
 clione.ch.
 clioneuch.ch.
-cliopatra.ch.
 cliops.ch.
 cliospace.ch.
 clioverity.ch.
@@ -476155,6 +476180,7 @@ co2capture.ch.
 co2cas.ch.
 co2cash.ch.
 co2chantier.ch.
+co2check.ch.
 co2cloud.ch.
 co2coin.ch.
 co2control.ch.
@@ -479027,6 +479053,7 @@ cocobee.ch.
 cocobelle.ch.
 cocobello.ch.
 cocobeno.ch.
+cocobewegt.ch.
 cocoblake.ch.
 cocobloom.ch.
 cocobon.ch.
@@ -482973,7 +483000,6 @@ coiffeurpiccolo.ch.
 coiffeurpiero.ch.
 coiffeurpjetro.ch.
 coiffeurpoint.ch.
-coiffeurpreziosa.ch.
 coiffeurprince.ch.
 coiffeurpriska.ch.
 coiffeurprivatschule-willisau.ch.
@@ -485704,7 +485730,6 @@ collectifbatoille.ch.
 collectifbpm.ch.
 collectifcabaret.ch.
 collectifcircassiennes.ch.
-collectifculturel.ch.
 collectifcurala.ch.
 collectifdanse.ch.
 collectifdesavocats.ch.
@@ -488953,6 +488978,7 @@ comit-solutions.ch.
 comit.ch.
 comita.ch.
 comitans.ch.
+comitante-spf.ch.
 comitante.ch.
 comitare.ch.
 comitari.ch.
@@ -489903,7 +489929,6 @@ communication-claire.ch.
 communication-climat.ch.
 communication-coeuranimal.ch.
 communication-concierge.ch.
-communication-cosmic.ch.
 communication-fribourg.ch.
 communication-geneva.ch.
 communication-geneve.ch.
@@ -494954,6 +494979,7 @@ conduits.ch.
 condulith.ch.
 condura.ch.
 condustrie-met.ch.
+conduvia.ch.
 conduvio.ch.
 condux.ch.
 conduxa.ch.
@@ -508278,7 +508304,6 @@ cortomaltese.ch.
 cortona-management.ch.
 cortona-week.ch.
 cortona.ch.
-cortonafriends.ch.
 cortonam.ch.
 cortonaweek.ch.
 cortone.ch.
@@ -510198,6 +510223,7 @@ cotchn.ch.
 cotcot.ch.
 cotcotminute.ch.
 cotcotpellet.ch.
+cote-a-cote-transport-et-accompagnement.ch.
 cote-ambiance.ch.
 cote-aux-fees.ch.
 cote-calibre.ch.
@@ -510242,6 +510268,7 @@ cote158.ch.
 cotea.ch.
 coteachings.ch.
 coteacote-famille.ch.
+coteacote-transportetaccompagnement.ch.
 coteacote.ch.
 coteambiance.ch.
 coteargusmobile.ch.
@@ -512327,7 +512354,6 @@ couscous-habibi.ch.
 couscous.ch.
 couscousbluesband.ch.
 couscousday.ch.
-couscoushouse.ch.
 cousengos.ch.
 cousillas.ch.
 cousimbert.ch.
@@ -518368,7 +518394,6 @@ creatingspace.ch.
 creatingtheunique.ch.
 creatingtime.ch.
 creatini.ch.
-creatinine.ch.
 creatink.ch.
 creatinnova.ch.
 creatio.ch.
@@ -518793,6 +518818,7 @@ creative-balance.ch.
 creative-bergmann.ch.
 creative-bilder.ch.
 creative-bodymind.ch.
+creative-booklet.ch.
 creative-boxes.ch.
 creative-buhler.ch.
 creative-business-coaching.ch.
@@ -519670,6 +519696,7 @@ creawalz.ch.
 creawatch.ch.
 creawave.ch.
 creaway.ch.
+creaweb-digital.ch.
 creaweb.ch.
 creawerk-atelier.ch.
 creawerk.ch.
@@ -525137,7 +525164,6 @@ cryocenter.ch.
 cryocenterbasel.ch.
 cryocenterhealth.ch.
 cryocentro.ch.
-cryochamber.ch.
 cryoclinic.ch.
 cryoclinics.ch.
 cryoclinique.ch.
@@ -525159,7 +525185,6 @@ cryogenie.ch.
 cryogenisation.ch.
 cryogenix.ch.
 cryohealth.ch.
-cryohouse.ch.
 cryoiq.ch.
 cryoisland.ch.
 cryolabsuisse.ch.
@@ -527657,7 +527682,6 @@ csmschweiz.ch.
 csmstudio.ch.
 csmswitzerland.ch.
 csmtc.ch.
-csmtc5.ch.
 csmuller.ch.
 csmulti-edil.ch.
 csmusic.ch.
@@ -528366,6 +528390,7 @@ ctc-rogner.ch.
 ctc-schweiz.ch.
 ctc-steffen-marti.ch.
 ctc-system.ch.
+ctc-trainingclub.ch.
 ctc-waelti.ch.
 ctc-waermepumpen.ch.
 ctc.ch.
@@ -529178,6 +529203,7 @@ cubebotlex.ch.
 cubebotpro.ch.
 cubebox.ch.
 cubecake.ch.
+cubecal.ch.
 cubecast.ch.
 cubecenter.ch.
 cubechallenge.ch.
@@ -529386,7 +529412,6 @@ cubow.ch.
 cubox.ch.
 cubplusiq.ch.
 cubra-education.ch.
-cubra.ch.
 cubrewery.ch.
 cubrix.ch.
 cubro.ch.
@@ -530114,6 +530139,7 @@ culha.ch.
 culibau.ch.
 culibrain.ch.
 culig.ch.
+culigames.ch.
 culik.ch.
 culina-mineralis.ch.
 culina-omnivore.ch.
@@ -535386,6 +535412,7 @@ cyberiink.ch.
 cyberimmo.ch.
 cyberimpact.ch.
 cyberincident.ch.
+cyberindex.ch.
 cyberinfo.ch.
 cyberinformatique.ch.
 cyberinitiative.ch.
@@ -536629,7 +536656,6 @@ cyclotri.ch.
 cyclotron.ch.
 cyclou.ch.
 cyclovac.ch.
-cyclovida.ch.
 cyclovis.ch.
 cyclovoirie.ch.
 cyclovoyageurconcept.ch.
@@ -537066,6 +537092,7 @@ cyphertrace.ch.
 cypherware.ch.
 cypherwit.ch.
 cypherzero.ch.
+cyphlo.ch.
 cyphr-app.ch.
 cyphr.ch.
 cyphrapp.ch.
@@ -537714,7 +537741,6 @@ czv-camp.ch.
 czv-center.ch.
 czv-ch.ch.
 czv-chauffeur.ch.
-czv-digital.ch.
 czv-e-learning.ch.
 czv-e-pruefung.ch.
 czv-elearning.ch.
@@ -540830,7 +540856,6 @@ daettlikon.ch.
 daettlikon24.ch.
 daettnauerdelikatessen.ch.
 daettnausteig.ch.
-daettwilreinigung.ch.
 daetty.ch.
 daetwil.ch.
 daetwiler.ch.
@@ -541221,7 +541246,6 @@ dague.ch.
 daguerreotype.ch.
 daguet.ch.
 daguot.ch.
-dagvatten.ch.
 dagy.ch.
 dagyar.ch.
 dah-media.ch.
@@ -545453,6 +545477,7 @@ danielabaettig.ch.
 danielabalsiger.ch.
 danielabaumann-pianist.ch.
 danielabaumann.ch.
+danielabeaute.ch.
 danielabeauty.ch.
 danielabeautybasel.ch.
 danielabeautycenter.ch.
@@ -547635,6 +547660,7 @@ danou-guitars.ch.
 danou.ch.
 danour.ch.
 danova.ch.
+danovafacilityandservice.ch.
 danovie.ch.
 danovis-group.ch.
 danovis-immo.ch.
@@ -548510,6 +548536,7 @@ darakalbermatter.ch.
 darakhmerpepper.ch.
 darako.ch.
 daralfarah.ch.
+daralhouda.ch.
 daralia.ch.
 daralkutub.ch.
 daralmaghrib.ch.
@@ -548555,6 +548582,7 @@ darbellay-expertise.ch.
 darbellay.ch.
 darbellayarchitectes.ch.
 darbellaycarrosserie.ch.
+darbellaygestion.ch.
 darbellayhabitat.ch.
 darberg.ch.
 darbhoff.ch.
@@ -549142,6 +549170,7 @@ darkaholic-gaming.ch.
 darkaholic.ch.
 darkal.ch.
 darkalley.ch.
+darkalps.ch.
 darkan.ch.
 darkangel.ch.
 darkarts.ch.
@@ -549725,7 +549754,6 @@ dart4you.ch.
 dart54.ch.
 dartag.ch.
 dartagenda.ch.
-dartagnan.ch.
 dartagnangroup.ch.
 dartandmore.ch.
 dartanlage.ch.
@@ -550008,6 +550036,7 @@ das-aktienbuch24.ch.
 das-aktienregister.ch.
 das-alte-lager.ch.
 das-alte-zirkuspferd.ch.
+das-alter.ch.
 das-amt.ch.
 das-ananda-prinzip.ch.
 das-andere-hofgut.ch.
@@ -551570,6 +551599,7 @@ dasoertlicheonline.ch.
 dasoertlichetelefon.ch.
 dasoertlichetelefonbuch.ch.
 dasoffeneohr.ch.
+dasoffentor.ch.
 dasoffice.ch.
 dasoft.ch.
 dasois.ch.
@@ -552190,8 +552220,6 @@ data-modul.ch.
 data-monkey.ch.
 data-mtexpert.ch.
 data-musikspitex.ch.
-data-native.ch.
-data-natives.ch.
 data-nav.ch.
 data-nest.ch.
 data-network-sciences.ch.
@@ -552287,7 +552315,6 @@ data-trees.ch.
 data-trust.ch.
 data-twin.ch.
 data-upload.ch.
-data-v.ch.
 data-vault.ch.
 data-vbe-monitoring-test.ch.
 data-vbe-monitoring.ch.
@@ -553062,7 +553089,6 @@ datamus.ch.
 datamx.ch.
 datana.ch.
 datanalytics.ch.
-datanative.ch.
 datanatives.ch.
 datanaut.ch.
 datanauten.ch.
@@ -553697,6 +553723,7 @@ dateibox.ch.
 dateideen.ch.
 dateien.ch.
 dateifix.ch.
+dateifreigabe.ch.
 dateihotel.ch.
 dateilink.ch.
 datein.ch.
@@ -554406,6 +554433,7 @@ dating-24.ch.
 dating-advice.ch.
 dating-advisor.ch.
 dating-app-magazin.ch.
+dating-app-schweiz.ch.
 dating-app.ch.
 dating-apps.ch.
 dating-bar.ch.
@@ -555518,6 +555546,7 @@ daviddekeyser.ch.
 daviddelapoza.ch.
 daviddelmi.ch.
 daviddeppierraz.ch.
+daviddesign.ch.
 daviddialma.ch.
 daviddiehl.ch.
 daviddieperink.ch.
@@ -558690,7 +558719,6 @@ dcms-coaching.ch.
 dcms-healthcoaching.ch.
 dcms.ch.
 dcmservices.ch.
-dcmswiss.ch.
 dcmt.ch.
 dcmueller.ch.
 dcmusic.ch.
@@ -560103,6 +560131,7 @@ dealproffsen.ch.
 dealpulse.ch.
 dealr.ch.
 dealradar.ch.
+dealradar77.ch.
 dealradars.ch.
 dealreadiness.ch.
 dealreal.ch.
@@ -561518,6 +561547,7 @@ dechliniwasserma.ch.
 dechmann.ch.
 dechno.ch.
 decho.ch.
+dechoc-urgences.ch.
 dechoker.ch.
 decholistic.ch.
 dechoud.ch.
@@ -564744,6 +564774,7 @@ dehasketunes.ch.
 dehaudt.ch.
 dehaumont.ch.
 dehavilland.ch.
+dehaycourtage.ch.
 dehaynin.ch.
 dehbel-it.ch.
 dehdar.ch.
@@ -572977,6 +573008,7 @@ denkingredientsshop.ch.
 denkino.ch.
 denkinsel.ch.
 denkit.ch.
+denkkiste.ch.
 denkklar.ch.
 denkklause.ch.
 denkkompass.ch.
@@ -573118,6 +573150,7 @@ denkreisetschopps.ch.
 denkrhythmus.ch.
 denkriesen.ch.
 denkruum.ch.
+denksam.ch.
 denkschaukel.ch.
 denkschmiede.ch.
 denkschritte-meilen.ch.
@@ -576648,6 +576681,7 @@ der-nachfolge-coach.ch.
 der-nachfolgecoach.ch.
 der-nachfolger.ch.
 der-nachhilfe-lehrer.ch.
+der-nachtdienst.ch.
 der-nachtwaechter.ch.
 der-naechste-schritt.ch.
 der-name-den-mann-sich-merken-muss.ch.
@@ -577758,6 +577792,7 @@ dergoldmann.ch.
 dergoldschmied-nidau.ch.
 dergoldschmied.ch.
 dergolfpro.ch.
+dergottlieb.ch.
 dergourmet.ch.
 dergrabstein.ch.
 dergraf.ch.
@@ -579206,6 +579241,7 @@ dermwave.ch.
 derna.ch.
 dernachfolgecoach.ch.
 dernachfolgeverbund.ch.
+dernachtdienst.ch.
 dernachtwanderer.ch.
 dername.ch.
 dernasena.ch.
@@ -579652,6 +579688,7 @@ dersonntagbaecker.ch.
 dersonntagsbaecker.ch.
 dersonntagsflorist.ch.
 derspanier.ch.
+dersparfuchs.ch.
 derspaziergang.ch.
 derspeaker.ch.
 derspeicher.ch.
@@ -580175,6 +580212,7 @@ desamiantage-geneve.ch.
 desamiantage-la-chaux-de-fonds.ch.
 desamiantage-lausanne.ch.
 desamiantage-pro.ch.
+desamiantage-romandie.ch.
 desamiantage-sion.ch.
 desamiantage-suisse.ch.
 desamiantage-toiture.ch.
@@ -594405,6 +594443,7 @@ diegocaramma.ch.
 diegocassol.ch.
 diegocolaci.ch.
 diegocolagiovanni.ch.
+diegocosta.ch.
 diegodasilva.ch.
 diegodegottardi.ch.
 diegodellavalle.ch.
@@ -594632,7 +594671,6 @@ diehehlengang.ch.
 dieheilende.ch.
 dieheilerin.ch.
 dieheilerwerkstatt.ch.
-dieheilkunst.ch.
 dieheilpaedagogin.ch.
 dieheilpraktikerin.ch.
 dieheimat.ch.
@@ -595717,7 +595755,6 @@ dienstbuechlein.ch.
 dienste.ch.
 dienstefuersenioren.ch.
 diensteinteilung.ch.
-dienstexpress24.ch.
 dienstezentrale.ch.
 dienstgebaeude.ch.
 diensthund.ch.
@@ -596143,6 +596180,7 @@ diepsychotherapie.ch.
 diepsychotherapiepraxis.ch.
 diepsychotherapiepraxisbern.ch.
 diepublisher.ch.
+diepunktschule.ch.
 dieputzfrau.ch.
 diequalderwahl.ch.
 diequelle.ch.
@@ -596731,6 +596769,7 @@ diesuedostschweiz.ch.
 diesuesse.ch.
 diesuesseauszueri.ch.
 diesuessperlen.ch.
+diesunddas-atelier.ch.
 diesunddas-betonwerkstatt.ch.
 diesunddas.ch.
 diesunddasausholz.ch.
@@ -600426,7 +600465,6 @@ digitalclarity.ch.
 digitalclassroom.ch.
 digitalcleanupday.ch.
 digitalclever.ch.
-digitalclick.ch.
 digitalclimateinnovation.ch.
 digitalcloud.ch.
 digitalcmo.ch.
@@ -613632,6 +613670,7 @@ dmux.ch.
 dmv-auto.ch.
 dmv.ch.
 dmvauto.ch.
+dmventures.ch.
 dmverband.ch.
 dmvini.ch.
 dmvisotzky.ch.
@@ -621167,6 +621206,7 @@ dominikhaas.ch.
 dominikhaenni.ch.
 dominikhardegger.ch.
 dominikhaupt.ch.
+dominikhauser.ch.
 dominikheim.ch.
 dominikheinrich.ch.
 dominikhempel.ch.
@@ -622322,6 +622362,7 @@ domusmaxima.ch.
 domusmea.ch.
 domusmedica.ch.
 domusmia.ch.
+domusnarrant.ch.
 domusnet.ch.
 domusnoleggi.ch.
 domusnova-immobilien.ch.
@@ -623547,6 +623588,7 @@ doodax.ch.
 dooddle.ch.
 doode.ch.
 dooderoo.ch.
+doodfy.ch.
 doodge.ch.
 doodi.ch.
 doodie.ch.
@@ -623621,6 +623663,7 @@ doom.ch.
 doomap.ch.
 doombees.ch.
 doomby.ch.
+doomcave.ch.
 doomed.ch.
 doomer.ch.
 doomi.ch.
@@ -624638,6 +624681,7 @@ dorfglueck.ch.
 dorfgmues.ch.
 dorfgottesdienst.ch.
 dorfgschichte.ch.
+dorfgut.ch.
 dorfgutschein.ch.
 dorfguugger-knutu.ch.
 dorfguugger.ch.
@@ -625946,7 +625990,6 @@ dorsey.ch.
 dorshop.ch.
 dorsi.ch.
 dorsia.ch.
-dorsiaraymond.ch.
 dorsin.ch.
 dorsomed.ch.
 dorsum.ch.
@@ -626348,7 +626391,6 @@ dostbetter.ch.
 dosteba.ch.
 dostec.ch.
 doster.ch.
-dostert-it.ch.
 dostert.ch.
 dostilio.ch.
 dostmann.ch.
@@ -632897,6 +632939,7 @@ drevolution.ch.
 drevolve.ch.
 drew.ch.
 drewanowski.ch.
+drewcote.ch.
 drewdesign.ch.
 drewe.ch.
 drewek.ch.
@@ -635700,6 +635743,7 @@ drohnen-park.ch.
 drohnen-photo.ch.
 drohnen-pilot.ch.
 drohnen-pizzakurier.ch.
+drohnen-plus.ch.
 drohnen-portal.ch.
 drohnen-praxis.ch.
 drohnen-profi.ch.
@@ -635921,6 +635965,7 @@ drohnenworkshop.ch.
 drohnenworld.ch.
 drohnenzentrale.ch.
 drohnepilot.ch.
+drohneplus.ch.
 drohneschweiz.ch.
 drohneschwyz.ch.
 drohnesorge.ch.
@@ -638768,6 +638813,7 @@ drylakes.ch.
 dryland.ch.
 drylast.ch.
 drylightning.ch.
+dryline.ch.
 dryll.ch.
 dryluxe.ch.
 drylx.ch.
@@ -643213,6 +643259,7 @@ dulfi.ch.
 dulgar.ch.
 dulgon.ch.
 dulguerov.ch.
+dulgur.ch.
 duli-alp.ch.
 duli-coiffeur.ch.
 duli-isolierungen.ch.
@@ -645277,7 +645324,6 @@ duss-janser.ch.
 duss-kleinmaschinen.ch.
 duss-kuechen.ch.
 duss-motors.ch.
-duss-online.ch.
 duss-planung.ch.
 duss-plattenbelaege.ch.
 duss-schweiz.ch.
@@ -650017,7 +650063,6 @@ e-motioncamp.ch.
 e-motiondistribution.ch.
 e-motionen.ch.
 e-motionfestival.ch.
-e-motionride.ch.
 e-motions-code.ch.
 e-motions-plus.ch.
 e-motions-training.ch.
@@ -651734,6 +651779,7 @@ e621server.ch.
 e621test.ch.
 e64.ch.
 e67.ch.
+e69.ch.
 e6b.ch.
 e6d5.ch.
 e6e.ch.
@@ -655613,7 +655659,6 @@ easytransport.ch.
 easytransporter-thurgau.ch.
 easytransporter.ch.
 easytrapeza.ch.
-easytrash.ch.
 easytrashmail.ch.
 easytraslochi.ch.
 easytravaux.ch.
@@ -655833,7 +655878,6 @@ eat-thai.ch.
 eat-the-beat.ch.
 eat-the-music.ch.
 eat-the-ri.ch.
-eat-time.ch.
 eat-tingmo.ch.
 eat-to-be.ch.
 eat-together.ch.
@@ -656496,6 +656540,7 @@ eazzzy.ch.
 eb-aarau.ch.
 eb-advisory.ch.
 eb-ag.ch.
+eb-app.ch.
 eb-apps.ch.
 eb-architekturstudio.ch.
 eb-avocate.ch.
@@ -656780,6 +656825,7 @@ ebbandflow.ch.
 ebbau.ch.
 ebbauunternehmung.ch.
 ebbe-flut.ch.
+ebbe-und-glut.ch.
 ebbe.ch.
 ebbedesign.ch.
 ebben.ch.
@@ -662661,7 +662707,6 @@ ecoma-concepts.ch.
 ecoma.ch.
 ecomac.ch.
 ecomade.ch.
-ecomag.ch.
 ecomagazin.ch.
 ecomagma.ch.
 ecomagroindustrial.ch.
@@ -664224,6 +664269,7 @@ ecrantotal-billeterie.ch.
 ecrantotal.ch.
 ecrantotalsierre.ch.
 ecranvalais.ch.
+ecrazou.ch.
 ecrc.ch.
 ecreate-media.ch.
 ecreate-media2.ch.
@@ -665533,6 +665579,7 @@ edelraum-alliance.ch.
 edelraum-immo.ch.
 edelraum.ch.
 edelraumalliance.ch.
+edelred.ch.
 edelrei.ch.
 edelreich.ch.
 edelreifen.ch.
@@ -666057,6 +666104,7 @@ edelweissbike.ch.
 edelweisscandles.ch.
 edelweisscatering.ch.
 edelweisscie.ch.
+edelweissclean.ch.
 edelweissclinic.ch.
 edelweissclocks.ch.
 edelweissclub.ch.
@@ -666350,6 +666398,7 @@ edenaulac.ch.
 edenavalon.ch.
 edenbar.ch.
 edenbeach-gunten.ch.
+edenbeach.ch.
 edenbeauty.ch.
 edenbeautycenter.ch.
 edenbeet.ch.
@@ -670737,6 +670786,7 @@ efacts.ch.
 efactura.ch.
 efacture.ch.
 efacturelight.ch.
+efactures.ch.
 efadmin.ch.
 efaelec-vd.ch.
 efaelec.ch.
@@ -676115,6 +676165,7 @@ eifachbar.ch.
 eifachben.ch.
 eifachbesser.ch.
 eifachbilder.ch.
+eifachblaech.ch.
 eifachbluemig.ch.
 eifachbob.ch.
 eifachda.ch.
@@ -685113,6 +685164,7 @@ elektrische-installation.ch.
 elektrische-installationen.ch.
 elektrische-kinderautos.ch.
 elektrische-kinderzahnbuerste.ch.
+elektrische-lunchbox.ch.
 elektrische-milchpumpe.ch.
 elektrische-mobilitaet.ch.
 elektrische-nutzfahrzeuge.ch.
@@ -685133,6 +685185,7 @@ elektrischeboote.ch.
 elektrischefahrzeuge.ch.
 elektrischeinstallation.ch.
 elektrischeinstallationen.ch.
+elektrischelunchbox.ch.
 elektrischemarkise.ch.
 elektrischen-rollstuhl-mieten.ch.
 elektrischer-kachelofen.ch.
@@ -685553,6 +685606,7 @@ elektro-landtechnik.ch.
 elektro-lang.ch.
 elektro-lastwagen.ch.
 elektro-lb.ch.
+elektro-lechthaler.ch.
 elektro-ledda.ch.
 elektro-lehre.ch.
 elektro-lehrstelle.ch.
@@ -686066,6 +686120,7 @@ elektrobaerag.ch.
 elektrobaergroup.ch.
 elektrobagger.ch.
 elektrobamert.ch.
+elektrobande.ch.
 elektrobanzer.ch.
 elektrobase.ch.
 elektrobasel.ch.
@@ -686964,6 +687019,7 @@ elektropfister.ch.
 elektrophon.ch.
 elektrophorus.ch.
 elektrophysiologie.ch.
+elektropilot.ch.
 elektropinsel.ch.
 elektroplan-ag.ch.
 elektroplan.ch.
@@ -687893,7 +687949,6 @@ elenakaeser.ch.
 elenakaeslin.ch.
 elenakamber.ch.
 elenakeller.ch.
-elenaklinnert.ch.
 elenaknecht.ch.
 elenako.ch.
 elenakratter-blog.ch.
@@ -689889,6 +689944,7 @@ elietigertimon.ch.
 elievillani.ch.
 eliezer-vs.ch.
 eliezer.ch.
+elif-ba.ch.
 elif-studio.ch.
 elif.ch.
 elifan.ch.
@@ -691765,6 +691821,7 @@ elkshop.ch.
 elksite.ch.
 elkspace.ch.
 elkstudios.ch.
+elktro-terracciano.ch.
 elku.ch.
 elkuch-eisenring.ch.
 elkuch.ch.
@@ -692988,6 +693045,7 @@ elodiesa.ch.
 elodiesturdza.ch.
 elodiewaelti.ch.
 elodigital.ch.
+elodin-software.ch.
 elodms.ch.
 elodreams.ch.
 elodrive.ch.
@@ -697603,6 +697661,7 @@ emigrante.ch.
 emigranteatual.ch.
 emigrantelegal.ch.
 emigrantes.ch.
+emigrantesportuguesesnasuica.ch.
 emigrants.ch.
 emigrar.ch.
 emigrarasuiza.ch.
@@ -697650,6 +697709,7 @@ emil-gloggner.ch.
 emil-guido.ch.
 emil-handschin.ch.
 emil-handwerk.ch.
+emil-hauswartung.ch.
 emil-hitz-ag.ch.
 emil-hitz.ch.
 emil-huber-stockar.ch.
@@ -697927,7 +697987,6 @@ emilienne-farny.ch.
 emilienne.ch.
 emilienporcello.ch.
 emilienrey.ch.
-emilieoberle.ch.
 emiliepasche.ch.
 emiliepillet.ch.
 emiliepralong.ch.
@@ -697940,7 +697999,6 @@ emilierichter.ch.
 emilieromano.ch.
 emilierondez.ch.
 emiliesavarioud.ch.
-emilieshams.ch.
 emiliestein.ch.
 emilieteixeira.ch.
 emilietherapie.ch.
@@ -698232,6 +698290,7 @@ emiratesimmo.ch.
 emiratespalace.ch.
 emiratespride.ch.
 emiratesskywards.ch.
+emiraty.ch.
 emiravisuals.ch.
 emiray.ch.
 emirbet.ch.
@@ -700968,6 +701027,7 @@ empowermoms.ch.
 empowernet.ch.
 empowernow.ch.
 empowernutrition.ch.
+empowerplus.ch.
 empowerschoolofhealth.ch.
 empowersolution.ch.
 empowersolutions.ch.
@@ -701930,6 +701990,7 @@ en-sinnundgewinn.ch.
 en-soi-coaching.ch.
 en-sportevents.ch.
 en-suite.ch.
+en-tandem.ch.
 en-tara.ch.
 en-terre-suisse.ch.
 en-terre-vaudoise.ch.
@@ -703840,6 +703901,7 @@ energate23.ch.
 energator.ch.
 energaudit.ch.
 energea.ch.
+energeek-schweiz.ch.
 energeek.ch.
 energeia-shop.ch.
 energeia.ch.
@@ -706997,6 +707059,7 @@ enerva.ch.
 enerval.ch.
 enervationspark.ch.
 enervee.ch.
+enerveritas.ch.
 enervest.ch.
 enervetia-energie.ch.
 enervia.ch.
@@ -719381,6 +719444,7 @@ erebuswiss.ch.
 erec.ch.
 ereceipt.ch.
 ereceptionist.ch.
+erechnung-check.ch.
 erechnung.ch.
 erechnungen.ch.
 erechnunggenerator.ch.
@@ -719589,6 +719653,7 @@ erexi.ch.
 erexivacapsules.ch.
 erey.ch.
 erez.ch.
+erezept-schweiz.ch.
 erezept.ch.
 erezepte.ch.
 erezsaess.ch.
@@ -725756,6 +725821,7 @@ erstfeldexplosiv.ch.
 erstfeldmethode.ch.
 erstfeldplus.ch.
 erstfinanzierung.ch.
+erstfragen.ch.
 ersthelfer-symposium.ch.
 ersthelfer-zippo.ch.
 ersthelfer.ch.
@@ -729124,8 +729190,6 @@ esmsa.ch.
 esmt.ch.
 esmy.ch.
 esn-ne.ch.
-esn-nutrition.ch.
-esn-schweiz.ch.
 esn-sportpferde.ch.
 esn.ch.
 esna-estates.ch.
@@ -729638,6 +729702,7 @@ espace-nature.ch.
 espace-naturo.ch.
 espace-nax.ch.
 espace-neia.ch.
+espace-newstart.ch.
 espace-nirvana.ch.
 espace-nordique.ch.
 espace-nutrition-vj.ch.
@@ -734506,6 +734571,7 @@ etcie.ch.
 etcingenieurs.ch.
 etck.ch.
 etclaire.ch.
+etcleaning.ch.
 etcleman.ch.
 etco.ch.
 etcoding.ch.
@@ -736123,6 +736189,7 @@ etoileduft.ch.
 etoileduleman.ch.
 etoiledumatin.ch.
 etoiledunord.ch.
+etoilee.ch.
 etoileeclatante.ch.
 etoilefilante.ch.
 etoilegeneve.ch.
@@ -737919,7 +737986,6 @@ eul-gmbh.ch.
 eul.ch.
 eula-ag.ch.
 eula-bivos.ch.
-eula.ch.
 eulab.ch.
 eulach-bv.ch.
 eulach-chuchi.ch.
@@ -742071,6 +742137,7 @@ evelyne-stern.ch.
 evelyne-tantra.ch.
 evelyne-teuscher-kosmetik.ch.
 evelyne-thieu.ch.
+evelyne-uhrig.ch.
 evelyne-und-andi.ch.
 evelyne-und-fridolin.ch.
 evelyne-vongunten.ch.
@@ -742923,7 +742990,6 @@ eventbau.ch.
 eventbauer.ch.
 eventbauernhof.ch.
 eventbaufelder.ch.
-eventbauteam.ch.
 eventbauten.ch.
 eventbeat.ch.
 eventbedarf.ch.
@@ -745258,6 +745324,7 @@ evgeniyaspalinger.ch.
 evgeny-mikheev.ch.
 evgeny-shakhtarin.ch.
 evgeny.ch.
+evgenyzaimenko.ch.
 evgh.ch.
 evgo.ch.
 evgp.ch.
@@ -745369,6 +745436,7 @@ evidencebased.ch.
 evidencebasedpractice.ch.
 evidencecoiffure.ch.
 evidencecrm.ch.
+evidencefirst.ch.
 evidencegames.ch.
 evidencehub.ch.
 evidencelab-sdc.ch.
@@ -745444,6 +745512,7 @@ eviex.ch.
 eviflow.ch.
 evifragolia.ch.
 evify.ch.
+evig.ch.
 evigate.ch.
 evigila.ch.
 evigna-michael.ch.
@@ -745773,6 +745842,7 @@ evo-jessicafischer.ch.
 evo-job.ch.
 evo-jobs.ch.
 evo-laine.ch.
+evo-lane.ch.
 evo-leadership.ch.
 evo-leman.ch.
 evo-lution.ch.
@@ -746232,6 +746302,7 @@ evolution-group.ch.
 evolution-it.ch.
 evolution-jkbh.ch.
 evolution-key.ch.
+evolution-lab.ch.
 evolution-laser.ch.
 evolution-medical.ch.
 evolution-parquets.ch.
@@ -746493,7 +746564,6 @@ evopark.ch.
 evopath.ch.
 evopayments.ch.
 evoped-grimm.ch.
-evoped-haering.ch.
 evoped.ch.
 evopedagogie-geneve.ch.
 evopedagogie-suisse.ch.
@@ -749735,6 +749805,7 @@ existerensemble.ch.
 existiert.ch.
 existiertni.ch.
 existnow.ch.
+existo.ch.
 existra.ch.
 exists.ch.
 exit-adventure.ch.
@@ -750628,6 +750699,7 @@ expatswiss.ch.
 expatswisstaxreturn.ch.
 expatswitzerland.ch.
 expattax-ai.ch.
+expattax-check.ch.
 expattax.ch.
 expattaxexpert.ch.
 expattaxpro.ch.
@@ -752325,7 +752397,6 @@ expo-senio.ch.
 expo-staefa.ch.
 expo-starobinski.ch.
 expo-store.ch.
-expo-suisse.ch.
 expo-theartofthebrick.ch.
 expo-trans.ch.
 expo-u60.ch.
@@ -756398,6 +756469,7 @@ fabian-kuemin.ch.
 fabian-kuenzi.ch.
 fabian-kuenzli.ch.
 fabian-lang.ch.
+fabian-lanker.ch.
 fabian-leisi.ch.
 fabian-leu.ch.
 fabian-lombris.ch.
@@ -761053,6 +761125,7 @@ fahr-event.ch.
 fahr-fit.ch.
 fahr-fitness.ch.
 fahr-genial.ch.
+fahr-guet.ch.
 fahr-hofladen.ch.
 fahr-kompetenz-zentrum.ch.
 fahr-kultur.ch.
@@ -761227,6 +761300,7 @@ fahrer-mieten.ch.
 fahrer-weiterbildung.ch.
 fahrer.ch.
 fahrerassistenten.ch.
+fahrerauto.ch.
 fahrerbewertung.ch.
 fahrerflucht.ch.
 fahrerhausteppich.ch.
@@ -761285,6 +761359,7 @@ fahrgo.ch.
 fahrgruen.ch.
 fahrgrund.ch.
 fahrgruppe.ch.
+fahrguet.ch.
 fahrgut.ch.
 fahrhaar.ch.
 fahrhof.ch.
@@ -761929,6 +762004,7 @@ fahrschule-bernsohn.ch.
 fahrschule-betim.ch.
 fahrschule-bianchi.ch.
 fahrschule-biel-bienne.ch.
+fahrschule-biel.ch.
 fahrschule-billig.ch.
 fahrschule-bilotta.ch.
 fahrschule-birchwil.ch.
@@ -765441,6 +765517,7 @@ fakel.ch.
 fakeller.ch.
 fakelove.ch.
 fakemagazin.ch.
+fakemail.ch.
 fakenails.ch.
 fakenew.ch.
 fakenews-check.ch.
@@ -766704,6 +766781,7 @@ falzoldie.ch.
 falzone.ch.
 falzsuite.ch.
 falzundfaser.ch.
+falzuneo.ch.
 falzwerk.ch.
 falzziegel.ch.
 fam-abegglen.ch.
@@ -766823,6 +766901,7 @@ fam-gruber.ch.
 fam-gubler.ch.
 fam-guidetti.ch.
 fam-gutknecht.ch.
+fam-h.ch.
 fam-haab.ch.
 fam-habegger.ch.
 fam-haeberli.ch.
@@ -767142,6 +767221,7 @@ famarco.ch.
 famarenovation.ch.
 famart.ch.
 famaru.ch.
+famas.ch.
 famasec.ch.
 famaservice.ch.
 famasofas.ch.
@@ -770079,6 +770159,7 @@ famillekaelin.ch.
 famillekeck.ch.
 famillekobler.ch.
 famillekreis.ch.
+famillekundert.ch.
 famillekunz.ch.
 famillelage.ch.
 famillelambelet.ch.
@@ -772305,6 +772386,7 @@ fanola-senna-hair.ch.
 fanola-switzerland.ch.
 fanola.ch.
 fanoma.ch.
+fanomenal.ch.
 fanomics.ch.
 fanook.ch.
 fanoos.ch.
@@ -773619,7 +773701,6 @@ farbpraxis.ch.
 farbprofisgmbh.ch.
 farbproof.ch.
 farbproofs.ch.
-farbpulver.ch.
 farbpunkt-altstaetten.ch.
 farbpunkt.ch.
 farbpunktimpuls.ch.
@@ -773789,7 +773870,6 @@ farbwunder.ch.
 farbx.ch.
 farbxpress.ch.
 farbzapfenland.ch.
-farbzauber.ch.
 farbzeit.ch.
 farbzeitraum.ch.
 farbziit.ch.
@@ -774643,6 +774723,7 @@ farniag.ch.
 farnica.ch.
 farniente.ch.
 farning.ch.
+farniva.ch.
 farnoe.ch.
 farnold.ch.
 farnoud.ch.
@@ -774925,6 +775006,7 @@ faschingszunftkeller.ch.
 faschingtreuhand.ch.
 faschionette.ch.
 faschmid.ch.
+faschnuet.ch.
 fascht-foif.ch.
 faschtefamilie.ch.
 faschtewaaie.ch.
@@ -785162,6 +785244,7 @@ feldstrasse24.ch.
 feldt.ch.
 feldtag.ch.
 feldtage.ch.
+feldtakt.ch.
 feldtec.ch.
 feldtechnik.ch.
 feldten.ch.
@@ -787081,7 +787164,6 @@ femmesensuisse.ch.
 femmesereine.ch.
 femmesetvins.ch.
 femmesexegratuit.ch.
-femmesexy.ch.
 femmesfolles.ch.
 femmesfontaines.ch.
 femmesgenevoises.ch.
@@ -788055,6 +788137,7 @@ fensterbau-software.ch.
 fensterbau-wuethrich.ch.
 fensterbau-zuerich.ch.
 fensterbau.ch.
+fensterbau24.ch.
 fensterbauag.ch.
 fensterbauanschluss.ch.
 fensterbauer-aargau.ch.
@@ -788194,6 +788277,7 @@ fensterking.ch.
 fensterkitt.ch.
 fensterklar.ch.
 fensterkleid.ch.
+fensterkompass.ch.
 fensterkompetenz.ch.
 fensterkonrad.ch.
 fensterkontor.ch.
@@ -790311,7 +790395,6 @@ feriensportlager.ch.
 feriensprachkurs.ch.
 ferienspuren.ch.
 ferienstart.ch.
-ferienstarter.ch.
 ferienstimmung-zu-hause.ch.
 ferienstimmung.ch.
 ferienstudio-altes-zollhaus-uttwil.ch.
@@ -791102,6 +791185,7 @@ fermacellbox.ch.
 fermacellboxen.ch.
 fermacontinuata.ch.
 fermalia.ch.
+ferman.ch.
 fermanagh.ch.
 fermanio.ch.
 fermaporte.ch.
@@ -792524,6 +792608,7 @@ ferrum-helveticum.ch.
 ferrum-metall.ch.
 ferrum-rupperswil.ch.
 ferrum.ch.
+ferrumalatum.ch.
 ferrumareal.ch.
 ferrumed.ch.
 ferrumhelveticum.ch.
@@ -793501,7 +793586,6 @@ festivaldulac.ch.
 festivaldulied.ch.
 festivaldulivresuisse.ch.
 festivaldumariage.ch.
-festivaldumariagevalais.ch.
 festivaldupolar.ch.
 festivaldurhone.ch.
 festivaldurire.ch.
@@ -793926,6 +794010,7 @@ festzeltmiete.ch.
 festzeltmusik.ch.
 festzeltmusikanten.ch.
 festzeltmusiker.ch.
+festzeltverleih.ch.
 festzeltvermietung-leimental.ch.
 festzeltvermietung-wil.ch.
 festzeltvermietung.ch.
@@ -794967,6 +795052,7 @@ feuerwache.ch.
 feuerwaechter.ch.
 feuerwaffel.ch.
 feuerwaffen.ch.
+feuerwalti.ch.
 feuerwand.ch.
 feuerwasser.ch.
 feuerwasserfaesser.ch.
@@ -795696,6 +795782,7 @@ feuerzeuge24.ch.
 feuerzeugparadies.ch.
 feuerzeugservice.ch.
 feuerzeugshop.ch.
+feuerzunder.ch.
 feuerzunft.ch.
 feuerzungen.ch.
 feufeu.ch.
@@ -796025,6 +796112,7 @@ fewo-marrei.ch.
 fewo-mieten.ch.
 fewo-mogelsberg.ch.
 fewo-muralto-palmiera.ch.
+fewo-mursaegler.ch.
 fewo-nautica.ch.
 fewo-oberiberg.ch.
 fewo-obersaxen.ch.
@@ -808349,7 +808437,6 @@ finsom.ch.
 finsora.ch.
 finsource.ch.
 finspacer.ch.
-finspectra.ch.
 finspex.ch.
 finspreads.ch.
 finsquare.ch.
@@ -809098,6 +809185,7 @@ fipsconsulting.ch.
 fipsi.ch.
 fipslernt.ch.
 fipsomat.ch.
+fipstime.ch.
 fipstudio.ch.
 fipstudiofischli.ch.
 fipsvizzera.ch.
@@ -810003,7 +810091,6 @@ firmen-schutzbriefe.ch.
 firmen-schweiz.ch.
 firmen-scout.ch.
 firmen-seelsorge.ch.
-firmen-seelsorger.ch.
 firmen-seminar.ch.
 firmen-seminare.ch.
 firmen-service.ch.
@@ -810349,6 +810436,7 @@ firmenmassagen.ch.
 firmenmedien.ch.
 firmenmonitor.ch.
 firmenmonitoring.ch.
+firmenmutation.ch.
 firmennachfolge.ch.
 firmennachfolgeportal.ch.
 firmennachfolger.ch.
@@ -810427,7 +810515,6 @@ firmenscout24.ch.
 firmenscouting.ch.
 firmenseele.ch.
 firmenseelsorge.ch.
-firmenseelsorger.ch.
 firmenseite.ch.
 firmenseiten.ch.
 firmenseminar.ch.
@@ -812404,6 +812491,7 @@ fischerpc.ch.
 fischerpersonal.ch.
 fischerpeter.ch.
 fischerpeterhans.ch.
+fischerpferde.ch.
 fischerphoto.ch.
 fischerpictures.ch.
 fischerpierre.ch.
@@ -814753,7 +814841,6 @@ fitness-planet.ch.
 fitness-plus.ch.
 fitness-praxis.ch.
 fitness-private.ch.
-fitness-products.ch.
 fitness-progress.ch.
 fitness-promotion.ch.
 fitness-racket-park.ch.
@@ -815065,7 +815152,6 @@ fitnessgiessen.ch.
 fitnessgisler.ch.
 fitnessgladiator.ch.
 fitnessgpt.ch.
-fitnessgrosshandel.ch.
 fitnessground.ch.
 fitnessgruppe-uzwil.ch.
 fitnessguru.ch.
@@ -818289,6 +818375,7 @@ flaschenregal.ch.
 flaschenshop.ch.
 flaschentasche.ch.
 flaschentauschsystem.ch.
+flaschentaxi.ch.
 flaschenundverschluesse.ch.
 flaschenverpackung.ch.
 flaschenverpackungen.ch.
@@ -819083,7 +819170,6 @@ flavore.ch.
 flavored.ch.
 flavorfactory.ch.
 flavorflav.ch.
-flavorflow.ch.
 flavorinnovation.ch.
 flavorinnovations.ch.
 flavorist.ch.
@@ -821042,7 +821128,6 @@ flexpertise.ch.
 flexpet.ch.
 flexphone.ch.
 flexphysio.ch.
-flexplan.ch.
 flexpme.ch.
 flexpo.ch.
 flexpod.ch.
@@ -822800,6 +822885,7 @@ flobright.ch.
 flobstar.ch.
 flobumae.ch.
 flobundi.ch.
+flobyte.ch.
 floc-art.ch.
 floc.ch.
 floca-traveling.ch.
@@ -826072,7 +826158,6 @@ flowtool.ch.
 flowtools.ch.
 flowtou.ch.
 flowtr.ch.
-flowtrade.ch.
 flowtraders.ch.
 flowtrail.ch.
 flowtrails.ch.
@@ -827757,7 +827842,6 @@ flurinacare.ch.
 flurinadavidunterwegs.ch.
 flurinaduenki.ch.
 flurinaflurina.ch.
-flurinafrei.ch.
 flurinagarcia.ch.
 flurinagoerre.ch.
 flurinagutmann.ch.
@@ -830471,6 +830555,7 @@ fmtsamgt.ch.
 fmtueren.ch.
 fmturmalin.ch.
 fmu.ch.
+fmue-nas.ch.
 fmueller.ch.
 fmullerproduction.ch.
 fmuniversities.ch.
@@ -838380,6 +838465,7 @@ forensiklab.ch.
 forensikpraxis-olten.ch.
 forensiksargans.ch.
 forensiktagung.ch.
+forensio.ch.
 forensiq.ch.
 forensique.ch.
 forensis-treuhand.ch.
@@ -839926,7 +840012,6 @@ formations-antichute.ch.
 formations-aroma.ch.
 formations-bim.ch.
 formations-centre-tianshi.ch.
-formations-coaching-management.ch.
 formations-continues.ch.
 formations-dame-a-ames.ch.
 formations-de-premiers-secours.ch.
@@ -840710,6 +840795,7 @@ formumform.ch.
 formuna.ch.
 formunauts.ch.
 formundanders.ch.
+formunddetail.ch.
 formundfarb.ch.
 formundfaser.ch.
 formundfunktion.ch.
@@ -843069,6 +843155,7 @@ forwardtotheroots.ch.
 forwardtrust.ch.
 forwardvision.ch.
 forwardwith.ch.
+forwardwithanja.ch.
 forwardwork.ch.
 forwardz.ch.
 forware.ch.
@@ -848407,6 +848494,7 @@ fragilezurich.ch.
 fragingrid.ch.
 fragkaro.ch.
 fragki.ch.
+fragladina.ch.
 fraglexa.ch.
 fragli.ch.
 fragloris.ch.
@@ -848478,6 +848566,7 @@ fragoleinpiazza.ch.
 fragolik.ch.
 fragolin.ch.
 fragolino.ch.
+fragolm.ch.
 fragomen.ch.
 fragonard.ch.
 fragonia.ch.
@@ -853185,6 +853274,7 @@ fraufreitag.ch.
 fraufrey.ch.
 fraufriedberg.ch.
 fraufrieden.ch.
+fraufries.ch.
 fraufrisoerin.ch.
 fraufritz.ch.
 fraufroehlich.ch.
@@ -858185,6 +858275,7 @@ freizeitevents.ch.
 freizeitfabrik.ch.
 freizeitfilm.ch.
 freizeitfreunde.ch.
+freizeitfreundin.ch.
 freizeitfuehrer.ch.
 freizeitfuhrer.ch.
 freizeitgarten.ch.
@@ -862214,7 +862305,6 @@ friepol-malergeschaeft.ch.
 friepol.ch.
 frier.ch.
 frieri.ch.
-fries-and-friends.ch.
 fries-compta.ch.
 fries-consulting.ch.
 fries-ebike.ch.
@@ -862230,7 +862320,6 @@ fries-schneider.ch.
 fries-transporte.ch.
 fries.ch.
 friesandchicken.ch.
-friesandfriends.ch.
 friesarchitektur.ch.
 friesbau.ch.
 frieschampion.ch.
@@ -871795,7 +871884,6 @@ fungo.ch.
 fungolf-trophy.ch.
 fungolf.ch.
 fungonflables.ch.
-fungtok.ch.
 fungu.ch.
 fungun.ch.
 fungus-lausanne.ch.
@@ -872367,7 +872455,6 @@ funkzentrale.ch.
 funlab.ch.
 funland.ch.
 funlaser.ch.
-funlefay-mahena.ch.
 funli.ch.
 funliga.ch.
 funlight-productions.ch.
@@ -878018,6 +878105,7 @@ fyv.ch.
 fyve.ch.
 fyvecorp.ch.
 fyvestar.ch.
+fyvo.ch.
 fyx.ch.
 fyxn.ch.
 fyxus.ch.
@@ -879242,7 +879330,6 @@ gabbi-kola.ch.
 gabbi.ch.
 gabbia.ch.
 gabbianchibaar.ch.
-gabbiani.ch.
 gabbiano-exp.ch.
 gabbiano-wildegg.ch.
 gabbiano.ch.
@@ -879481,6 +879568,7 @@ gablok.ch.
 gablu.ch.
 gabmail.ch.
 gabmanufacture.ch.
+gabmende.ch.
 gabn.ch.
 gabnakh.ch.
 gabo-design.ch.
@@ -886532,6 +886620,7 @@ gao.ch.
 gaobao.ch.
 gaodaiviet.ch.
 gaoet.ch.
+gaola.ch.
 gaole.ch.
 gaona.ch.
 gaonet.ch.
@@ -894954,6 +895043,7 @@ gastroalbulasurses.ch.
 gastroallergen.ch.
 gastroalpin.ch.
 gastroalpin1.ch.
+gastroalto.ch.
 gastroaltstadt.ch.
 gastroambiente.ch.
 gastroamrosenberg.ch.
@@ -901622,7 +901712,6 @@ geekcavern.ch.
 geekcode.ch.
 geekdesign.ch.
 geekdom.ch.
-geeked.ch.
 geekend.ch.
 geekerama.ch.
 geekey.ch.
@@ -903942,6 +904031,8 @@ gelb-blau46.ch.
 gelb-rot-blau.ch.
 gelb-schwarz-sh.ch.
 gelb.ch.
+gelba.ch.
+gelbach.ch.
 gelbart.ch.
 gelbarts.ch.
 gelbatterien.ch.
@@ -905571,6 +905662,7 @@ gemeinsam-lesen.ch.
 gemeinsam-nachhaltig.ch.
 gemeinsam-ordnen.ch.
 gemeinsam-pferdestark.ch.
+gemeinsam-pflegen.ch.
 gemeinsam-profitieren.ch.
 gemeinsam-rauchfrei.ch.
 gemeinsam-retten-wir-leben.ch.
@@ -905626,13 +905718,16 @@ gemeinsamearchitektur.ch.
 gemeinsameinsam.ch.
 gemeinsamengagiert.ch.
 gemeinsamentscheiden.ch.
+gemeinsamepflege.ch.
 gemeinsamerfolgreich.ch.
 gemeinsamerinnern.ch.
 gemeinsamerwachen.ch.
+gemeinsames-pflegen.ch.
 gemeinsames-pruefen.ch.
 gemeinsames-sorgerecht.ch.
 gemeinsames-wirken.ch.
 gemeinsamesentfelden.ch.
+gemeinsamespflegen.ch.
 gemeinsamesrezeptbuch.ch.
 gemeinsamessorgerecht.ch.
 gemeinsamfit.ch.
@@ -905676,6 +905771,7 @@ gemeinsammehrchancengegenkrebs.ch.
 gemeinsamnachhaltig.ch.
 gemeinsamneuezeitenleben.ch.
 gemeinsamobil.ch.
+gemeinsampflegen.ch.
 gemeinsamplus.ch.
 gemeinsampraxis.ch.
 gemeinsamraus.ch.
@@ -905919,7 +906015,6 @@ gemini1e.ch.
 gemini24.ch.
 geminiapotheke.ch.
 geminic.ch.
-geminicoaching.ch.
 geminiconcept.ch.
 geminifiduciaria.ch.
 geminii.ch.
@@ -908833,6 +908928,7 @@ geneve-shiatsu.ch.
 geneve-shinagawa.ch.
 geneve-shotokan.ch.
 geneve-skitransfer.ch.
+geneve-snb.ch.
 geneve-soin-beaute.ch.
 geneve-solidaire.ch.
 geneve-sophrologie.ch.
@@ -910129,6 +910225,7 @@ gent.ch.
 gent8x.ch.
 genta-care.ch.
 genta-cloud.ch.
+genta-drive.ch.
 genta-laurent.ch.
 genta.ch.
 gentacloud.ch.
@@ -916613,6 +916710,7 @@ gesetzes-luecke.ch.
 gesetzeskommentar.ch.
 gesetzeskonformitaet.ch.
 gesetzesluecke.ch.
+gesetzesradar.ch.
 gesetzessammlung.ch.
 gesetzestext.ch.
 gesetzestexte.ch.
@@ -917566,6 +917664,7 @@ gestuet-lully.ch.
 gestuet-ruetimann.ch.
 gestuet-seeruecken.ch.
 gestuet-staufberg.ch.
+gestuet.ch.
 gestuetbommerten.ch.
 gestuete.ch.
 gestuetsandrose.ch.
@@ -919618,6 +919717,7 @@ get-on-board.ch.
 get-on.ch.
 get-online.ch.
 get-onlinemedia.ch.
+get-organized.ch.
 get-out-escape.ch.
 get-out.ch.
 get-outdoor.ch.
@@ -919866,6 +919966,7 @@ getbiz.ch.
 getbizio.ch.
 getblend.ch.
 getblk.ch.
+getbloom.ch.
 getbluetens.ch.
 getbodyposi.ch.
 getbonbon.ch.
@@ -919902,7 +920003,6 @@ getcareerly.ch.
 getcars.ch.
 getcasa.ch.
 getcase.ch.
-getcash.ch.
 getcatchbox.ch.
 getcater.ch.
 getcere.ch.
@@ -920274,7 +920374,6 @@ getleger.ch.
 getlenses.ch.
 getlev.ch.
 getlevira.ch.
-getlibra.ch.
 getlide.ch.
 getlife.ch.
 getlifegoing.ch.
@@ -921307,6 +921406,7 @@ getzmannholzbau.ch.
 getzmannstyles.ch.
 getzner.ch.
 getzway.ch.
+getzwego.ch.
 getzwip.ch.
 getzyvictos.ch.
 geu-duebendorf.ch.
@@ -921400,7 +921500,6 @@ gevolue.ch.
 gevolution.ch.
 gevor.ch.
 gevorgyan.ch.
-gevos.ch.
 gevote.ch.
 gevousaide.ch.
 gevrey-chambertin.ch.
@@ -924144,6 +924243,7 @@ ghaisas.ch.
 ghali.ch.
 ghalia-autohandel.ch.
 ghalia.ch.
+ghalimedia.ch.
 ghalouni.ch.
 gham-training.ch.
 ghamari.ch.
@@ -926390,6 +926490,7 @@ gifthampers.ch.
 gifthub.ch.
 gifthuettli.ch.
 gifti.ch.
+giftig.ch.
 giftinabox.ch.
 gifting.ch.
 giftio.ch.
@@ -930865,6 +930966,7 @@ gitesdesuisse.ch.
 gitesdetreyvaux.ch.
 giteserge.ch.
 gitfet.ch.
+gitflow.ch.
 gitforte.ch.
 gitfrog.ch.
 gitg.ch.
@@ -938096,7 +938198,6 @@ globuli.ch.
 globuli4u.ch.
 globuli77.ch.
 globulikraft.ch.
-globulis.ch.
 globulix.ch.
 globull.ch.
 globulo.ch.
@@ -939824,6 +939925,7 @@ gluehwerk.ch.
 gluehwii.ch.
 gluehwoermli.ch.
 gluehwuermchen.ch.
+gluehwuermli.ch.
 gluehwurm.ch.
 gluehwy.ch.
 gluehzauber.ch.
@@ -942580,6 +942682,7 @@ goal11.ch.
 goalamo.ch.
 goaland.ch.
 goalandwin.ch.
+goalasso.ch.
 goalclicker.ch.
 goalcloud.ch.
 goalclub.ch.
@@ -946130,6 +946233,7 @@ goldentrails.ch.
 goldentreasures.ch.
 goldentree.ch.
 goldentreegroup.ch.
+goldentreemassage.ch.
 goldentrefle.ch.
 goldentriangletattoo.ch.
 goldentribe.ch.
@@ -955204,6 +955308,7 @@ gradinger.ch.
 gradingswiss.ch.
 gradingworld.ch.
 gradino.ch.
+gradins.ch.
 gradiom.ch.
 gradion.ch.
 gradior.ch.
@@ -962716,7 +962821,6 @@ greenthecity.ch.
 greenthings.ch.
 greenthumb-led.ch.
 greenthumb-lighting.ch.
-greenthumb-switzerland.ch.
 greenthumb.ch.
 greenticket.ch.
 greentide.ch.
@@ -965200,6 +965304,7 @@ grill-waermetechnik.ch.
 grill-welt.ch.
 grill-werk.ch.
 grill-werkstatt.ch.
+grill-zangen.ch.
 grill-zone.ch.
 grill.ch.
 grill24.ch.
@@ -966343,7 +966448,6 @@ grischaprint.ch.
 grischaproductions.ch.
 grischaprojekt.ch.
 grischarecycling.ch.
-grischareinigung.ch.
 grischareisen.ch.
 grischarestaurant.ch.
 grischart.ch.
@@ -968295,6 +968399,7 @@ grottocarossa.ch.
 grottocastagneto.ch.
 grottocastagnetobre.ch.
 grottocavicc.ch.
+grottoceneri.ch.
 grottocentena.ch.
 grottocircolosociale.ch.
 grottocontrattempi.ch.
@@ -970958,7 +971063,6 @@ gruenesblatt.ch.
 grueneschnauze.ch.
 grueneschulebasel.ch.
 grueneschwyz.ch.
-grueneseele.ch.
 grueneseiten.ch.
 grueneserleben.ch.
 gruenesflachdach.ch.
@@ -972987,6 +973091,7 @@ gsch.ch.
 gschaad.ch.
 gschaedigt.ch.
 gschaefer.ch.
+gschaeftli.ch.
 gschaeftrennt.ch.
 gschaefts-zmorge.ch.
 gschaengg-grotte.ch.
@@ -976457,6 +976562,7 @@ guessladder.ch.
 guessow.ch.
 guessr.ch.
 guesss.ch.
+guesssme.ch.
 guessthat.ch.
 guessthecountry.ch.
 guessthepicture.ch.
@@ -976667,7 +976773,6 @@ guetgrund.ch.
 gueth.ch.
 gueti-fahrt.ch.
 gueti-glace.ch.
-gueti-hand.ch.
 guetibasics.ch.
 guetichuchi.ch.
 gueticino.ch.
@@ -977391,6 +977496,7 @@ guide-habitat.ch.
 guide-haccp.ch.
 guide-hrm.ch.
 guide-hub.ch.
+guide-idc.ch.
 guide-imboden-bike.ch.
 guide-immobilier.ch.
 guide-inspections-techniques.ch.
@@ -978187,7 +978293,6 @@ guiramand.ch.
 guirca.ch.
 guircacreations.ch.
 guirec.ch.
-guirlande-noel-suisse.ch.
 guirlande.ch.
 guirlandes.ch.
 guironnet.ch.
@@ -980550,6 +980655,8 @@ guthauswartung.ch.
 guthealth.ch.
 gutheinz.ch.
 guthelectro.ch.
+gutheritage.ch.
+gutheritagecapitial.ch.
 guthertz.ch.
 gutherz.ch.
 guthess.ch.
@@ -981238,6 +981345,7 @@ guzzoni.ch.
 gv-abstimmung.ch.
 gv-affoltern.ch.
 gv-anmeldung.ch.
+gv-autopilot.ch.
 gv-autovermietung.ch.
 gv-b.ch.
 gv-baar.ch.
@@ -981299,6 +981407,7 @@ gv-partner.ch.
 gv-penthesilea.ch.
 gv-pfisterhoelzli.ch.
 gv-pilatus.ch.
+gv-protokoll.ch.
 gv-psnv-al.ch.
 gv-r.ch.
 gv-reinach.ch.
@@ -981533,6 +981642,7 @@ gvatravelagency.ch.
 gvatva.ch.
 gvauntold.ch.
 gvautomobiles.ch.
+gvautopilot.ch.
 gvav.ch.
 gvavi.ch.
 gvavoixoff.ch.
@@ -981813,6 +981923,7 @@ gvpb.ch.
 gvpilatus.ch.
 gvplus.ch.
 gvpro.ch.
+gvprotokoll.ch.
 gvq.ch.
 gvr-messer.ch.
 gvr-romanshorn.ch.
@@ -988025,6 +988136,7 @@ hadigern.ch.
 hadigseh.ch.
 hadihallouche.ch.
 hadihuber.ch.
+hadijoin.ch.
 hadik.ch.
 hadilipslounge.ch.
 hadimaschinenbau.ch.
@@ -992508,6 +992620,7 @@ halfthestoryinpd.ch.
 halftime.ch.
 halftimeagency.ch.
 halftimenerds.ch.
+halfton.ch.
 halftone.ch.
 halfunit.ch.
 halfway.ch.
@@ -995459,6 +995572,7 @@ handelschweiz.ch.
 handelscorner.ch.
 handelsdaten.ch.
 handelsdiplom.ch.
+handelsexperte.ch.
 handelsfinanzierung.ch.
 handelsfirma.ch.
 handelsfirmen.ch.
@@ -999984,6 +1000098,7 @@ happy-kitty.ch.
 happy-l-autoecole.ch.
 happy-land.ch.
 happy-landing.ch.
+happy-layers.ch.
 happy-learning.ch.
 happy-leben.ch.
 happy-lemon.ch.
@@ -1000923,7 +1001038,6 @@ happynotdown.ch.
 happynumbers.ch.
 happynurse.ch.
 happynuss.ch.
-happyo.ch.
 happyoase.ch.
 happyoffice.ch.
 happyofficeday.ch.
@@ -1004475,6 +1004589,8 @@ haslital.ch.
 haslital1971.ch.
 haslitalbergbahnen.ch.
 haslitalbier.ch.
+haslitaler-bienenhonig.ch.
+haslitaler-biennenhonig.ch.
 haslitaler-paeckli.ch.
 haslitalerholzkreation.ch.
 haslitalferien.ch.
@@ -1004753,7 +1004869,6 @@ hathor.ch.
 hathorcapital.ch.
 hathors.ch.
 hathorspace.ch.
-hathschi.ch.
 hathun.ch.
 hathut.ch.
 hati.ch.
@@ -1008145,6 +1008260,7 @@ hausrogue.ch.
 hausrosengarten.ch.
 hausrotten.ch.
 hausruedi.ch.
+hausrundgang.ch.
 hauss-gmbh.ch.
 haussabina.ch.
 haussaentisblick.ch.
@@ -1008419,6 +1008535,7 @@ haustechnikservice-oberholzer.ch.
 haustechnikshop.ch.
 haustechnikshop24.ch.
 haustechniksteiner.ch.
+haustechniksupport.ch.
 haustechniktreuhand.ch.
 haustechnikwasser.ch.
 haustechnikzentrum.ch.
@@ -1008683,13 +1008800,10 @@ hausverkauf3000.ch.
 hausverkauf360.ch.
 hausverkaufbern.ch.
 hausverkaufen-bern.ch.
-hausverkaufen-schweiz.ch.
 hausverkaufen.ch.
 hausverkaufen24.ch.
 hausverkaufenlangnauamalbis.ch.
-hausverkaufennacherbe.ch.
 hausverkaufenohnemakler.ch.
-hausverkaufenscheidung.ch.
 hausverkaufenschweiz.ch.
 hausverkaufluzern.ch.
 hausverkaufplan.ch.
@@ -1010263,6 +1010377,7 @@ haydenvac.ch.
 haydesk.ch.
 haydi.ch.
 haydin.ch.
+haydipos.ch.
 haydn.ch.
 haydns.ch.
 haydo.ch.
@@ -1013032,7 +1013147,6 @@ headhandheart.ch.
 headhands.ch.
 headhearthand.ch.
 headholding.ch.
-headhunt.ch.
 headhunter-aargau.ch.
 headhunter-datenbank.ch.
 headhunter-detailhandel.ch.
@@ -1014105,6 +1014219,7 @@ healthiness.ch.
 healthinessfortwo.ch.
 healthinfo.ch.
 healthinfosystem.ch.
+healthinharmony.ch.
 healthinmind.ch.
 healthinmotion.ch.
 healthinnotec.ch.
@@ -1016192,6 +1016307,7 @@ hebeli.ch.
 hebellieder.ch.
 hebelnoten.ch.
 hebelprodukte.ch.
+hebelradar.ch.
 hebelstiftung.ch.
 hebeltrade.ch.
 hebeltrader.ch.
@@ -1019507,6 +1019623,7 @@ heimcare.ch.
 heimcheck.ch.
 heimchen.ch.
 heimcho.ch.
+heimcloud.ch.
 heimcoaching.ch.
 heimcoiffeuse.ch.
 heimcomputer.ch.
@@ -1023303,6 +1023420,7 @@ helixfiduciary.ch.
 helixforte.ch.
 helixgold.ch.
 helixhealth.ch.
+helixhub.ch.
 helixia.ch.
 helixio.ch.
 helixis.ch.
@@ -1023975,6 +1024093,7 @@ hellolachauxdefonds.ch.
 hellolayna.ch.
 helloleadrise.ch.
 hellolease.ch.
+hellolepac.ch.
 hellolife.ch.
 hellolingo.ch.
 hellolisa.ch.
@@ -1025615,7 +1025734,6 @@ helvetcustom.ch.
 helvetcyber.ch.
 helvetdata.ch.
 helvetdigital.ch.
-helvete-initiative-association.ch.
 helvete-initiative.ch.
 helvete.ch.
 helvetea.ch.
@@ -1026281,6 +1026399,7 @@ helvetic-design.ch.
 helvetic-developments.ch.
 helvetic-digital-services.ch.
 helvetic-digital.ch.
+helvetic-drop.ch.
 helvetic-dynamics.ch.
 helvetic-ec.ch.
 helvetic-economy.ch.
@@ -1027317,6 +1027436,7 @@ helvetrans.ch.
 helvetransport.ch.
 helvetras.ch.
 helvetreis.ch.
+helvetreu.ch.
 helvetrh.ch.
 helvetrip.ch.
 helvetrips.ch.
@@ -1028383,7 +1028503,6 @@ hennenwohl.ch.
 henner.ch.
 henneri.ch.
 hennerkes.ch.
-hennersearch.ch.
 hennes.ch.
 henneseckel.ch.
 hennesen.ch.
@@ -1030990,6 +1031109,7 @@ herolinda.ch.
 herolive.ch.
 heromarketing.ch.
 herome.ch.
+heron-flow.ch.
 heron-web-design.ch.
 heron.ch.
 heronadvisors.ch.
@@ -1038712,6 +1038832,7 @@ highboard.ch.
 highbooking.ch.
 highborncpm.ch.
 highborninvest.ch.
+highbreed.ch.
 highbridge-travel.ch.
 highbrow.ch.
 highbuddy.ch.
@@ -1045055,6 +1045176,7 @@ hmg.ch.
 hmgarage-matzingen.ch.
 hmgcom.ch.
 hmgconstruction.ch.
+hmgehrig.ch.
 hmgerueste.ch.
 hmgl.ch.
 hmgm.ch.
@@ -1045217,7 +1045339,6 @@ hmr-tax-zuerich.ch.
 hmr-treuhand-zuerich.ch.
 hmr-treuhand.ch.
 hmr.ch.
-hmrcgov.ch.
 hmrcloud.ch.
 hmrconsult.ch.
 hmrdecoration.ch.
@@ -1047206,7 +1047327,6 @@ hochzeit-chur.ch.
 hochzeit-claudiaundpascal.ch.
 hochzeit-corinne-timo.ch.
 hochzeit-d-und-m.ch.
-hochzeit-daniela-christian.ch.
 hochzeit-daniela-stefan.ch.
 hochzeit-dankeskarte.ch.
 hochzeit-dankeskarten.ch.
@@ -1048826,6 +1048946,7 @@ hoehenklinik.ch.
 hoehenkliniken.ch.
 hoehenkrank.ch.
 hoehenkurve.ch.
+hoehenlinie.ch.
 hoehenlinien.ch.
 hoehenluft.ch.
 hoehenlungenoedem.ch.
@@ -1049291,7 +1049412,6 @@ hoergeraet24.ch.
 hoergeraete-0-franken.ch.
 hoergeraete-akustik.ch.
 hoergeraete-akustiker.ch.
-hoergeraete-batterie.ch.
 hoergeraete-batterien.ch.
 hoergeraete-batterien24.ch.
 hoergeraete-berater.ch.
@@ -1053881,7 +1054001,6 @@ hols-app.ch.
 hols-dir-us-mim-woelchli.ch.
 hols.ch.
 holsab.ch.
-holsain.ch.
 holsapp.ch.
 holsboer-residences.ch.
 holsboer.ch.
@@ -1056794,6 +1056913,7 @@ holzwieshof.ch.
 holzwilli.ch.
 holzwirkstatt.ch.
 holzwirtschaft.ch.
+holzwissen.ch.
 holzwoerk.ch.
 holzwohnunglyss.ch.
 holzwolle.ch.
@@ -1057780,7 +1057900,6 @@ homecareinternational.ch.
 homecarejura.ch.
 homecaremaintenance.ch.
 homecaremaska.ch.
-homecaremedical.ch.
 homecarena.ch.
 homecareonline.ch.
 homecarephysiotherapie.ch.
@@ -1057891,6 +1058010,7 @@ homecraftery.ch.
 homecraftrolyan-partner.ch.
 homecreation.ch.
 homecrete.ch.
+homecrew.ch.
 homecrypto.ch.
 homectrl.ch.
 homecube.ch.
@@ -1058360,6 +1058480,7 @@ homelog.ch.
 homelogic.ch.
 homelogistik.ch.
 homelook.ch.
+homeloop.ch.
 homelove.ch.
 homelovers.ch.
 homeluxe.ch.
@@ -1059395,6 +1059516,7 @@ homevision-realestate.ch.
 homevision.ch.
 homevisionimmobilier.ch.
 homevisions.ch.
+homevisiq.ch.
 homevisit-immobilien.ch.
 homevisit.ch.
 homevisiting.ch.
@@ -1063189,6 +1063311,7 @@ horotec.ch.
 horovia.ch.
 horovitz.ch.
 horowitz.ch.
+horowitzv.ch.
 horozon.ch.
 horozov.ch.
 horoztepe.ch.
@@ -1071000,7 +1071123,6 @@ how2switzerland.ch.
 how2talk.ch.
 how2tutorial.ch.
 how42.ch.
-howa-boote.ch.
 howa.ch.
 howaboote.ch.
 howabout.ch.
@@ -1071070,6 +1071192,7 @@ howdy.ch.
 howdydrinks.ch.
 howdymate.ch.
 howdytea.ch.
+howe-geruestbau.ch.
 howe-immo.ch.
 howe.ch.
 howeas.ch.
@@ -1071964,6 +1072087,7 @@ hpsacher.ch.
 hpsbern.ch.
 hpsbrunner.ch.
 hpsburgdorf.ch.
+hpsca.ch.
 hpsch.ch.
 hpschaffner.ch.
 hpschefer.ch.
@@ -1072467,6 +1072591,7 @@ hr-monitor.ch.
 hr-monkeys.ch.
 hr-mosaic.ch.
 hr-move.ch.
+hr-mutation.ch.
 hr-nach-mass.ch.
 hr-naviga.ch.
 hr-ne.ch.
@@ -1073244,6 +1073369,7 @@ hrmtax.ch.
 hrmundleadership.ch.
 hrmusic-news.ch.
 hrmusic.ch.
+hrmutation.ch.
 hrmzertifizierung.ch.
 hrn.ch.
 hrnachmass.ch.
@@ -1073499,6 +1073625,7 @@ hrundzahlen.ch.
 hrunplugged.ch.
 hrupdate.ch.
 hruschka.ch.
+hruservices.ch.
 hruska-plochan.ch.
 hruska.ch.
 hruskova.ch.
@@ -1074006,6 +1074133,7 @@ hsg-lunchclub.ch.
 hsg-meal-prep.ch.
 hsg-moodle.ch.
 hsg-moot.ch.
+hsg-retail-tech.ch.
 hsg-revival.ch.
 hsg-rooms.ch.
 hsg-schmucki.ch.
@@ -1074637,7 +1074765,6 @@ htagg.ch.
 htagnet.ch.
 htapp.ch.
 htarrosage.ch.
-htartari.ch.
 htaundercontrol.ch.
 htax.ch.
 htb-ag.ch.
@@ -1075072,6 +1075199,7 @@ huahin-ferien.ch.
 huahin-immobilien.ch.
 huahin-villa.ch.
 huahin.ch.
+huahinauswandern.ch.
 huahinvilla.ch.
 huakai.ch.
 hualong-schuler.ch.
@@ -1075518,6 +1075646,7 @@ huber-pflanzen.ch.
 huber-physio.ch.
 huber-praezisionsmechanik.ch.
 huber-prozessberatung.ch.
+huber-psychotherapie.ch.
 huber-rechtsanwalt.ch.
 huber-reinigungen.ch.
 huber-reisen.ch.
@@ -1075947,6 +1076076,7 @@ hubhub.ch.
 hubi-bienz.ch.
 hubi-darters.ch.
 hubi-digital.ch.
+hubi-games.ch.
 hubi-montagen.ch.
 hubi-reinigung.ch.
 hubi-reinigungen.ch.
@@ -1075990,6 +1076120,7 @@ hubit.ch.
 hubitech.ch.
 hubits.ch.
 hubituning.ch.
+hubiundpix.ch.
 hubivietnam.ch.
 hubiwetter-sirnach.ch.
 hubix.ch.
@@ -1076484,7 +1076615,6 @@ hueftzentrumbasel.ch.
 huefyse.ch.
 huege.ch.
 huegeiss.ch.
-huegel-power.ch.
 huegel-raum.ch.
 huegelball.ch.
 huegelhaus.ch.
@@ -1078482,6 +1078612,7 @@ huluu.ch.
 hulx.ch.
 huly.ch.
 hulya-hofmann.ch.
+hulya.ch.
 hulyaknits.ch.
 hulzebos.ch.
 hum-aid.ch.
@@ -1079525,6 +1079656,7 @@ humbeljoel.ch.
 humbellights.ch.
 humbelprojects.ch.
 humbels-fonduehuette.ch.
+humbels.ch.
 humbelthaimassage.ch.
 humbelwood.ch.
 humbert-consulting.ch.
@@ -1084455,6 +1084587,7 @@ hw-team.ch.
 hw-tec.ch.
 hw-treibstoffe.ch.
 hw-treuhand.ch.
+hw-ts.ch.
 hw-vertex.ch.
 hw1.ch.
 hw18.ch.
@@ -1085107,6 +1085240,7 @@ hybrotech.ch.
 hybrox.ch.
 hybrun.ch.
 hybrydperformancelab.ch.
+hybstrong.ch.
 hybumad.ch.
 hyc.ch.
 hycannhealth.ch.
@@ -1086346,7 +1086480,6 @@ hylia.ch.
 hylight.ch.
 hyline.ch.
 hylite.ch.
-hyliversum.ch.
 hyll-holding.ch.
 hyll.ch.
 hylle.ch.
@@ -1089075,6 +1089208,7 @@ hypothekenzinsen-vergleich.ch.
 hypothekenzinsen.ch.
 hypothekenzone.ch.
 hypothekenzweitmeinung.ch.
+hypotheker.ch.
 hypothekfinanzierung.ch.
 hypothekguide.ch.
 hypotheki.ch.
@@ -1089293,9 +1089427,7 @@ hyrox-zuerich.ch.
 hyrox-zug.ch.
 hyrox.ch.
 hyrox24.ch.
-hyroxbasel.ch.
 hyroxbern.ch.
-hyroxbootcamp.ch.
 hyroxcamp.ch.
 hyroxcdf.ch.
 hyroxcoach.ch.
@@ -1091347,7 +1091479,6 @@ iagoblackdiamond.ch.
 iagon.ch.
 iagr.ch.
 iagri.ch.
-iagvisuals.ch.
 iagx.ch.
 iagz.ch.
 iah.ch.
@@ -1091606,7 +1091737,6 @@ iamlucy.ch.
 iamluxury.ch.
 iamm.ch.
 iammartinarnold.ch.
-iamme.ch.
 iammholding.ch.
 iammichel.ch.
 iammodels.ch.
@@ -1098503,6 +1098633,7 @@ idflex.ch.
 idflix.ch.
 idflow.ch.
 idfmr.ch.
+idforgelab.ch.
 idforswiss.ch.
 idfoto.ch.
 idfun.ch.
@@ -1099679,6 +1099810,8 @@ ifaco.ch.
 ifaconseils.ch.
 ifaconsulting.ch.
 ifactives.ch.
+ifacture.ch.
+ifactures.ch.
 ifaedler.ch.
 ifaengi.ch.
 ifafortbildung.ch.
@@ -1102514,7 +1102647,6 @@ ihassler.ch.
 ihassociates.ch.
 ihasz.ch.
 ihat.ch.
-ihatecats.ch.
 ihateegencia.ch.
 ihatehorizon.ch.
 ihatehorizontv.ch.
@@ -1104008,6 +1104140,7 @@ iisbaertraining.ch.
 iische-strom.ch.
 iischepark.ch.
 iischers-brigerbad.ch.
+iischers-handwaer.ch.
 iischers-wasser.ch.
 iischers-zermatt.ch.
 iischers.ch.
@@ -1109687,6 +1109820,7 @@ imhintergrund.ch.
 imhirtenstall.ch.
 imho.ch.
 imhochrain.ch.
+imhof-abaecherli.ch.
 imhof-ag.ch.
 imhof-akustik.ch.
 imhof-aliaj.ch.
@@ -1110765,7 +1110899,6 @@ immich.ch.
 immigrant.ch.
 immigranten.ch.
 immigrants.ch.
-immigrate.ch.
 immigrateswiss.ch.
 immigration-lawyer.ch.
 immigration-limitee.ch.
@@ -1111341,6 +1111474,7 @@ immo-inside.ch.
 immo-insider.ch.
 immo-insight.ch.
 immo-insights.ch.
+immo-inspektion.ch.
 immo-intelligence.ch.
 immo-interlaken.ch.
 immo-invest-consult.ch.
@@ -1112240,6 +1112374,7 @@ immoagence.ch.
 immoagency.ch.
 immoagenda.ch.
 immoagent.ch.
+immoagent24.ch.
 immoagents.ch.
 immoagentur.ch.
 immoagenzia.ch.
@@ -1114022,6 +1114157,7 @@ immobilienrechtler.ch.
 immobilienrechtschutz.ch.
 immobilienrechtschutzversicherung.ch.
 immobilienrechtsschutz.ch.
+immobilienredakteur.ch.
 immobilienregister.ch.
 immobilienreinigung.ch.
 immobilienreinigungen.ch.
@@ -1115605,7 +1115741,6 @@ immoid.ch.
 immoidea-sa.ch.
 immoideal.ch.
 immoident.ch.
-immoigel.ch.
 immoilad.ch.
 immoileisa.ch.
 immoimagination.ch.
@@ -1115748,6 +1115883,7 @@ immokontor.ch.
 immokonzept.ch.
 immokosmos.ch.
 immokra.ch.
+immokraft.ch.
 immokraken.ch.
 immokralle.ch.
 immokraus.ch.
@@ -1116503,6 +1116639,7 @@ immor3.ch.
 immora-ag.ch.
 immora.ch.
 immoracare360.ch.
+immoradar-app.ch.
 immoradar.ch.
 immoradar24.ch.
 immoradius.ch.
@@ -1116625,7 +1116762,6 @@ immortal-asthetic.ch.
 immortal-legends-hdc.ch.
 immortal.ch.
 immortalart.ch.
-immortalis.ch.
 immortalise.ch.
 immortality.ch.
 immortalnyc.ch.
@@ -1121350,6 +1121486,7 @@ in-date.ch.
 in-deco.ch.
 in-deed.ch.
 in-deine-kraft.ch.
+in-deinem-element.ch.
 in-deiner-naehe.ch.
 in-deko.ch.
 in-dekor.ch.
@@ -1123262,6 +1123399,7 @@ indeet.ch.
 indefent.ch.
 indefentra.ch.
 indego.ch.
+indeinemelement.ch.
 indeinemnamen.ch.
 indeinerkraft.ch.
 indeinermitte.ch.
@@ -1128731,6 +1128869,7 @@ informa-romana.ch.
 informa-shape.ch.
 informa-solar.ch.
 informa.ch.
+informaccess.ch.
 informaction.ch.
 informadent.ch.
 informadorchile.ch.
@@ -1130303,6 +1130442,7 @@ infrasuite.ch.
 infrasupport.ch.
 infrasvizzera.ch.
 infraswiss-produkte.ch.
+infraswiss.ch.
 infrasys.ch.
 infrate.ch.
 infratec-haustechnik.ch.
@@ -1130678,7 +1130818,6 @@ ingenics-services.ch.
 ingenics.ch.
 ingenicsservices.ch.
 ingenie.ch.
-ingenieau.ch.
 ingenierie-civile.ch.
 ingenierie-immobiliere.ch.
 ingenierie-informatique.ch.
@@ -1131813,7 +1131952,6 @@ initiative-ssr-non.ch.
 initiative-ssr.ch.
 initiative-stop-abus-asile.ch.
 initiative-successions-non.ch.
-initiative-suisse.ch.
 initiative-sur-l-alimentation.ch.
 initiative-sur-la-formation-oui.ch.
 initiative-sur-la-neutralite-non.ch.
@@ -1132492,6 +1132630,7 @@ inked-nation.ch.
 inkedin-tattoo.ch.
 inkedin.ch.
 inkednation.ch.
+inkedpink.ch.
 inkedsoul.ch.
 inkedsoulswitzerland.ch.
 inkeep.ch.
@@ -1132683,7 +1132822,6 @@ inko-planner.ch.
 inko-pro.ch.
 inko-reha.ch.
 inko-shop.ch.
-inko-spor.ch.
 inko-tattoo.ch.
 inko.ch.
 inko4you.ch.
@@ -1134944,6 +1135082,7 @@ innovadogs.ch.
 innovadon.ch.
 innovadvisory.ch.
 innovae.ch.
+innovaenergy.ch.
 innovaer.ch.
 innovaestate.ch.
 innovaestheticmed.ch.
@@ -1140087,6 +1140226,7 @@ institutbim.ch.
 institutbiochimiquesa.ch.
 institutbiosphere.ch.
 institutbiosystemique.ch.
+institutbodenmann.ch.
 institutbrumedanges.ch.
 institutbulle.ch.
 institutbymagaly.ch.
@@ -1142857,6 +1142997,7 @@ intercambio.ch.
 intercantonal.ch.
 intercap.ch.
 intercapital.ch.
+intercar-clean.ch.
 intercar.ch.
 intercarbide.ch.
 intercard.ch.
@@ -1144108,6 +1144249,7 @@ intermercato.ch.
 intermet.ch.
 intermet2.ch.
 intermetal.ch.
+intermetall.ch.
 intermetaux.ch.
 intermetis.ch.
 intermetric.ch.
@@ -1144245,7 +1144387,6 @@ international-cloud-machines.ch.
 international-coaching-experts.ch.
 international-coaching-solutions.ch.
 international-conservatoire-of-horology.ch.
-international-constellation.ch.
 international-cooperation.ch.
 international-counsel.ch.
 international-counseling.ch.
@@ -1146270,6 +1146411,7 @@ intime-momente.ch.
 intime-transporte.ch.
 intime-weisheiten.ch.
 intime.ch.
+intimea.ch.
 intimedessous.ch.
 intimeevents.ch.
 intimejobs.ch.
@@ -1152720,7 +1152862,6 @@ irinasurdo.ch.
 irinateles.ch.
 irinathepeanut.ch.
 irinatschuemperlin.ch.
-irinaundraphi.ch.
 irinaundyves.ch.
 irinaungureanu.ch.
 irinavardeli.ch.
@@ -1153658,7 +1153799,6 @@ ironwolves.ch.
 ironwood-experience.ch.
 ironwood.ch.
 ironwork.ch.
-ironworld.ch.
 ironwren.ch.
 irony.ch.
 ironyard.ch.
@@ -1156361,6 +1156501,7 @@ isma-bern.ch.
 isma-group.ch.
 isma-immo.ch.
 isma.ch.
+ismabarber.ch.
 ismaboyzer.ch.
 ismac.ch.
 ismacontrolli.ch.
@@ -1156463,7 +1156604,6 @@ ismile4u.ch.
 ismishop.ch.
 isml.ch.
 ismmarbrier.ch.
-ismo-digital.ch.
 ismo.ch.
 ismoag.ch.
 ismokeking.ch.
@@ -1157227,8 +1157367,6 @@ isorenov.ch.
 isorenova-oberland.ch.
 isorenova-unterland.ch.
 isorenova.ch.
-isorenovaag.ch.
-isorenovaoberland.ch.
 isorenti.ch.
 isoresinacolor.ch.
 isoresine.ch.
@@ -1157481,6 +1157619,7 @@ ispeakenglish.ch.
 ispeaker.ch.
 ispeakspokespoken.ch.
 ispeakup4u.ch.
+ispeed88au.ch.
 ispeg.ch.
 ispen.ch.
 ispenda.ch.
@@ -1159296,6 +1159435,7 @@ it-service-sebe.ch.
 it-service.ch.
 it-service24.ch.
 it-service4u.ch.
+it-servicecenter.ch.
 it-servicedesk.ch.
 it-serviceplan.ch.
 it-servicepoint.ch.
@@ -1164088,7 +1164228,6 @@ ivorynails.ch.
 ivoryspeed.ch.
 ivoryswiss.ch.
 ivos.ch.
-ivosaccomanno.ch.
 ivoscapuns.ch.
 ivoschenker.ch.
 ivoschildknecht.ch.
@@ -1164581,7 +1164720,6 @@ iwine.ch.
 iwink.ch.
 iwinterthur.ch.
 iwinvn.ch.
-iwipno.ch.
 iwir.ch.
 iwis-ketten.ch.
 iwis.ch.
@@ -1165995,6 +1166133,7 @@ ja-zur-schuetzi.ch.
 ja-zur-sozialpartnerschaft.ch.
 ja-zur-spitalplaung.ch.
 ja-zur-vignette.ch.
+ja-zur-wildhut.ch.
 ja-zurmaut.ch.
 ja-zz.ch.
 ja2011.ch.
@@ -1166456,6 +1166595,7 @@ jackpot-city.ch.
 jackpot-en-ligne.ch.
 jackpot-kugelschreiber.ch.
 jackpot-online.ch.
+jackpot-s.ch.
 jackpot-suisse.ch.
 jackpot.ch.
 jackpot1.ch.
@@ -1166618,6 +1166758,7 @@ jacktheripper.ch.
 jackthestyle.ch.
 jacktiger.ch.
 jacktoneguitars.ch.
+jacktran.ch.
 jackuccino.ch.
 jackullri.ch.
 jackundemma.ch.
@@ -1166873,6 +1167014,7 @@ jacotvins.ch.
 jacours.ch.
 jacoviello.ch.
 jacowebstudio.ch.
+jacpost.ch.
 jacpot.ch.
 jacpots.ch.
 jacq.ch.
@@ -1170686,7 +1170828,6 @@ janinehug.ch.
 janinehugentobler.ch.
 janineiff.ch.
 janineiten.ch.
-janineja.ch.
 janinejacoby.ch.
 janinejeger.ch.
 janinejenni.ch.
@@ -1172876,7 +1173017,6 @@ jasmin-und-michele.ch.
 jasmin-ursprung.ch.
 jasmin-waelchli.ch.
 jasmin-wellness.ch.
-jasmin-widmer.ch.
 jasmin-wiget.ch.
 jasmin-zingg.ch.
 jasmin.ch.
@@ -1174709,6 +1174849,7 @@ jbd.ch.
 jbdemierretransports.ch.
 jbdesign.ch.
 jbdesign2300.ch.
+jbdesign3d.ch.
 jbdesigns.ch.
 jbdeu.ch.
 jbdev.ch.
@@ -1174814,7 +1174955,6 @@ jbks.ch.
 jbl-audio.ch.
 jbl-luzern.ch.
 jbl-management.ch.
-jbl-sanitaire-chauffage.ch.
 jbl.ch.
 jblab.ch.
 jblabs.ch.
@@ -1175045,6 +1175185,7 @@ jbus.ch.
 jbusch.ch.
 jbuss.ch.
 jbussmann.ch.
+jbustosconsulting.ch.
 jbutty.ch.
 jbv.ch.
 jbvalor.ch.
@@ -1181808,6 +1181949,7 @@ jgnr.ch.
 jgo.ch.
 jgoehring.ch.
 jgolf-simulator.ch.
+jgolf.ch.
 jgolfindoor.ch.
 jgolfmiete.ch.
 jgolfpanel.ch.
@@ -1182914,7 +1183056,6 @@ jj-industrialsolutions.ch.
 jj-iss.ch.
 jj-jossevel.ch.
 jj-net.ch.
-jj-photographie.ch.
 jj-sicherheit.ch.
 jj-spritzwerk.ch.
 jj-team.ch.
@@ -1183326,7 +1183467,6 @@ jkamalbis.ch.
 jkandco.ch.
 jkanime.ch.
 jkappeler.ch.
-jkaufmann.ch.
 jkautomobile.ch.
 jkavocat.ch.
 jkavocats.ch.
@@ -1186122,6 +1186262,7 @@ jobflow.ch.
 jobfluencer.ch.
 jobfmh.ch.
 jobfocus.ch.
+jobfolio.ch.
 jobfolioweb.ch.
 jobfon.ch.
 jobforce.ch.
@@ -1186852,6 +1186993,7 @@ jobs-im-verkauf.ch.
 jobs-im-wallis.ch.
 jobs-immobilien.ch.
 jobs-in-basel.ch.
+jobs-in-ch.ch.
 jobs-in-der-schweiz.ch.
 jobs-in-glarus.ch.
 jobs-in-graubuenden.ch.
@@ -1188670,6 +1188812,7 @@ joellekurth.ch.
 joellelanguagecoach.ch.
 joellelehmann.ch.
 joellemarty.ch.
+joellemauris.ch.
 joellemeister.ch.
 joellemellioret.ch.
 joellemenzi.ch.
@@ -1189699,6 +1189842,7 @@ john-haustechnik.ch.
 john-john-xpanded.ch.
 john-john.ch.
 john-joseph.ch.
+john-lenser.ch.
 john-lodge.ch.
 john-mullet.ch.
 john-problem.ch.
@@ -1189840,7 +1189984,6 @@ johni-tech.ch.
 johni.ch.
 johnifer.ch.
 johnjohn.ch.
-johnjohnbrand.ch.
 johnjohnjohn.ch.
 johnk.ch.
 johnkeogh.ch.
@@ -1189922,6 +1190065,7 @@ johnnyhauser.ch.
 johnnyicarus.ch.
 johnnykim.ch.
 johnnylambry.ch.
+johnnymaus.ch.
 johnnymeer.ch.
 johnnymotion-music.ch.
 johnnymotion.ch.
@@ -1191160,6 +1191304,7 @@ jomijun.ch.
 jomil.ch.
 jomima.ch.
 jomini-event.ch.
+jomini-suworow.ch.
 jomini-vins.ch.
 jominievent.ch.
 jominiscent.ch.
@@ -1193058,7 +1193203,6 @@ josephineassayech.ch.
 josephinebonvin.ch.
 josephinebyrnegarelli.ch.
 josephinechoquet.ch.
-josephinecottetacademy.ch.
 josephinegernet.ch.
 josephinekaufmann.ch.
 josephinekrani.ch.
@@ -1194501,6 +1194645,7 @@ joyajoya.ch.
 joyalandry.ch.
 joyall.ch.
 joyamanagement.ch.
+joyamueller.ch.
 joyance.ch.
 joyandco.ch.
 joyandhealth.ch.
@@ -1199646,6 +1199791,7 @@ julesetchili.ch.
 julesettuba.ch.
 julesetvalentine.ch.
 julesevans.ch.
+julesfurrer.ch.
 julesgastro.ch.
 julesgestaltet.ch.
 julesgnocchi.ch.
@@ -1205158,7 +1205304,6 @@ justsaw.ch.
 justsaydouble.ch.
 justsayit.ch.
 justsayyes.ch.
-justschai.ch.
 justschool.ch.
 justschweiz.ch.
 justsearch.ch.
@@ -1211763,7 +1211908,6 @@ kalangosfoundation.ch.
 kalani.ch.
 kalanid.ch.
 kalanis-jewellery.ch.
-kalanobleas.ch.
 kalant.ch.
 kalantaryan.ch.
 kalantis.ch.
@@ -1212391,6 +1212535,7 @@ kaliwoda.ch.
 kalix.ch.
 kalixan.ch.
 kalixta.ch.
+kaliyavex.ch.
 kaliyoga.ch.
 kalk-ai.ch.
 kalk-architecture.ch.
@@ -1214693,6 +1214838,7 @@ kanalsanierung-solution.ch.
 kanalsanierung-stgallen.ch.
 kanalsanierung-thurgau.ch.
 kanalsanierung-zuerich.ch.
+kanalsanierung-zug.ch.
 kanalsanierung.ch.
 kanalsanierung24.ch.
 kanalsanierungen.ch.
@@ -1215437,7 +1215583,6 @@ kantigeist.ch.
 kantihilfe.ch.
 kantilene.ch.
 kantilift.ch.
-kantilive.ch.
 kantim.ch.
 kantimgroup.ch.
 kantimoodle.ch.
@@ -1218237,6 +1218382,7 @@ karimattia.ch.
 karimazehnder.ch.
 karimbassegoda.ch.
 karimbeji.ch.
+karimbillod.ch.
 karimboubekeur.ch.
 karimco.ch.
 karimdjebaili.ch.
@@ -1222097,7 +1222243,6 @@ kate.ch.
 kateadams.ch.
 kateamiguet.ch.
 kateandcarl.ch.
-kateandco.ch.
 kateandfede.ch.
 kateandtim.ch.
 kateart.ch.
@@ -1222572,6 +1222717,7 @@ katharinadeuber.ch.
 katharinadiem.ch.
 katharinadodes.ch.
 katharinaechtjetzt.ch.
+katharinaeisenhardt.ch.
 katharinafellmann.ch.
 katharinafischer.ch.
 katharinaflieger.ch.
@@ -1222972,6 +1223118,7 @@ kathriner.ch.
 kathrineramseier.ch.
 kathrinerb-transport.ch.
 kathrinergmbh.ch.
+kathriners.ch.
 kathrinersfreiberger.ch.
 kathrinfederer.ch.
 kathrinfischer.ch.
@@ -1230278,6 +1230425,7 @@ keplerstudio.ch.
 keplertrading.ch.
 keplerunigestion-funds.ch.
 keplerunigestion.ch.
+keplerweb.ch.
 kepmail-kommunikation.ch.
 kepmail.ch.
 kepo.ch.
@@ -1230742,7 +1230890,6 @@ keratotherapie.ch.
 keratri.ch.
 keravita.ch.
 kerawerk.ch.
-kerawil.ch.
 kerax.ch.
 kerb.ch.
 kerbdo.ch.
@@ -1230869,6 +1231016,7 @@ kerimelayadi.ch.
 kerimi-spenglerei.ch.
 kerimk.ch.
 kerimkale.ch.
+kerimtuerkmen.ch.
 kerin.ch.
 kering.ch.
 keringprive.ch.
@@ -1233038,6 +1233186,7 @@ keycareplus.ch.
 keycars.ch.
 keycdn.ch.
 keychain.ch.
+keychains-only.ch.
 keychains.ch.
 keychainspinner.ch.
 keychainx.ch.
@@ -1234400,6 +1234549,7 @@ khaeusermann.ch.
 khag.ch.
 khaghani-architectures.ch.
 khahomedesign.ch.
+khai.ch.
 khaibowls.ch.
 khaiitaliano.ch.
 khaikhong.ch.
@@ -1234543,6 +1234693,8 @@ khaya.ch.
 khayat.ch.
 khayi.ch.
 khayr.ch.
+khayron-experience.ch.
+khayronexperience.ch.
 khazad-dum.ch.
 khazad.ch.
 khazana.ch.
@@ -1234887,6 +1235039,7 @@ ki-agenten.ch.
 ki-agentenportal.ch.
 ki-agentin.ch.
 ki-agents.ch.
+ki-agentur-basel.ch.
 ki-agentur-schweiz.ch.
 ki-agentur-zuerich.ch.
 ki-agentur.ch.
@@ -1236531,6 +1236684,7 @@ kiberater.ch.
 kiberatung-schweiz.ch.
 kiberatung.ch.
 kiberatung24.ch.
+kiberatungbasel.ch.
 kiberatungen.ch.
 kiberatungkmu.ch.
 kiberatungsvergleich.ch.
@@ -1236950,6 +1237104,7 @@ kiconsult.ch.
 kiconsultant.ch.
 kiconsultants.ch.
 kiconsulting.ch.
+kiconsultingbasel.ch.
 kiconsultingschweiz.ch.
 kiconsultingzug.ch.
 kicontor.ch.
@@ -1251886,6 +1252041,7 @@ kl-mobility.ch.
 kl-montagen.ch.
 kl-motors.ch.
 kl-multiservizi.ch.
+kl-netavo.ch.
 kl-photography.ch.
 kl-pneu.ch.
 kl-rechtsanwalt-luzern.ch.
@@ -1252090,6 +1252246,7 @@ klak.ch.
 klaka.ch.
 klakla.ch.
 klaklangtherapie.ch.
+klakli.ch.
 klakom.ch.
 klalajo.ch.
 klalo.ch.
@@ -1253442,6 +1253599,7 @@ klarok.ch.
 klaromedia.ch.
 klaromotor.ch.
 klaromotors.ch.
+klarondo.ch.
 klaroo.ch.
 klaroonline.ch.
 klaropics.ch.
@@ -1256408,6 +1256566,7 @@ klerelo.ch.
 kleres.ch.
 kleresca.ch.
 kleri.ch.
+klerio.ch.
 kleris.ch.
 klerna.ch.
 klero.ch.
@@ -1259771,6 +1259930,7 @@ kmdlr-massotherapie.ch.
 kmdn.ch.
 kme-consulting.ch.
 kme-kite.ch.
+kme-mail.ch.
 kme-montage.ch.
 kme.ch.
 kmedia-ch.ch.
@@ -1263716,7 +1263876,6 @@ kobers.ch.
 koberverlag.ch.
 kobes.ch.
 kobesenmuehle.ch.
-kobeya.ch.
 kobi-apartments.ch.
 kobi-ei.ch.
 kobi-immobilien.ch.
@@ -1271388,7 +1271547,6 @@ kontrafunk.ch.
 kontrafunker.ch.
 kontrakalk.ch.
 kontrakorrosion.ch.
-kontrakt.ch.
 kontraktlogistik.ch.
 kontramarka.ch.
 kontrapunkt-handwerk.ch.
@@ -1273170,7 +1273328,6 @@ kormany.ch.
 kormasutra-indien.ch.
 kormasutra-restaurant.ch.
 kormasutra-zh.ch.
-kormasutra.ch.
 kormax.ch.
 kormo.ch.
 kormoran-blog.ch.
@@ -1275958,6 +1276115,7 @@ kpnwinkel.ch.
 kpo-revision.ch.
 kpo.ch.
 kpool.ch.
+kpop-4u.ch.
 kpop-dance-academy.ch.
 kpop-random-dance.ch.
 kpop.ch.
@@ -1276753,6 +1276911,7 @@ kraftkinz.ch.
 kraftkisteluzern.ch.
 kraftklar.ch.
 kraftkloud.ch.
+kraftkollektiv.ch.
 kraftkom.ch.
 kraftkonzept.ch.
 kraftkreis.ch.
@@ -1278913,7 +1279072,6 @@ kreatin-monohydrat.ch.
 kreatin-shop.ch.
 kreatin.ch.
 kreatina.ch.
-kreatinin.ch.
 kreation-artisanale.ch.
 kreation-atelier.ch.
 kreation-delia.ch.
@@ -1282846,6 +1283004,7 @@ kroki.ch.
 kroki118.ch.
 krokigang.ch.
 krokis.ch.
+krokko.ch.
 kroko.ch.
 krokodeal-spiel.ch.
 krokodeal.ch.
@@ -1283482,6 +1283641,7 @@ krt.ch.
 krtag.ch.
 krtech.ch.
 krtel.ch.
+krth.ch.
 krtkv.ch.
 krtm.ch.
 krtmedia.ch.
@@ -1286388,7 +1286548,6 @@ kueche-raum.ch.
 kueche-renovieren.ch.
 kueche-sanieren.ch.
 kueche-schweiz.ch.
-kueche-stephanshorn.ch.
 kueche-thun.ch.
 kueche-umbauen.ch.
 kueche-und-bad.ch.
@@ -1289946,7 +1290105,6 @@ kulturklub.ch.
 kulturklubplus.ch.
 kulturkoffer.ch.
 kulturkollekte.ch.
-kulturkollektiv.ch.
 kulturkollektivsz.ch.
 kulturkoller.ch.
 kulturkomitee.ch.
@@ -1291956,6 +1292114,7 @@ kunst78.ch.
 kunst89.ch.
 kunsta.ch.
 kunstaargau.ch.
+kunstabo.ch.
 kunstachse.ch.
 kunstacker.ch.
 kunstadapter.ch.
@@ -1294978,6 +1295137,7 @@ kursiv.ch.
 kursiva.ch.
 kursivag.ch.
 kursivierte.ch.
+kursivo.ch.
 kurski.ch.
 kursklar.ch.
 kursleiter.ch.
@@ -1297592,7 +1297752,6 @@ kyburgloge.ch.
 kyburgreisen.ch.
 kyburgtaler.ch.
 kyburz-ag.ch.
-kyburz-analytics.ch.
 kyburz-architekten.ch.
 kyburz-augst.ch.
 kyburz-autonomy.ch.
@@ -1299808,6 +1299967,7 @@ la-ferriere24.ch.
 la-festa.ch.
 la-fete.ch.
 la-feuille-de-banane-geneve.ch.
+la-feuille.ch.
 la-feuillee.ch.
 la-feve.ch.
 la-ff.ch.
@@ -1300268,6 +1300428,7 @@ la-neyma.ch.
 la-ng.ch.
 la-nidwalden.ch.
 la-night.ch.
+la-nitescence.ch.
 la-nja.ch.
 la-nn.ch.
 la-nnn-3d.ch.
@@ -1311108,6 +1311269,7 @@ lamadi.ch.
 lamadonna.ch.
 lamadonnina.ch.
 lamadrague.ch.
+lamadu.ch.
 lamaerlebnis.ch.
 lamaestria.ch.
 lamafarming.ch.
@@ -1312209,6 +1312371,7 @@ lamicrocompagnie.ch.
 lamicroferme.ch.
 lamicrosphere.ch.
 lamidail.ch.
+lamidu.ch.
 lamie.ch.
 lamiedepain.ch.
 lamiedoree.ch.
@@ -1314886,6 +1315049,7 @@ landtisch.ch.
 landtraum.ch.
 landtreff.ch.
 landtreuhand.ch.
+landtrip.ch.
 landtwing-informatik.ch.
 landtwing-iseli.ch.
 landtwing-mediation.ch.
@@ -1320258,6 +1320422,7 @@ laser-sursee.ch.
 laser-sv.ch.
 laser-swiss.ch.
 laser-system.ch.
+laser-tabac-fribourg.ch.
 laser-tag-schweiz.ch.
 laser-tag.ch.
 laser-tattoo.ch.
@@ -1324392,7 +1324557,6 @@ laura-autolitano.ch.
 laura-b.ch.
 laura-baebler.ch.
 laura-barbu-consulting.ch.
-laura-basil.ch.
 laura-bern.ch.
 laura-bourgeois-osteo.ch.
 laura-buchkompass.ch.
@@ -1325855,6 +1326019,7 @@ lausannewatches.ch.
 lausannewave.ch.
 lausannewinery.ch.
 lausannewinter.ch.
+lausanneworld.ch.
 lausannewushu.ch.
 lausannia.ch.
 lausannoir.ch.
@@ -1328200,6 +1328365,7 @@ lazaroskalpakidis.ch.
 lazarpavicevic.ch.
 lazars-atelier.ch.
 lazars-seniorenservice.ch.
+lazarsconcierge.ch.
 lazarsfeld.ch.
 lazarsubasic.ch.
 lazart.ch.
@@ -1328268,6 +1328434,7 @@ lazise.ch.
 laziz.ch.
 lazland.ch.
 lazlo-arbor.ch.
+lazmo.ch.
 lazn.ch.
 laznepramen.ch.
 lazo-soins.ch.
@@ -1333155,7 +1333322,6 @@ learning-services.ch.
 learning-slides.ch.
 learning-space.ch.
 learning-systems.ch.
-learning-technologies.ch.
 learning.ch.
 learning1.ch.
 learning24.ch.
@@ -1336692,6 +1336858,7 @@ lechnergardendesign.ch.
 lechnerimmobilien.ch.
 lechnerofenbau.ch.
 lechners.ch.
+lechnet.ch.
 lechni.ch.
 lechnit.ch.
 lecho-de-la-terre.ch.
@@ -1336894,6 +1337061,7 @@ leckortungsdienst.ch.
 leckortungsfirma.ch.
 leckschmeck.ch.
 leckschutz.ch.
+leckstop.ch.
 lecksuche.ch.
 lecksuchgeraete.ch.
 leckt-mich-alle-am-arsch.ch.
@@ -1338076,7 +1338244,6 @@ lederjacke.ch.
 lederjacken.ch.
 lederkleider.ch.
 lederklinik.ch.
-lederkliniksina.ch.
 lederklinikstefan.ch.
 lederkoffer.ch.
 lederkombi.ch.
@@ -1339012,7 +1339179,6 @@ leesht.ch.
 leesign.ch.
 leespace.ch.
 leesport.ch.
-leesports.ch.
 leestalder.ch.
 leestarter.ch.
 leestore.ch.
@@ -1341825,6 +1341991,7 @@ lehrlingdesjahres.ch.
 lehrlinge.ch.
 lehrlings-grad-5782.ch.
 lehrlings-werkstatt.ch.
+lehrlingsapp.ch.
 lehrlingsausbildung.ch.
 lehrlingsaustausch.ch.
 lehrlingsbetrieb.ch.
@@ -1344587,6 +1344754,7 @@ lemanservice.ch.
 lemanservices.ch.
 lemansharks.ch.
 lemanshop.ch.
+lemansignature.ch.
 lemansite.ch.
 lemansites.ch.
 lemanski.ch.
@@ -1347720,6 +1347888,7 @@ leonestate.ch.
 leonestays.ch.
 leonet.ch.
 leonetec.ch.
+leonethics.ch.
 leonetinformatik.ch.
 leonetti-gmbh.ch.
 leonetti.ch.
@@ -1350754,6 +1350923,7 @@ lernpraxisbern.ch.
 lernpraxiseinszueins.ch.
 lernpraxisplus.ch.
 lernpro.ch.
+lernprobe.ch.
 lernproblem.ch.
 lernprobleme.ch.
 lernprofi.ch.
@@ -1351865,6 +1352035,7 @@ les-grossistes.ch.
 les-grottes.ch.
 les-guides-de-romandie.ch.
 les-gynecologues.ch.
+les-habitues.ch.
 les-halles-st-maurice.ch.
 les-halles-vufflens.ch.
 les-halles.ch.
@@ -1355515,6 +1355686,7 @@ lespetitsgamins.ch.
 lespetitsgenies.ch.
 lespetitsgris.ch.
 lespetitsguerriers.ch.
+lespetitsguides.ch.
 lespetitsgytans.ch.
 lespetitshorlogers.ch.
 lespetitskadosdelulu.ch.
@@ -1357353,6 +1357525,7 @@ letsgo-sports.ch.
 letsgo.ch.
 letsgoabroad.ch.
 letsgoairport.ch.
+letsgoapp.ch.
 letsgobigband.ch.
 letsgobike.ch.
 letsgobit.ch.
@@ -1358952,7 +1359125,6 @@ levbau.ch.
 levc.ch.
 levcapital.ch.
 levcloud.ch.
-levdia.ch.
 levdiet.ch.
 leve-food.ch.
 leve-leve.ch.
@@ -1361659,7 +1361831,6 @@ lhr11.ch.
 lhrcampus.ch.
 lhre-ag.ch.
 lhre.ch.
-lhrenovation.ch.
 lhrgbb.ch.
 lhrgroup.ch.
 lhrh-analoga.ch.
@@ -1362011,6 +1362182,7 @@ lianohess.ch.
 lianora.ch.
 lianostories.ch.
 lianova.ch.
+lianovia.ch.
 lianp.ch.
 lians.ch.
 liansorell.ch.
@@ -1365988,6 +1366160,7 @@ lieferant.ch.
 lieferanten.ch.
 lieferanten24.ch.
 lieferantenbewertung.ch.
+lieferantencheck.ch.
 lieferanteninsolvenz.ch.
 lieferantenkatalog.ch.
 lieferantenkataloge.ch.
@@ -1367502,6 +1367675,7 @@ lifegrower.ch.
 lifegruppe.ch.
 lifegu.ch.
 lifeguard.ch.
+lifeguardveuna.ch.
 lifeguide.ch.
 lifehack.ch.
 lifehackbit.ch.
@@ -1369143,6 +1369317,7 @@ lighthousepoint.ch.
 lighthouseprivateclients.ch.
 lighthouses-zollikofen.ch.
 lighthouses.ch.
+lighthousetails.ch.
 lighthousetech.ch.
 lighthousetrust.ch.
 lighthousewealth.ch.
@@ -1372534,6 +1372709,7 @@ limytless.ch.
 limz.ch.
 lin-alg.ch.
 lin-fahrschule.ch.
+lin-nails.ch.
 lin-ora.ch.
 lin-sana.ch.
 lin-shiatsu.ch.
@@ -1376239,6 +1376415,7 @@ liodee.ch.
 liods.ch.
 liofit.ch.
 liofrey.ch.
+liojewellery.ch.
 liokan-immo.ch.
 liokan.ch.
 liokeller.ch.
@@ -1378830,6 +1379007,7 @@ literarischesreisefieber.ch.
 literart.ch.
 literary-escape.ch.
 literary-writing-masterclass.ch.
+literas.ch.
 literatax.ch.
 literate.ch.
 literatouren.ch.
@@ -1379417,7 +1379595,6 @@ little-petals.ch.
 little-pidi.ch.
 little-pink.ch.
 little-princess.ch.
-little-rainbow.ch.
 little-retreat.ch.
 little-rock-consulting.ch.
 little-rock.ch.
@@ -1380816,6 +1380993,7 @@ livelink-system.ch.
 livelink.ch.
 liveliteratur.ch.
 livelity.ch.
+livelive.ch.
 liveliving.ch.
 livella.ch.
 livello.ch.
@@ -1381464,6 +1381642,7 @@ livie.ch.
 liviec.ch.
 liviees.ch.
 liviero.ch.
+livifit.ch.
 livigno.ch.
 livignobus.ch.
 livignoskiplanet.ch.
@@ -1384741,6 +1384920,7 @@ loancelikbilek.ch.
 loanebovet.ch.
 loanedesign.ch.
 loaner.ch.
+loanflow.ch.
 loani.ch.
 loanicarrelages.ch.
 loanmeister.ch.
@@ -1385716,7 +1385896,6 @@ localstaple.ch.
 localstar.ch.
 localstay-consulting.ch.
 localstories.ch.
-localstudios-web.ch.
 localstudios.ch.
 localstudy.ch.
 localsuccess.ch.
@@ -1389271,6 +1389450,7 @@ logistikkatalog.ch.
 logistikkoenner.ch.
 logistikkompetenz.ch.
 logistikkurse.ch.
+logistiklab.ch.
 logistikleiter.ch.
 logistikleiterclub.ch.
 logistikloesung.ch.
@@ -1394058,7 +1394238,6 @@ lorena-homeorganiser.ch.
 lorena-nails.ch.
 lorena-odermatt.ch.
 lorena-schwarz.ch.
-lorena-ugc.ch.
 lorena-und-aytac.ch.
 lorena-und-bryan.ch.
 lorena-und-markus.ch.
@@ -1394875,6 +1395054,7 @@ lorusso.ch.
 loruum.ch.
 lorvain.ch.
 lorvano.ch.
+lorvel.ch.
 lorven.ch.
 lorvene.ch.
 lorver.ch.
@@ -1396347,6 +1396527,7 @@ louftraeffchoeniz.ch.
 loughrin.ch.
 lougianini.ch.
 lougmuer.ch.
+lougo.ch.
 lougruber.ch.
 lougysin.ch.
 louhichi-business-consulting.ch.
@@ -1396915,6 +1397096,7 @@ loupiano.ch.
 loupil.ch.
 loupinvestissement.ch.
 loupio.ch.
+loupiok.ch.
 loupiote.ch.
 loupiots.ch.
 loupix.ch.
@@ -1397109,6 +1397291,7 @@ lovani.ch.
 lovania-art.ch.
 lovania.ch.
 lovante.ch.
+lovapet.ch.
 lovapres.ch.
 lovara.ch.
 lovarelle.ch.
@@ -1397217,7 +1397400,6 @@ love-love-love.ch.
 love-mallorca.ch.
 love-map.ch.
 love-match.ch.
-love-matcha-alp.ch.
 love-matters.ch.
 love-me-doux.ch.
 love-me-tender.ch.
@@ -1397227,6 +1397409,7 @@ love-monday.ch.
 love-mondays.ch.
 love-murten.ch.
 love-my-body.ch.
+love-my-hair.ch.
 love-nation.ch.
 love-nest.ch.
 love-never-fails.ch.
@@ -1399696,7 +1399879,6 @@ ls-legal.ch.
 ls-levant.ch.
 ls-limmattal.ch.
 ls-link.ch.
-ls-localstudios.ch.
 ls-machado.ch.
 ls-makeupartist.ch.
 ls-massage-medical.ch.
@@ -1399741,7 +1399923,6 @@ ls-translation.ch.
 ls-vision.ch.
 ls-wari.ch.
 ls-wastex.ch.
-ls-webdesign.ch.
 ls-x.ch.
 ls-xag.ch.
 ls-zimmerei.ch.
@@ -1400172,6 +1400353,7 @@ lsstudio.ch.
 lsstuessi.ch.
 lsswissrenovation.ch.
 lssystem.ch.
+lst-apps.ch.
 lst-cloud.ch.
 lst-energie.ch.
 lst-finte.ch.
@@ -1400658,6 +1400840,7 @@ ltwingarage.ch.
 ltwladenbautechnik.ch.
 ltwlios.ch.
 ltwm.ch.
+ltwo.ch.
 ltx.ch.
 ltxdata.ch.
 ltxpress.ch.
@@ -1406954,6 +1407137,7 @@ lukaszuercher.ch.
 lukaszumstein.ch.
 lukaszurbanek.ch.
 lukath.ch.
+lukatrifkovic.ch.
 lukatrujic.ch.
 lukaverse.ch.
 lukavukadin.ch.
@@ -1408629,6 +1408813,7 @@ lumodesign.ch.
 lumofin.ch.
 lumogolf.ch.
 lumohair.ch.
+lumohome.ch.
 lumolift.ch.
 lumolingua.ch.
 lumolith.ch.
@@ -1412712,6 +1412897,7 @@ luxury-lady.ch.
 luxury-legends.ch.
 luxury-lifestyle.ch.
 luxury-lighting.ch.
+luxury-limousine.ch.
 luxury-liqueur.ch.
 luxury-living.ch.
 luxury-massage.ch.
@@ -1414681,7 +1414867,6 @@ lvonlanthen.ch.
 lvor.ch.
 lvovi.ch.
 lvp-bonusclub.ch.
-lvpa.ch.
 lvpatisserie.ch.
 lvpb.ch.
 lvpc.ch.
@@ -1415413,6 +1415598,7 @@ lyloo.ch.
 lylou.ch.
 lylouleulouptattoo.ch.
 lylt.ch.
+lylthe.ch.
 lylwx.ch.
 lyly-shiatsu.ch.
 lylycheng.ch.
@@ -1422623,7 +1422809,6 @@ madriaxsound.ch.
 madrichi.ch.
 madrid-fuer-schweizer.ch.
 madrid.ch.
-madridebikeshop.ch.
 madridtrip.ch.
 madridwash.ch.
 madriel.ch.
@@ -1428786,12 +1428971,12 @@ mailnet.ch.
 mailnetz.ch.
 mailnew.ch.
 mailnews.ch.
-mailnex.ch.
 mailnexa.ch.
 mailnh.ch.
 mailnix.ch.
 mailnode.ch.
 mailnotif.ch.
+mailnotify.ch.
 mailnow.ch.
 mailo-fahrni.ch.
 mailo.ch.
@@ -1428905,6 +1429090,7 @@ mailsecurity.ch.
 mailselector.ch.
 mailsend.ch.
 mailsender.ch.
+mailsentinel.ch.
 mailsentry.ch.
 mailserv.ch.
 mailserve.ch.
@@ -1428937,6 +1429123,7 @@ mailspot.ch.
 mailsservices.ch.
 mailstash.ch.
 mailstation.ch.
+mailstift.ch.
 mailstone.ch.
 mailstop.ch.
 mailstorage.ch.
@@ -1429541,6 +1429728,7 @@ maison-alexa.ch.
 maison-alize.ch.
 maison-alma.ch.
 maison-amandine.ch.
+maison-amani.ch.
 maison-amava.ch.
 maison-ambrosia.ch.
 maison-amea.ch.
@@ -1429924,6 +1430112,7 @@ maison-pache.ch.
 maison-padme.ch.
 maison-paillasse.ch.
 maison-paille.ch.
+maison-paoli.ch.
 maison-papetiere.ch.
 maison-papon.ch.
 maison-parents.ch.
@@ -1431802,6 +1431991,7 @@ maja-walz.ch.
 maja-wolf.ch.
 maja-wyss.ch.
 maja.ch.
+maja4you.ch.
 majab.ch.
 majabagat.ch.
 majabandelier.ch.
@@ -1432540,7 +1432730,6 @@ makeitfit.ch.
 makeitflow.ch.
 makeitfly.ch.
 makeitfreak.ch.
-makeitfree.ch.
 makeitgo.ch.
 makeithappen-lp.ch.
 makeithappen-sport.ch.
@@ -1436192,6 +1436381,7 @@ malexpress.ch.
 malextra.ch.
 malexwoods.ch.
 maley.ch.
+malez.ch.
 malfabric.ch.
 malfabrik.ch.
 malfag.ch.
@@ -1436643,6 +1436833,7 @@ mallien.ch.
 mallienmatters.ch.
 mallinckrodt.ch.
 mallinger.ch.
+mallissimo.ch.
 mallmaker.ch.
 mallmania.ch.
 mallmann.ch.
@@ -1440838,6 +1441029,8 @@ manjart.ch.
 manjaz.ch.
 manjecreole.ch.
 manji.ch.
+manjilow-lab.ch.
+manjilowlab.ch.
 manjobs.ch.
 manjot.ch.
 manjugeisser.ch.
@@ -1441105,7 +1441298,6 @@ mannschaftssportarten.ch.
 mannschedel.ch.
 mannsdoerfer.ch.
 mannsein.ch.
-mannseinforyou.ch.
 mannsgoeggeli.ch.
 mannshop.ch.
 mannshus.ch.
@@ -1441730,7 +1441922,6 @@ manthos.ch.
 manthys.ch.
 manti.ch.
 mantias.ch.
-manticora-forging.ch.
 manticore-advisory.ch.
 manticore.ch.
 manticoreadvisory.ch.
@@ -1446254,8 +1446445,6 @@ marchese-ag.ch.
 marchese-consulting.ch.
 marchese-zh.ch.
 marchese.ch.
-marchesenior.ch.
-marcheseniors.ch.
 marcheseonlineshopping.ch.
 marchesepremiumcars.ch.
 marchesfolkloriques.ch.
@@ -1449152,7 +1449341,6 @@ mariagedj.ch.
 mariageelenaadrien.ch.
 mariageenaltitude.ch.
 mariageenitalie.ch.
-mariageenprovence.ch.
 mariageensuisse.ch.
 mariagefairepart.ch.
 mariagefannyarnaud.ch.
@@ -1453441,6 +1453629,7 @@ marketingstratege.ch.
 marketingstrategie-vorlage.ch.
 marketingstrategie.ch.
 marketingstrategien.ch.
+marketingstrategy.ch.
 marketingstudio.ch.
 marketingstudium.ch.
 marketingsubstanz.ch.
@@ -1453872,7 +1454061,6 @@ markofgolf.ch.
 markofix.ch.
 markofner.ch.
 markogotthekey.ch.
-markojovanovic.ch.
 markokovic.ch.
 markol.ch.
 markolandolt.ch.
@@ -1455362,7 +1455550,6 @@ marlbororesearch.ch.
 marlborosealthemoment.ch.
 marlbrando.ch.
 marle.ch.
-marlea.ch.
 marleacapital.ch.
 marleau.ch.
 marled.ch.
@@ -1456733,6 +1456920,7 @@ marsmedia.ch.
 marsmens.ch.
 marsmensch.ch.
 marsmission.ch.
+marsmoney.ch.
 marsmore.ch.
 marso.ch.
 marsoel.ch.
@@ -1457874,6 +1458062,7 @@ martina-bircher.ch.
 martina-blunschy.ch.
 martina-brunner.ch.
 martina-bubl-porro.ch.
+martina-buehler.ch.
 martina-burger-texte.ch.
 martina-carola-meier.ch.
 martina-cavelti.ch.
@@ -1460538,7 +1460727,6 @@ mascheliebi.ch.
 maschellenberg.ch.
 maschemer.ch.
 maschemicalag.ch.
-maschen-manufaktur.ch.
 maschen.ch.
 maschenart.ch.
 maschenatelier.ch.
@@ -1465672,6 +1465860,7 @@ matchlesswelt.ch.
 matchli.ch.
 matchline.ch.
 matchlive.ch.
+matchloop.ch.
 matchly.ch.
 matchmade.ch.
 matchmail.ch.
@@ -1465790,7 +1465979,6 @@ matchworn.ch.
 matchxball.ch.
 matchy.ch.
 matchybara.ch.
-matchyou.ch.
 matchyourmix.ch.
 matchyourtherapy.ch.
 matchyouup.ch.
@@ -1467203,7 +1467391,6 @@ maths-pratiques.ch.
 maths-station.ch.
 maths.ch.
 maths24.ch.
-maths4x.ch.
 mathsandcommunications.ch.
 mathsandmore.ch.
 mathsansfrontieres.ch.
@@ -1471046,6 +1471233,7 @@ mavalastore.ch.
 mavalimmo.ch.
 mavalino.ch.
 mavallee.ch.
+mavalto.ch.
 mavamo.ch.
 mavamoda.ch.
 mavan.ch.
@@ -1472559,6 +1472747,7 @@ maxischermo.ch.
 maxischmid.ch.
 maxiscoot.ch.
 maxisecu.ch.
+maxisend.ch.
 maxiservices.ch.
 maxishop.ch.
 maxisleep.ch.
@@ -1488503,6 +1488692,7 @@ meep.ch.
 meepl.ch.
 meepland.ch.
 meeple.ch.
+meepledock.ch.
 meepleo.ch.
 meeples.ch.
 meeplestar.ch.
@@ -1489248,6 +1489438,7 @@ mega-cars.ch.
 mega-casino-ch.ch.
 mega-casino.ch.
 mega-chur.ch.
+mega-cleaning.ch.
 mega-coiffeur.ch.
 mega-collection.ch.
 mega-compta.ch.
@@ -1489456,6 +1489647,7 @@ megacitiz.ch.
 megacity.ch.
 megaclean-steck.ch.
 megaclean.ch.
+megacleaning.ch.
 megaclick.ch.
 megacloud.ch.
 megacloud24.ch.
@@ -1491360,7 +1491552,6 @@ meier-shop.ch.
 meier-simon.ch.
 meier-simone.ch.
 meier-sneyders.ch.
-meier-sparring.ch.
 meier-speed-service-24.ch.
 meier-speed-service.ch.
 meier-speed-services-24.ch.
@@ -1492271,7 +1492462,6 @@ meilleurs-casinoenlignesuisse.ch.
 meilleurs-casinos-en-ligne-international.ch.
 meilleurs-casinos-en-ligne.ch.
 meilleurs-casinos.ch.
-meilleurs-conseils.ch.
 meilleurs-panneaux-solaires.ch.
 meilleurs-produits-bio.ch.
 meilleurs-sites-plan-cul.ch.
@@ -1493634,6 +1493824,7 @@ meinaugenarzt.ch.
 meinaugencoach.ch.
 meinaugenspezialist.ch.
 meinausflug.ch.
+meinausflugsziel.ch.
 meinauslandsjob.ch.
 meinausmass.ch.
 meinausstellungsraum.ch.
@@ -1493798,6 +1493989,7 @@ meinboxspring.ch.
 meinbrautkleid.ch.
 meinbrautschuh.ch.
 meinbrennholz.ch.
+meinbrettspiel.ch.
 meinbrief-ai.ch.
 meinbrief.ch.
 meinbriefkasten.ch.
@@ -1494347,6 +1494539,7 @@ meine-praxis.ch.
 meine-predigten.ch.
 meine-prinzessin.ch.
 meine-privatpost.ch.
+meine-produkte.ch.
 meine-psychotherapeutin.ch.
 meine-psychotherapie.ch.
 meine-psychotherapiepraxis.ch.
@@ -1494505,7 +1494698,6 @@ meine-wunschliste.ch.
 meine-www-adresse.ch.
 meine-yacht.ch.
 meine-yogamatte.ch.
-meine-zaehne.ch.
 meine-zahnspange.ch.
 meine-zellgesundheit.ch.
 meine-zentralschweiz.ch.
@@ -1494581,6 +1494773,7 @@ meinebase.ch.
 meinebastelbox.ch.
 meinebauplanung.ch.
 meinebauteile.ch.
+meinebauzentrale.ch.
 meinebeautywelt.ch.
 meinebeck.ch.
 meinebehandlung.ch.
@@ -1495379,7 +1495572,6 @@ meinewunschliste.ch.
 meinewz.ch.
 meinexperte.ch.
 meinexport.ch.
-meinezaehne.ch.
 meinezahl.ch.
 meinezahnbox.ch.
 meinezahnspange.ch.
@@ -1495523,6 +1495715,7 @@ meingaertner.ch.
 meingaragentor.ch.
 meingaragentorantrieb.ch.
 meingaragist.ch.
+meingard.ch.
 meingarten-abo.ch.
 meingarten.ch.
 meingartencafe.ch.
@@ -1497755,6 +1497948,7 @@ mekled-elektrorohbau-gmbh.ch.
 mekled-elektrorohbau.ch.
 mekler.ch.
 meknatech.ch.
+meko-autotechnik.ch.
 meko.ch.
 mekodesign.ch.
 mekol.ch.
@@ -1500656,6 +1500850,7 @@ memoury.ch.
 memova.ch.
 memove.ch.
 memovex.ch.
+memovia.ch.
 memovino.ch.
 memovo.ch.
 memovora.ch.
@@ -1502951,6 +1503146,7 @@ menucloud.ch.
 menuconcept.ch.
 menucost.ch.
 menucreme.ch.
+menuday.ch.
 menudelgiorno.ch.
 menudigitale.ch.
 menudo.ch.
@@ -1503357,6 +1503553,7 @@ menutrail.ch.
 menutv.ch.
 menuverse.ch.
 menuvia.ch.
+menuvisuals.ch.
 menuweb.ch.
 menuwo.ch.
 menux.ch.
@@ -1506010,6 +1506207,7 @@ mervital.ch.
 mervor.ch.
 merwag.ch.
 merwar.ch.
+merwid.ch.
 merwin.ch.
 merwitz.ch.
 merwogeds.ch.
@@ -1507893,6 +1508091,7 @@ metabosana.ch.
 metabouc.ch.
 metabox.ch.
 metabrain.ch.
+metabrew-kaffee.ch.
 metabrew.ch.
 metabrex.ch.
 metabrillen.ch.
@@ -1513405,6 +1513604,7 @@ mfg-zg.ch.
 mfg-zug.ch.
 mfg-zugerland.ch.
 mfg.ch.
+mfgaesch.ch.
 mfgaming.ch.
 mfgarage.ch.
 mfgarten.ch.
@@ -1514527,6 +1514727,7 @@ mge-ag.ch.
 mge-desamiantage.ch.
 mge-host.ch.
 mge-law.ch.
+mge-transport.ch.
 mge-web.ch.
 mge-windisch.ch.
 mge.ch.
@@ -1514580,6 +1514781,7 @@ mges.ch.
 mgessentials.ch.
 mgestate.ch.
 mgestion.ch.
+mget.ch.
 mgetransport.ch.
 mgetziken.ch.
 mgevents.ch.
@@ -1515525,7 +1515727,6 @@ mhayoz.ch.
 mhb-beratung.ch.
 mhb-coaching.ch.
 mhb-hunde.ch.
-mhb-travel.ch.
 mhb.ch.
 mhba.ch.
 mhbau.ch.
@@ -1517078,7 +1517279,6 @@ micha-graf.ch.
 micha-meichtry.ch.
 micha-mueller.ch.
 micha-neumair.ch.
-micha-niederhaeuser.ch.
 micha-oliver-fischer.ch.
 micha-online.ch.
 micha-rennmaus.ch.
@@ -1518701,7 +1518901,6 @@ michele-degen.ch.
 michele-duenki-baettig.ch.
 michele-duenki.ch.
 michele-estermann.ch.
-michele-fabian.ch.
 michele-fark.ch.
 michele-fella.ch.
 michele-forster.ch.
@@ -1521059,7 +1521258,6 @@ midlifecrisis.ch.
 midlifecryers.ch.
 midlifeparty.ch.
 midlifepossible.ch.
-midlifestartup.ch.
 midlifestudio.ch.
 midlifestyle.ch.
 midline-ngo.ch.
@@ -1521659,6 +1521857,7 @@ miet-zuegelboxen.ch.
 miet.ch.
 miet24.ch.
 miet360.ch.
+miet365.ch.
 miet38.ch.
 miet4kids.ch.
 miet95.ch.
@@ -1523138,7 +1523337,6 @@ migrantenvereine.ch.
 migranti.ch.
 migrantinnen-spso.ch.
 migrantisch.ch.
-migrants.ch.
 migrantsatwork.ch.
 migrantsrightswatch.ch.
 migrare.ch.
@@ -1526332,7 +1526530,6 @@ milkshake-lausanne.ch.
 milkshake.ch.
 milkshakeagency.ch.
 milkshakecommunication.ch.
-milkshakedesign.ch.
 milkshakeproduction.ch.
 milkshakes.ch.
 milkshuttle.ch.
@@ -1531601,6 +1531798,7 @@ minizenmaxifun.ch.
 minizetteli.ch.
 miniziit.ch.
 minizooswitzerland.ch.
+minizrh.ch.
 minizueri.ch.
 minizyt.ch.
 minizytig.ch.
@@ -1532320,6 +1532518,7 @@ minuteur.ch.
 minuteweb.ch.
 minuteyou.ch.
 minuti.ch.
+minutieclean.ch.
 minutillo.ch.
 minutio.ch.
 minutli.ch.
@@ -1535973,6 +1536172,7 @@ mistafunk.ch.
 mistail.ch.
 mistake.ch.
 mistapeo.ch.
+mistasata.ch.
 mistatattoo.ch.
 mistawoof.ch.
 mistaxi.ch.
@@ -1536465,6 +1536665,7 @@ mistralpharmaconsulting.ch.
 mistralpower.ch.
 mistralsion.ch.
 mistralsuisse.ch.
+mistralunreal.ch.
 mistrampen.ch.
 mistras.ch.
 mistrasgroup.ch.
@@ -1540289,12 +1540490,14 @@ ml-works.ch.
 ml1.ch.
 ml105.ch.
 ml16.ch.
+ml3.ch.
 ml4.ch.
 ml4ed.ch.
 ml4t.ch.
 ml6.ch.
 ml717.ch.
 ml9.ch.
+mla-renovation.ch.
 mla.ch.
 mlab.ch.
 mlabo.ch.
@@ -1540335,6 +1540538,7 @@ mlaradio.ch.
 mlarcher.ch.
 mlarchitects.ch.
 mlarchitektur.ch.
+mlarenovation.ch.
 mlart.ch.
 mlaserdesigns.ch.
 mlasermark.ch.
@@ -1541463,6 +1541667,7 @@ mmgonext.ch.
 mmgoodlife.ch.
 mmgp.ch.
 mmgravuren.ch.
+mmgrischun.ch.
 mmgroup.ch.
 mmgroupe.ch.
 mmgruppe.ch.
@@ -1547802,6 +1548007,7 @@ moebeldiscounter.ch.
 moebelduort.ch.
 moebelegger.ch.
 moebelei-luzern.ch.
+moebelei.ch.
 moebeleibaumann.ch.
 moebeleichler.ch.
 moebeleinlagern.ch.
@@ -1548817,6 +1549023,7 @@ moflwa.ch.
 mofo.ch.
 mofobo.ch.
 mofolala.ch.
+mofono.ch.
 mofos.ch.
 mofosumbi.ch.
 mofoto-schweiz.ch.
@@ -1553130,7 +1553337,6 @@ monemvasia.ch.
 monenails.ch.
 monencaveur.ch.
 monenergie.ch.
-monenergiecollective.ch.
 monenfant.ch.
 monenfantestmalade.ch.
 monenfantrouble.ch.
@@ -1554837,7 +1555043,6 @@ monkeybase.ch.
 monkeybear.ch.
 monkeybed.ch.
 monkeyboulderers.ch.
-monkeybowl.ch.
 monkeybowllausanne.ch.
 monkeybox.ch.
 monkeyboy.ch.
@@ -1555585,6 +1555790,7 @@ monoxid.ch.
 monoyoga.ch.
 monoz.ch.
 monozeros.ch.
+monozi.ch.
 monozukuri.ch.
 monozygote.ch.
 monozygotes.ch.
@@ -1556319,6 +1556525,7 @@ montabau.ch.
 montabella.ch.
 montabert.ch.
 montableau.ch.
+montabreg.ch.
 montaccio41.ch.
 montacorp.ch.
 montacreator.ch.
@@ -1557093,7 +1557300,6 @@ montehost.ch.
 monteil-cosmetics.ch.
 monteil.ch.
 monteilly.ch.
-monteimmo.ch.
 monteiro-home.ch.
 monteiro-mentoring.ch.
 monteiro-peinture.ch.
@@ -1557445,7 +1557651,6 @@ monteurvideo.ch.
 monteurwohnung-zimmer.ch.
 monteurwohnung.ch.
 monteurwohnungen.ch.
-monteurziimmer.ch.
 monteurzimemr.ch.
 monteurzimer.ch.
 monteurzimmer-24-7.ch.
@@ -1571832,6 +1572037,7 @@ mronline.ch.
 mronmoc.ch.
 mroos.ch.
 mroots.ch.
+mrorsens.ch.
 mros-swiss.ch.
 mros-switzerland.ch.
 mrose-consulting.ch.
@@ -1575964,6 +1576170,8 @@ mudespacher.ch.
 mudex.ch.
 mudfireprotect.ch.
 mudflats.ch.
+mudgal.ch.
+mudgals.ch.
 mudi-agility.ch.
 mudi-hockey.ch.
 mudi.ch.
@@ -1582342,6 +1582550,7 @@ musaj.ch.
 musaja.ch.
 musakabas.ch.
 musallam.ch.
+musalpha.ch.
 musamateur.ch.
 musana.ch.
 musanails.ch.
@@ -1583919,6 +1584128,7 @@ musichinstitute.ch.
 musichohl.ch.
 musichub.ch.
 musici.ch.
+musicia.ch.
 musician.ch.
 musiciana.ch.
 musicianbutler.ch.
@@ -1584888,6 +1585098,7 @@ musikkirchebuelach.ch.
 musikkirchen.ch.
 musikkiste.ch.
 musikklasse.ch.
+musikklubac.ch.
 musikkolleg.ch.
 musikkollegium.ch.
 musikkollegiumregensdorf.ch.
@@ -1585832,7 +1586043,6 @@ muskelkrampf.ch.
 muskelkrank.ch.
 muskelkrankheiten.ch.
 muskelkur.ch.
-muskelmacher-shop.ch.
 muskelmacher.ch.
 muskelmeisterei.ch.
 muskelmieze.ch.
@@ -1587333,6 +1587543,7 @@ mvb-sh.ch.
 mvb-so.ch.
 mvb-spitexbirsfelden.ch.
 mvb-steiner.ch.
+mvb-studio.ch.
 mvb-zofingen.ch.
 mvb.ch.
 mvb4.ch.
@@ -1588278,6 +1588489,7 @@ mx-scooter.ch.
 mx-server.ch.
 mx-smarthost.ch.
 mx-store.ch.
+mx-swiss.ch.
 mx-team-brumann.ch.
 mx-team-kuratli.ch.
 mx-test.ch.
@@ -1590689,6 +1590901,7 @@ myah.ch.
 myahkeys.ch.
 myahv-iv.ch.
 myahv.ch.
+myai.ch.
 myai360.ch.
 myai365.ch.
 myaiagent.ch.
@@ -1591994,6 +1592207,7 @@ mycasinoonline.ch.
 mycasinopoker.ch.
 mycasinos.ch.
 mycasinoswitzerland.ch.
+mycasinoz.ch.
 mycask.ch.
 mycaslno.ch.
 mycaspar.ch.
@@ -1598020,9 +1598234,7 @@ myprospection.ch.
 myprostate.ch.
 myprotect.ch.
 myprotectas.ch.
-myprotein-schweiz.ch.
 myprotein.ch.
-myproteins.ch.
 myprovence.ch.
 myprovia.ch.
 myprovider.ch.
@@ -1599209,6 +1599421,7 @@ mysnuvy.ch.
 mysnv.ch.
 myso-ng.ch.
 myso.ch.
+mysobar.ch.
 mysoby.ch.
 mysocalledlife.ch.
 mysocial24.ch.
@@ -1601497,7 +1601710,6 @@ mywir.ch.
 mywire.ch.
 mywirecard.ch.
 mywisdomway.ch.
-mywishflat.ch.
 mywishis.ch.
 mywiza.ch.
 mywkb.ch.
@@ -1602291,6 +1602503,7 @@ n10d.ch.
 n10r.ch.
 n11.ch.
 n111.ch.
+n12.ch.
 n12r.ch.
 n13.ch.
 n138cr.ch.
@@ -1602732,7 +1602945,6 @@ nabikosmetik.ch.
 nabil-claudia.ch.
 nabil.ch.
 nabila.ch.
-nabilastudio.ch.
 nabilbabaci.ch.
 nabilbh.ch.
 nabilmh.ch.
@@ -1602865,6 +1603077,7 @@ nach-strich-und-faden.ch.
 nach-t-klaenge.ch.
 nach-teil.ch.
 nach.ch.
+nach1981.ch.
 nachaang.ch.
 nachacht.ch.
 nachael483.ch.
@@ -1603826,6 +1604039,7 @@ nachmieter.ch.
 nachmieter24.ch.
 nachmieterfinden.ch.
 nachmieterfinder.ch.
+nachmietergesucht.ch.
 nachmietersuche-in-zuerich.ch.
 nachmietersuche.ch.
 nachmietersuchen.ch.
@@ -1604247,6 +1604461,7 @@ nachverdichtung.ch.
 nachverhandeln.ch.
 nachvollziehbar.ch.
 nachvorne.ch.
+nachweis-tadaa.ch.
 nachweis.ch.
 nachweisbar.ch.
 nachweisbox.ch.
@@ -1606388,7 +1606603,6 @@ nagelstudio-bern.ch.
 nagelstudio-biel.ch.
 nagelstudio-brugg.ch.
 nagelstudio-brunnen.ch.
-nagelstudio-chezjulie.ch.
 nagelstudio-claudia.ch.
 nagelstudio-daniela.ch.
 nagelstudio-davos.ch.
@@ -1607346,6 +1607560,7 @@ nailstudio-chic.ch.
 nailstudio-comparazione.ch.
 nailstudio-diamonds.ch.
 nailstudio-dietikon.ch.
+nailstudio-em.ch.
 nailstudio-fashion.ch.
 nailstudio-flash.ch.
 nailstudio-for-you.ch.
@@ -1609939,7 +1610154,6 @@ naprosch.ch.
 naprotecnologia.ch.
 naps.ch.
 napse.ch.
-napspots.ch.
 napstant.ch.
 napster.ch.
 naptics.ch.
@@ -1611197,6 +1611411,7 @@ nataliareichert.ch.
 natalias.ch.
 nataliasalamin.ch.
 nataliasanz.ch.
+nataliaschmidt.ch.
 nataliaseibel.ch.
 nataliasidler.ch.
 nataliasouza-reinigung.ch.
@@ -1613604,6 +1613819,7 @@ natura-control.ch.
 natura-cosmetica.ch.
 natura-cura.ch.
 natura-design.ch.
+natura-diet.ch.
 natura-farmer.ch.
 natura-farmers.ch.
 natura-feinkost.ch.
@@ -1615261,7 +1615477,6 @@ natureroots.ch.
 natures-best.ch.
 natures-design.ch.
 natures-passion.ch.
-natures-sensitivity.ch.
 natures-store.ch.
 natures.ch.
 naturesage.ch.
@@ -1618529,6 +1618744,7 @@ nautishop.ch.
 nautisme-leman.ch.
 nautisme-pro.ch.
 nautismeleman.ch.
+nautitronik.ch.
 nautix-b2b.ch.
 nautix.ch.
 nautly.ch.
@@ -1618543,6 +1618759,7 @@ nautrac.ch.
 nautromania.ch.
 nautronic.ch.
 nautronics.ch.
+nautronik.ch.
 nautrrein.ch.
 nautrum.ch.
 nauts.ch.
@@ -1619451,6 +1619668,7 @@ nazmikrasniqi.ch.
 nazmirka-goran.ch.
 nazmynnails.ch.
 nazo.ch.
+nazox.ch.
 naztazia.ch.
 nazugla.ch.
 nazwa.ch.
@@ -1620734,6 +1620952,7 @@ nearfield.ch.
 neargrid.ch.
 nearino.ch.
 nearis.ch.
+nearish.ch.
 nearit.ch.
 nearivo.ch.
 nearli.ch.
@@ -1622085,7 +1622304,6 @@ nehmenswerk.ch.
 nehmer.ch.
 neho.ch.
 nehobau.ch.
-nehoda.ch.
 neholz-bodenbelaege.ch.
 nehome.ch.
 nehrale.ch.
@@ -1622805,6 +1623023,7 @@ nelo-rowing.ch.
 nelo.ch.
 neloa-innerchange.ch.
 neloa.ch.
+neloainnerchange.ch.
 nelodecor.ch.
 nelofer.ch.
 neloks.ch.
@@ -1622861,6 +1623080,7 @@ nelsonetsimone.ch.
 nelsonfrancis.ch.
 nelsongarden.ch.
 nelsonharris.ch.
+nelsoniso.ch.
 nelsonlocher.ch.
 nelsonlopez.ch.
 nelsonluppi.ch.
@@ -1627871,6 +1628091,7 @@ nettoyage-demenagement-goza.ch.
 nettoyage-demenagement.ch.
 nettoyage-des-vitres.ch.
 nettoyage-diogene-geneve.ch.
+nettoyage-diogene-romandie.ch.
 nettoyage-diogene.ch.
 nettoyage-eco.ch.
 nettoyage-energetique-de-lieux.ch.
@@ -1634740,7 +1634961,6 @@ newestage.ch.
 newevasion.ch.
 newevents.ch.
 newexpat.ch.
-newexpekt.ch.
 newexperience.ch.
 neweyes.ch.
 newface.ch.
@@ -1636390,6 +1636610,7 @@ nexalia.ch.
 nexalians.ch.
 nexalife.ch.
 nexalis.ch.
+nexalo.ch.
 nexalocal.ch.
 nexalon.ch.
 nexalot.ch.
@@ -1636834,6 +1637055,7 @@ nexmobility.ch.
 nexmont.ch.
 nexmosphere.ch.
 nexmove.ch.
+nexnc.ch.
 nexnet.ch.
 nexnode.ch.
 nexnova.ch.
@@ -1638012,6 +1638234,7 @@ nextory.ch.
 nextoryzon.ch.
 nextos.ch.
 nextosolutions.ch.
+nextowner.ch.
 nextowners.ch.
 nextox.ch.
 nextoxx.ch.
@@ -1638257,6 +1638480,7 @@ nextviewsolution.ch.
 nextviralmedia.ch.
 nextvision.ch.
 nextvital.ch.
+nextvote.ch.
 nextvr.ch.
 nextwalk.ch.
 nextware.ch.
@@ -1639613,6 +1639837,7 @@ ngoindex.ch.
 ngolyo-decors.ch.
 ngomarketing.ch.
 ngon.ch.
+ngon2go.ch.
 ngonvietnamesekitchen.ch.
 ngosfruehlingsrollen.ch.
 ngosource.ch.
@@ -1640291,6 +1640516,7 @@ nibster.ch.
 nibt2025.ch.
 nibt2030.ch.
 nibu-concept.ch.
+nibue.ch.
 nibula.ch.
 nibulonsa.ch.
 nibus.ch.
@@ -1644309,6 +1644535,7 @@ nievvocabulari.ch.
 niewa.ch.
 niewiadow-ersatzteile.ch.
 niewiadow.ch.
+niewieder.ch.
 niewiederakw.ch.
 niewiederatomkraftwerke.ch.
 niewiederrauchen.ch.
@@ -1645050,6 +1645277,7 @@ nikegger.ch.
 nikehockey.ch.
 nikeid.ch.
 nikekitbuilder.ch.
+nikekoch.ch.
 nikekulturerbe.ch.
 nikel.ch.
 nikelle.ch.
@@ -1647253,6 +1647481,7 @@ ninoportmann.ch.
 ninorietmann.ch.
 ninorussano.ch.
 ninos-jugando.ch.
+ninos-moto.ch.
 ninos-naturstein.ch.
 ninos-reinigung.ch.
 ninos-steakhouse.ch.
@@ -1647272,6 +1647501,7 @@ ninosenxela.ch.
 ninosergio.ch.
 ninosfacility.ch.
 ninosgaerten.ch.
+ninosmoto.ch.
 ninosnagelstudio.ch.
 ninosolivenoel.ch.
 ninospace.ch.
@@ -1648537,6 +1648767,7 @@ nivos.ch.
 nivosta.ch.
 nivouno.ch.
 nivoy.ch.
+nivoz.ch.
 nivoza.ch.
 nivozwoi.ch.
 nivrec.ch.
@@ -1648968,6 +1649199,7 @@ nk-gaerten.ch.
 nk-helvetic.ch.
 nk-imapro.ch.
 nk-immobilien.ch.
+nk-immobilier.ch.
 nk-immoinvest.ch.
 nk-ink.ch.
 nk-isolations.ch.
@@ -1650514,6 +1650746,7 @@ noah-grossen.ch.
 noah-habteab.ch.
 noah-hinder.ch.
 noah-holding.ch.
+noah-home.ch.
 noah-hotel.ch.
 noah-jaden.ch.
 noah-kohlbrenner.ch.
@@ -1650688,7 +1650921,6 @@ noahs-arche.ch.
 noahs-ark.ch.
 noahs-birthday-present.ch.
 noahs-esskultur.ch.
-noahs-hundetraining.ch.
 noahs-restaurant.ch.
 noahs-schuetzenstube.ch.
 noahs.ch.
@@ -1653482,6 +1653714,7 @@ nologie.ch.
 nologo.ch.
 nologocustom.ch.
 nologoracing.ch.
+nologs.ch.
 nology.ch.
 nolokim.ch.
 nololeather.ch.
@@ -1653628,6 +1653861,7 @@ nomad-software.ch.
 nomad-streetfood.ch.
 nomad-studio.ch.
 nomad-style.ch.
+nomad-tarhal.ch.
 nomad-terra.ch.
 nomad-tools.ch.
 nomad-travel.ch.
@@ -1653646,7 +1653880,6 @@ nomadacards.ch.
 nomadafrica.ch.
 nomadagency.ch.
 nomadagent.ch.
-nomadandbeyond.ch.
 nomadaphoto.ch.
 nomadarchitectes.ch.
 nomadas.ch.
@@ -1654942,6 +1655175,7 @@ noore.ch.
 nooree.ch.
 noorelani.ch.
 nooreya.ch.
+noorfood.ch.
 noorg.ch.
 noori-services.ch.
 nooria-collagen.ch.
@@ -1655032,7 +1655266,6 @@ nop-pferdeversicherung.ch.
 nop.ch.
 nopa-energy.ch.
 nopa.ch.
-nopaal.ch.
 nopack.ch.
 nopag.ch.
 nopage.ch.
@@ -1657105,6 +1657338,7 @@ norrsken.ch.
 norrsydguitars.ch.
 norrtravel.ch.
 norrut.ch.
+norruva.ch.
 norrvyn.ch.
 nors.ch.
 norsan.ch.
@@ -1661428,6 +1661662,7 @@ nouxessentials.ch.
 nouya.ch.
 nouz.ch.
 nov-a.ch.
+nov-check.ch.
 nov-eau.ch.
 nov-era.ch.
 nov-immobilien.ch.
@@ -1662887,6 +1663122,7 @@ novaviva.ch.
 novavolt.ch.
 novavote.ch.
 novavox.ch.
+novavue.ch.
 novawage.ch.
 novawash.ch.
 novawatch.ch.
@@ -1662918,6 +1663154,7 @@ novazzano24.ch.
 novazzanovive.ch.
 novbtwnframes.ch.
 novbyx.ch.
+novcheck.ch.
 novcom.ch.
 novcomsports.ch.
 novcon-apps.ch.
@@ -1668960,7 +1669197,6 @@ nutr-innov.ch.
 nutr-sens.ch.
 nutr4x.ch.
 nutra-care.ch.
-nutra-digest.ch.
 nutra-doc.ch.
 nutra.ch.
 nutrabionik.ch.
@@ -1668973,7 +1669209,6 @@ nutraceuticals.ch.
 nutraceutico.ch.
 nutraceuticoil.ch.
 nutraconcepts.ch.
-nutradigest.ch.
 nutradis.ch.
 nutradoc.ch.
 nutradog.ch.
@@ -1669032,8 +1669267,6 @@ nutri-academy.ch.
 nutri-active.ch.
 nutri-ambassador.ch.
 nutri-armonie.ch.
-nutri-athletic.ch.
-nutri-athletics.ch.
 nutri-balance.ch.
 nutri-biona.ch.
 nutri-c.ch.
@@ -1669451,7 +1669684,6 @@ nutriscore.ch.
 nutriscout.ch.
 nutrisear.ch.
 nutrisens.ch.
-nutrisensation.ch.
 nutrisense.ch.
 nutrisensei.ch.
 nutriseve.ch.
@@ -1669684,7 +1669916,6 @@ nutritive.ch.
 nutrito.ch.
 nutritoi.ch.
 nutritop.ch.
-nutritrade.ch.
 nutrituro.ch.
 nutrium.ch.
 nutriv.ch.
@@ -1674848,7 +1675079,6 @@ objectifdiplome.ch.
 objectifentreprendre.ch.
 objectifenvironnement.ch.
 objectifhorlogerie.ch.
-objectifjob.ch.
 objectiflune.ch.
 objectiflunesoleil.ch.
 objectifmariage.ch.
@@ -1677807,6 +1678037,7 @@ od-cuisines.ch.
 od-expresstransport.ch.
 od-fahrzeugtransport.ch.
 od-fineartservices.ch.
+od-iles.ch.
 od-investigations.ch.
 od-kunsttransport.ch.
 od-mds.ch.
@@ -1681733,7 +1681964,6 @@ office-project.ch.
 office-pulse.ch.
 office-relief.ch.
 office-relocation.ch.
-office-reset.ch.
 office-robot.ch.
 office-room.ch.
 office-rotation.ch.
@@ -1682474,6 +1682704,7 @@ officiumag.ch.
 officloud.ch.
 officon.ch.
 officoo.ch.
+officora.ch.
 offidus.ch.
 offidusgerance.ch.
 offidusregie.ch.
@@ -1684562,6 +1684793,7 @@ ohrladen-schlieren.ch.
 ohrlaeppchen.ch.
 ohrlaeppchennaht.ch.
 ohrlaeppchenriss.ch.
+ohrli.ch.
 ohrlo.ch.
 ohrloch-stechen.ch.
 ohrloch.ch.
@@ -1689716,6 +1689948,7 @@ olsenfashion.ch.
 olsenholdings.ch.
 olsenreisen.ch.
 olservice.ch.
+olsh.ch.
 olshop.ch.
 olsight.ch.
 olskins.ch.
@@ -1689990,7 +1690223,6 @@ olymp-wasserbetten.ch.
 olymp.ch.
 olympabilia.ch.
 olympagency.ch.
-olympbroker.ch.
 olympcasino.ch.
 olympclub.ch.
 olympe-neurocare.ch.
@@ -1691788,6 +1692020,7 @@ omodei.ch.
 omodo.ch.
 omoe.ch.
 omoi.ch.
+omolara.ch.
 omoliceiro.ch.
 omomo.ch.
 omon.ch.
@@ -1692389,6 +1692622,7 @@ onaswiss.ch.
 onaswitzerland.ch.
 onatah.ch.
 onateac.ch.
+onatoujoursfaitcommeca.ch.
 onatraining.ch.
 onatravels.ch.
 onatree.ch.
@@ -1698696,6 +1698930,7 @@ onorize.ch.
 onorno.ch.
 onos.ch.
 onou.ch.
+onoubliepas.ch.
 onourwey.ch.
 onouv.ch.
 onouve.ch.
@@ -1703258,6 +1703493,7 @@ optaledsuisse.ch.
 optalix.ch.
 optalys.ch.
 optamed.ch.
+optamedic.ch.
 optamins.ch.
 optamis.ch.
 optanium.ch.
@@ -1703378,6 +1703614,7 @@ opti-town.ch.
 opti-tuning.ch.
 opti-varis.ch.
 opti-vent.ch.
+opti-via.ch.
 opti-watt.ch.
 opti-web.ch.
 opti.ch.
@@ -1704876,6 +1705113,7 @@ optiverse.ch.
 optivest.ch.
 optivet.ch.
 optivex.ch.
+optivia.ch.
 optiviafacility.ch.
 optivice.ch.
 optivida.ch.
@@ -1706239,6 +1706477,7 @@ orbionelektro.ch.
 orbionics.ch.
 orbionomy.ch.
 orbiora.ch.
+orbioramail.ch.
 orbiote.ch.
 orbiotek.ch.
 orbipiping.ch.
@@ -1708591,7 +1708830,6 @@ oriarevive.ch.
 oriaspirit.ch.
 oriasun.ch.
 oriat.ch.
-orib.ch.
 oriba.ch.
 oriback.ch.
 oribag.ch.
@@ -1710500,7 +1710738,6 @@ orpund24.ch.
 orpundart.ch.
 orpundgarage.ch.
 orpundstrasse-narzissenweg-biel.ch.
-orq.ch.
 orqas.ch.
 orqestra.ch.
 orqfy.ch.
@@ -1712679,6 +1712916,7 @@ orzens.ch.
 orzens24.ch.
 orzgb.ch.
 orzicollections.ch.
+orzio.ch.
 orzival-vercorin.ch.
 orzival.ch.
 orzr.ch.
@@ -1713652,6 +1713890,7 @@ osmani-flachdach.ch.
 osmani-immo.ch.
 osmani-immobilier.ch.
 osmani-plattenleger.ch.
+osmani-reinigungen.ch.
 osmani.ch.
 osmanibrahim.ch.
 osmanifugen.ch.
@@ -1714145,6 +1714384,7 @@ ossnen.ch.
 ossnet.ch.
 osso-energy.ch.
 osso-sa.ch.
+osso-shop.ch.
 osso.ch.
 ossobuco.ch.
 ossocare.ch.
@@ -1723802,6 +1724042,7 @@ pace-yourday.ch.
 pace.ch.
 pace123.ch.
 pace21.ch.
+pace2142.ch.
 paceandgrace.ch.
 paceandpatienceco.ch.
 paceandperform.ch.
@@ -1724627,6 +1724868,7 @@ padar.ch.
 padasero.ch.
 padaurista.ch.
 padav.ch.
+padawan.ch.
 padayam.ch.
 padball.ch.
 padberg.ch.
@@ -1726746,6 +1726988,7 @@ paju.ch.
 pajuka.ch.
 pajunk-medipro.ch.
 pajunk.ch.
+pajupilli.ch.
 pajurama.ch.
 pajuro.ch.
 pak-abdichtung.ch.
@@ -1727792,6 +1728035,7 @@ pallecchi.ch.
 palleon.ch.
 pallerhrconsulting.ch.
 pallet.ch.
+palletivo.ch.
 palleto.ch.
 palletrotator.ch.
 pallets.ch.
@@ -1729016,7 +1729260,6 @@ panasci.ch.
 panasea.ch.
 panasenko-peinture.ch.
 panasia.ch.
-panaslim.ch.
 panaso.ch.
 panasoft.ch.
 panasonic-basel.ch.
@@ -1730318,6 +1730561,7 @@ panora-app.ch.
 panora.ch.
 panorablack.ch.
 panorail.ch.
+panoram-iq.ch.
 panorama-360.ch.
 panorama-ag.ch.
 panorama-altnau.ch.
@@ -1730500,6 +1730744,7 @@ panoramai.ch.
 panoramainhands.ch.
 panoramainvest.ch.
 panoramajournal.ch.
+panoramakalender.ch.
 panoramakarte.ch.
 panoramakarten.ch.
 panoramaknife.ch.
@@ -1740594,6 +1740839,7 @@ pasinot.ch.
 pasinovip.ch.
 pasio.ch.
 pasion-am.ch.
+pasion-group.ch.
 pasion-multifamilyoffice.ch.
 pasion-suiza.ch.
 pasion.ch.
@@ -1747432,6 +1747678,7 @@ pawlak.ch.
 pawlakfamily.ch.
 pawlara.ch.
 pawli.ch.
+pawlibo.ch.
 pawlicek.ch.
 pawlicious.ch.
 pawlick.ch.
@@ -1747874,7 +1748121,6 @@ paybay.ch.
 paybeauty.ch.
 paybefore.ch.
 paybill.ch.
-paybis.ch.
 paybit-ag.ch.
 paybit.ch.
 payblu.ch.
@@ -1750660,6 +1750906,7 @@ pct-zuerich.ch.
 pct.ch.
 pctaegerwilen.ch.
 pctchemie.ch.
+pctdclassic-cars.ch.
 pcte.ch.
 pcteam.ch.
 pctec.ch.
@@ -1751761,6 +1752008,7 @@ peakhouse.ch.
 peakhunter.ch.
 peakhunters.ch.
 peakict.ch.
+peakify.ch.
 peakimmigration.ch.
 peakinger.ch.
 peakinsight-consulting.ch.
@@ -1752592,6 +1752840,7 @@ pedagag.ch.
 pedaggi.ch.
 pedago.ch.
 pedagocolor.ch.
+pedagog-ia.ch.
 pedagog.ch.
 pedagogeek.ch.
 pedagogia-academie.ch.
@@ -1755534,6 +1755783,7 @@ penpen.ch.
 penpeptide.ch.
 penpeptides.ch.
 penpixel.ch.
+penplan.ch.
 penpoint-text-editing.ch.
 penpoised.ch.
 penpower.ch.
@@ -1756436,6 +1756686,7 @@ peoniescosmetics.ch.
 peonieshome.ch.
 peoniesnaturalcare.ch.
 peoniesnaturalhome.ch.
+peoniesskin.ch.
 peoniesswitzerland.ch.
 peonkun.ch.
 peonworld.ch.
@@ -1758044,6 +1758295,7 @@ perfectlyu.ch.
 perfectmadero.ch.
 perfectmail.ch.
 perfectmakeup.ch.
+perfectmat.ch.
 perfectmatch.ch.
 perfectmatcha.ch.
 perfectmeal.ch.
@@ -1758635,7 +1758887,6 @@ performoment.ch.
 performoor.ch.
 performperform.ch.
 performplus.ch.
-performstudio.ch.
 performsuite.ch.
 performsystem.ch.
 performtransformconsult.ch.
@@ -1760636,6 +1760887,7 @@ perpetuum-mobile.ch.
 perpetuum-nobile.ch.
 perpetuum.ch.
 perpetuumfit.ch.
+perpetuumgroup.ch.
 perpetuummobiele.ch.
 perpetuummobile.ch.
 perpetuumvc.ch.
@@ -1763411,6 +1763663,7 @@ petalux.ch.
 petalys.ch.
 petama.ch.
 petamin.ch.
+petamo.ch.
 petanclette.ch.
 petandco.ch.
 petandgo.ch.
@@ -1765408,6 +1765661,7 @@ petite-fleur.ch.
 petite-hirondelle.ch.
 petite-italie.ch.
 petite-joux.ch.
+petite-luciole.ch.
 petite-lune.ch.
 petite-maison.ch.
 petite-margaux.ch.
@@ -1765665,6 +1765919,7 @@ petitperlysien.ch.
 petitpeu.ch.
 petitpeuplesion.ch.
 petitpied.ch.
+petitpierre-geneve.ch.
 petitpierre-psy.ch.
 petitpierre-service.ch.
 petitpierre.ch.
@@ -1770044,7 +1770299,6 @@ pff15.ch.
 pff18.ch.
 pff19.ch.
 pff19picturewall.ch.
-pff2014.ch.
 pff2030.ch.
 pff22.ch.
 pff23.ch.
@@ -1772467,6 +1772721,7 @@ pfotenkarte.ch.
 pfotenkartell.ch.
 pfotenkekse.ch.
 pfotenklub.ch.
+pfotenknuddel.ch.
 pfotenknuepferei.ch.
 pfotenkompass.ch.
 pfotenkompetenz.ch.
@@ -1775119,6 +1775374,7 @@ phd-ch.ch.
 phd-consulting.ch.
 phd-data-science.ch.
 phd-gmbh.ch.
+phd-immobilien.ch.
 phd-ledtours.ch.
 phd-perspectives.ch.
 phd-prod.ch.
@@ -1786022,7 +1786278,6 @@ piccobella.ch.
 piccobelli.ch.
 piccobello-service.ch.
 piccobello.ch.
-piccodoro.ch.
 piccognito.ch.
 piccojet.ch.
 piccola-gossau.ch.
@@ -1786590,6 +1786845,7 @@ pickupexpress.ch.
 pickupforlife.ch.
 pickupgear.ch.
 pickupgo.ch.
+pickuplimo.ch.
 pickupmatte.ch.
 pickupme.ch.
 pickupmycar.ch.
@@ -1792368,6 +1792624,7 @@ pipeline-system.ch.
 pipeline.ch.
 pipeline360.ch.
 pipelinelocal.ch.
+pipelinemylife.ch.
 pipeliner.ch.
 pipelounge.ch.
 pipelyo.ch.
@@ -1793494,6 +1793751,7 @@ pistenexpress.ch.
 pistenfahrzeuge.ch.
 pistenflaeche.ch.
 pistenfuchs.ch.
+pistenfunk.ch.
 pistenfutter.ch.
 pistenfux.ch.
 pisteninput.ch.
@@ -1793852,6 +1794110,7 @@ piter.ch.
 piteraq.ch.
 piterija.ch.
 piterkei.ch.
+piterlab.ch.
 pitesa.ch.
 pitestlab.ch.
 pitfall.ch.
@@ -1795511,6 +1795770,7 @@ piz-group-holding.ch.
 piz-group.ch.
 piz-holding.ch.
 piz-interlaken.ch.
+piz-koziol.ch.
 piz-magazin.ch.
 piz-moritz.ch.
 piz-mundaun.ch.
@@ -1798944,6 +1799204,7 @@ placepair.ch.
 placeprivee.ch.
 placepury.ch.
 placer.ch.
+placero.ch.
 places-de-jeu.ch.
 places-de-jeux.ch.
 places-dispo.ch.
@@ -1802915,6 +1803176,7 @@ platinvreneli.ch.
 platiosolar.ch.
 platipus-anchors.ch.
 platipus.ch.
+platissimo.ch.
 platit.ch.
 platitag.ch.
 platito.ch.
@@ -1805062,6 +1805324,7 @@ plethora.ch.
 plethordata.ch.
 pletka.ch.
 pletor.ch.
+pletora.ch.
 plets.ch.
 pletscha.ch.
 pletschen.ch.
@@ -1812122,7 +1812385,6 @@ pokercruise.ch.
 pokercup.ch.
 pokerdavos.ch.
 pokerdealer.ch.
-pokerdealers.ch.
 pokerdinner.ch.
 pokerdreams.ch.
 pokereaves.ch.
@@ -1814488,7 +1814750,6 @@ polizeiticker-zug.ch.
 polizeiticker.ch.
 polizeitickerschweiz.ch.
 polizeitickeruri.ch.
-polizeitipps.ch.
 polizeiuniform.ch.
 polizeiur.ch.
 polizeiuri.ch.
@@ -1814496,7 +1814757,6 @@ polizeivalais.ch.
 polizeivd.ch.
 polizeiverband.ch.
 polizeiverbandgraubuenden.ch.
-polizeiverhalten.ch.
 polizeiverlag.ch.
 polizeivs.ch.
 polizeiwaadt.ch.
@@ -1815998,6 +1816258,7 @@ polystar.ch.
 polyston.ch.
 polystone-pools.ch.
 polystudio.ch.
+polystudy.ch.
 polystyl.ch.
 polysun.ch.
 polysupport-ag.ch.
@@ -1816070,6 +1816331,7 @@ polytrona.ch.
 polytronic.ch.
 polytrop.ch.
 polytropag.ch.
+polytropo.ch.
 polytropos.ch.
 polyturk.ch.
 polytype-converting.ch.
@@ -1819351,6 +1819613,8 @@ porshe.ch.
 porsius.ch.
 porst.ch.
 porsuk.ch.
+port-433.ch.
+port-443.ch.
 port-a-cool.ch.
 port-avenches.ch.
 port-bellerive.ch.
@@ -1821777,6 +1822041,7 @@ posten.ch.
 postenboerse.ch.
 postendienst.ch.
 postenebralux.ch.
+postenfink.ch.
 postenfrei.ch.
 postenlauf-stil.ch.
 postenverkauf.ch.
@@ -1826823,7 +1827088,6 @@ prakom.ch.
 prakriti-heal.ch.
 prakriti.ch.
 prakt-it.ch.
-prakt-studio.ch.
 prakt.ch.
 praktakademie.ch.
 praktec.ch.
@@ -1826912,7 +1827176,6 @@ praktischleben.ch.
 praktischoen.ch.
 praktixdoc.ch.
 prakto.ch.
-praktstudio.ch.
 prala.ch.
 pralaz.ch.
 pralaz25.ch.
@@ -1828631,6 +1828894,7 @@ praxis-gassmann.ch.
 praxis-gebenstorf.ch.
 praxis-geerdet-beseelt.ch.
 praxis-gehrig.ch.
+praxis-geiger.ch.
 praxis-geissendoerfer.ch.
 praxis-geistiges-heilen.ch.
 praxis-gemeinschaft-burgfeld.ch.
@@ -1837131,6 +1837395,7 @@ prestigepokerevents.ch.
 prestigeprivateservices.ch.
 prestigeproduction.ch.
 prestigeproducts.ch.
+prestigeproperty.ch.
 prestigereinigunggmbh.ch.
 prestigerelief.ch.
 prestigerent.ch.
@@ -1837690,6 +1837955,7 @@ preventioncenter.ch.
 preventiondangers.ch.
 preventiondangersnaturels.ch.
 preventiondelinfection.ch.
+preventiondeschutes.ch.
 preventiondusuicide-cantondeberne.ch.
 preventionecrans.ch.
 preventionhub.ch.
@@ -1842240,6 +1842506,7 @@ prismatools.ch.
 prismatrainer.ch.
 prismavideo.ch.
 prismavita.ch.
+prismawealth.ch.
 prismaweb.ch.
 prismawerbetechnik.ch.
 prismawerbung.ch.
@@ -1844965,6 +1845232,7 @@ pro-bussmartliving.ch.
 pro-bwz-brugg.ch.
 pro-bypass-luzern.ch.
 pro-cad.ch.
+pro-cal.ch.
 pro-calc.ch.
 pro-cam.ch.
 pro-can.ch.
@@ -1846388,6 +1846656,7 @@ probaumanagement.ch.
 probaunetz.ch.
 probauplanung.ch.
 probauselimi.ch.
+probaustoren.ch.
 probauswiss.ch.
 probauteam.ch.
 probautechnik.ch.
@@ -1850439,7 +1850708,6 @@ progettoticino.ch.
 progettoverde.ch.
 progetwatches.ch.
 progeuensee.ch.
-progeved.ch.
 proggen.ch.
 proggies.ch.
 progi.ch.
@@ -1851135,6 +1851403,7 @@ project-firefly.ch.
 project-floors.ch.
 project-flow.ch.
 project-fountain.ch.
+project-foxhunt.ch.
 project-future.ch.
 project-gagarage.ch.
 project-garage.ch.
@@ -1855728,6 +1855997,7 @@ propulsions.ch.
 propulsionsystems.ch.
 propulsis.ch.
 propump.ch.
+propumper.ch.
 propur.ch.
 propura.ch.
 propure.ch.
@@ -1857334,7 +1857604,6 @@ proteincups.ch.
 proteindiscount.ch.
 proteindrink.ch.
 proteine-shop.ch.
-proteine-suisse.ch.
 proteine.ch.
 proteinery.ch.
 proteines.ch.
@@ -1860406,7 +1860675,6 @@ psbrunnen.ch.
 psbshop.ch.
 psbuchs.ch.
 psbuchsi.ch.
-psbuchter.ch.
 psbuechberg.ch.
 psbueren.ch.
 psbulle.ch.
@@ -1863139,6 +1863407,7 @@ psychotherapie-aschwanden.ch.
 psychotherapie-atemtherapie.ch.
 psychotherapie-ausbildung.ch.
 psychotherapie-aux-trois-lacs.ch.
+psychotherapie-ayselduman.ch.
 psychotherapie-baden.ch.
 psychotherapie-baertschi.ch.
 psychotherapie-baglej.ch.
@@ -1867774,6 +1868043,7 @@ punkini.ch.
 punkkombucha.ch.
 punklab.ch.
 punklig.ch.
+punkmaskara.ch.
 punkmonk.ch.
 punkpanda.ch.
 punkrap.ch.
@@ -1868048,6 +1868318,7 @@ puntapinscumbel.ch.
 puntavo.ch.
 puntcasino.ch.
 puntdigital.ch.
+punteat.ch.
 punteggio-sociale-no.ch.
 punteggio-sociale.ch.
 punteggiosociale-no.ch.
@@ -1871476,6 +1871747,7 @@ pv-orbe.ch.
 pv-ostschweiz.ch.
 pv-parkplatz.ch.
 pv-pergola.ch.
+pv-pflaster.ch.
 pv-planer-montage.ch.
 pv-planer.ch.
 pv-planung.ch.
@@ -1873084,7 +1873356,6 @@ q-bran.ch.
 q-brands.ch.
 q-bricks.ch.
 q-bus.ch.
-q-buy.ch.
 q-c.ch.
 q-cam.ch.
 q-campaign.ch.
@@ -1873422,6 +1873693,7 @@ qaa.ch.
 qaag.ch.
 qaal.ch.
 qaap.ch.
+qaaro.ch.
 qaaspfr.ch.
 qab.ch.
 qabe.ch.
@@ -1873594,9 +1873866,11 @@ qarmaq.ch.
 qarnaval-mad.ch.
 qarnaval.ch.
 qaro.ch.
+qaroo.ch.
 qaros.ch.
 qarqur.ch.
 qarri.ch.
+qarro.ch.
 qars.ch.
 qarta.ch.
 qartel.ch.
@@ -1875826,6 +1876100,7 @@ qrantz.ch.
 qrare.ch.
 qrat.ch.
 qrate.ch.
+qrato.ch.
 qrator.ch.
 qraudio.ch.
 qraum.ch.
@@ -1876924,6 +1877199,7 @@ quai27.ch.
 quai29.ch.
 quai37.ch.
 quai4.ch.
+quai44.ch.
 quai4sa.ch.
 quai5.ch.
 quai61.ch.
@@ -1877789,7 +1878065,6 @@ qualityservice.ch.
 qualityservices.ch.
 qualityshop.ch.
 qualitysolar.ch.
-qualitysolutions.ch.
 qualitystocks.ch.
 qualitystore.ch.
 qualitystrategy.ch.
@@ -1880075,6 +1880350,7 @@ quellensanierung.ch.
 quellenspezialist.ch.
 quellensteuer-berater.ch.
 quellensteuer-berechnen.ch.
+quellensteuer-check.ch.
 quellensteuer-experte.ch.
 quellensteuer-hilfe.ch.
 quellensteuer-optimierung.ch.
@@ -1881283,7 +1881559,6 @@ quidproweb.ch.
 quidra-foundation.ch.
 quidra.ch.
 quids.ch.
-quidslots.ch.
 quidux.ch.
 quidz.ch.
 quielle.ch.
@@ -1883161,6 +1883436,7 @@ r-gama.ch.
 r-gashi.ch.
 r-gasser-pole-electricite.ch.
 r-gautschi.ch.
+r-gc.ch.
 r-gen.ch.
 r-genseries.ch.
 r-gestion.ch.
@@ -1884367,6 +1884643,7 @@ rabotega.ch.
 raboud-constructions.ch.
 raboud-energie.ch.
 raboud-immobilier.ch.
+raboud.ch.
 raboudaliment.ch.
 raboudgroup.ch.
 raboudland-bike.ch.
@@ -1885070,6 +1885347,7 @@ racingsportswear.ch.
 racingteam-zaeziwil.ch.
 racingteam.ch.
 racingteam1913.ch.
+racingteamfischer.ch.
 racingteamindergand.ch.
 racingteammarte.ch.
 racingtech.ch.
@@ -1885547,6 +1885825,7 @@ radar-bulletin.ch.
 radar-emploi.ch.
 radar-music.ch.
 radar-oac.ch.
+radar-occasion.ch.
 radar-performingarts.ch.
 radar-pr.ch.
 radar-produkte.ch.
@@ -1889827,6 +1890106,7 @@ raiffesen.ch.
 raiffesien.ch.
 raifffeisen.ch.
 raiffgold.ch.
+raiffi-esen.ch.
 raiffisen.ch.
 raiffsilber.ch.
 raiffsilver.ch.
@@ -1890641,6 +1890921,7 @@ rainhome.ch.
 rainhopaysagiste.ch.
 raini.ch.
 rainier-david.ch.
+rainier.ch.
 rainierdavid.ch.
 rainies.ch.
 rainigungsfirma-aargau.ch.
@@ -1892550,6 +1892831,7 @@ ramslauenen.ch.
 ramslcc.ch.
 ramslouene.ch.
 ramsner-fasnacht.ch.
+ramsol-neferzaza.ch.
 ramsold.ch.
 ramsonius.ch.
 ramsounds.ch.
@@ -1894895,6 +1895177,7 @@ rarediseases.ch.
 rarediseasesrun.ch.
 rarediseasknowledge.ch.
 raredrive.ch.
+rareearth.ch.
 rareearthmaterial.ch.
 rareestate.ch.
 rarefair.ch.
@@ -1904914,7 +1905197,6 @@ rebschule.ch.
 rebschulen.ch.
 rebseven.ch.
 rebsl.ch.
-rebso.ch.
 rebsortengarten.ch.
 rebsortengartenhoengg.ch.
 rebsortenwanderung-salgesch.ch.
@@ -1905690,7 +1905972,6 @@ recht-interlaken.ch.
 recht-it.ch.
 recht-ki.ch.
 recht-klar.ch.
-recht-kompakt.ch.
 recht-luzern.ch.
 recht-mediation.ch.
 recht-nachhaltig.ch.
@@ -1905822,7 +1906103,6 @@ rechtkiar.ch.
 rechtklar.ch.
 rechtklarformuliert.ch.
 rechtkompakt-referate.ch.
-rechtkompakt.ch.
 rechtlaupen.ch.
 rechtleicht.ch.
 rechtleitung.ch.
@@ -1906645,7 +1906925,6 @@ reco.ch.
 reco78.ch.
 recoactiv.ch.
 recoal.ch.
-recoapt.ch.
 recoba.ch.
 recoba3d.ch.
 recobiotic.ch.
@@ -1906993,6 +1907272,7 @@ recoverra.ch.
 recoverrlly.ch.
 recoverspot.ch.
 recoverstrong.ch.
+recovervat.ch.
 recovery-and-longevity-medecine.ch.
 recovery-and-longevity-medicine.ch.
 recovery-and-longevity.ch.
@@ -1909227,7 +1909507,6 @@ redpg.ch.
 redphoenix-trust.ch.
 redphoenix.ch.
 redphoenixtrust.ch.
-redphone.ch.
 redpig.ch.
 redpigs.ch.
 redpigsfestival.ch.
@@ -1909577,6 +1909856,7 @@ reduit-national.ch.
 reduit-security.ch.
 reduit-solutions.ch.
 reduit.ch.
+reduit81.ch.
 reduitai.ch.
 reduitli.ch.
 reduitly.ch.
@@ -1910983,7 +1911263,6 @@ reflectivepractice.ch.
 reflectives.ch.
 reflectiveworld.ch.
 reflectix.ch.
-reflectly.ch.
 reflecto.ch.
 reflector-patch.ch.
 reflector.ch.
@@ -1911620,6 +1911899,7 @@ reformpaedagogik.ch.
 reformpartei.ch.
 reformpilates-studio.ch.
 reformpilates.ch.
+reformradar.ch.
 reformroom.ch.
 reformshop.ch.
 reformsociety.ch.
@@ -1912177,7 +1912457,6 @@ regarding.ch.
 regardinterieur.ch.
 regardio.ch.
 regardirect.ch.
-regardlausanne.ch.
 regardmature.ch.
 regardpassion.ch.
 regards-9.ch.
@@ -1916814,7 +1917093,6 @@ reiki-vaud.ch.
 reiki-vevey.ch.
 reiki-villa.ch.
 reiki-wasserfall.ch.
-reiki-whatelse.ch.
 reiki-yoga.ch.
 reiki-yvonne.ch.
 reiki-zuerich.ch.
@@ -1919623,6 +1919901,7 @@ reithosen.ch.
 reithotel.ch.
 reithotels.ch.
 reithy.ch.
+reiti-r.ch.
 reitimmobilie.ch.
 reitimmobilien.ch.
 reitinger.ch.
@@ -1919900,6 +1920179,7 @@ reittherapie-schweizer.ch.
 reittherapie-seiteanseite.ch.
 reittherapie-staufer.ch.
 reittherapie-thun.ch.
+reittherapie-tierheilpraktik-voss.ch.
 reittherapie-tierliebe.ch.
 reittherapie-yakari.ch.
 reittherapie-zho.ch.
@@ -1921665,6 +1921945,7 @@ reloplan.ch.
 reloria.ch.
 reloservice.ch.
 reloswiss.ch.
+relot.ch.
 relouer.ch.
 relov.ch.
 relova.ch.
@@ -1926964,6 +1927245,7 @@ rentalfurniture.ch.
 rentalguarantee.ch.
 rentali.ch.
 rentalia.ch.
+rentalife.ch.
 rentalift.ch.
 rentalight.ch.
 rentalimo.ch.
@@ -1927393,6 +1927675,7 @@ rentgroup.ch.
 rentguardian.ch.
 rentguide.ch.
 renthand.ch.
+renthea.ch.
 renthelp.ch.
 rentheluxe.ch.
 renthero.ch.
@@ -1928378,7 +1928661,6 @@ reparationordinateurlausanne.ch.
 reparationordinateurs.ch.
 reparationordinateursgeneve.ch.
 reparationpc-geneve.ch.
-reparationpc.ch.
 reparationpcgeneve.ch.
 reparations-bateaux.ch.
 reparations-de-jantes.ch.
@@ -1928941,6 +1929223,7 @@ replikas.ch.
 replikation.ch.
 replikka.ch.
 replink.ch.
+replio.ch.
 repliq.ch.
 repliqa.ch.
 replique.ch.
@@ -1929739,6 +1930022,7 @@ resaleo.ch.
 resales.ch.
 resalesbb.ch.
 resalib.ch.
+resalie.ch.
 resalio-therapie.ch.
 resalog.ch.
 resalpe.ch.
@@ -1930344,6 +1930628,7 @@ reservation-vtc.ch.
 reservation.ch.
 reservation24.ch.
 reservationcenter.ch.
+reservationcoraltravel.ch.
 reservationen.ch.
 reservationmiradors.ch.
 reservationnow.ch.
@@ -1941529,6 +1941814,7 @@ reylabs.ch.
 reylaender.ch.
 reylbank.ch.
 reylbanque.ch.
+reylegal.ch.
 reylintesasanpaolo.ch.
 reylis-kebab.ch.
 reylisp.ch.
@@ -1942684,6 +1942970,7 @@ rgprofixgmbh.ch.
 rgproperties.ch.
 rgpservice.ch.
 rgr-multiservices.ch.
+rgr-one.ch.
 rgr-sa.ch.
 rgr.ch.
 rgracing.ch.
@@ -1943407,6 +1943694,7 @@ rheinlehne.ch.
 rheinleute.ch.
 rheinlex.ch.
 rheinlicht.ch.
+rheinliebe-basel.ch.
 rheinliebe.ch.
 rheinliving.ch.
 rheinloft.ch.
@@ -1944600,6 +1944888,7 @@ rhonehaus.ch.
 rhoneia.ch.
 rhoneimmobilien.ch.
 rhoneimmobilier.ch.
+rhonejagd.ch.
 rhonejob.ch.
 rhonejobs.ch.
 rhonekind.ch.
@@ -1951449,6 +1951738,7 @@ ripz.ch.
 ripzone.ch.
 riq.ch.
 riqavo.ch.
+riqo.ch.
 riqs-test.ch.
 riqs.ch.
 riqualifica.ch.
@@ -1952727,7 +1953017,6 @@ ristorantefontana.ch.
 ristorantefrascati.ch.
 ristorantefratelli-kriens.ch.
 ristorantefreihof.ch.
-ristorantefresco.ch.
 ristorantefroda.ch.
 ristorantefuniviaserpiano.ch.
 ristorantegabietta.ch.
@@ -1957375,6 +1957664,7 @@ roaldin.ch.
 roall.ch.
 roam-zuerich.ch.
 roam.ch.
+roamandframe.ch.
 roamans.ch.
 roambi.ch.
 roamer-haus.ch.
@@ -1959459,7 +1959749,6 @@ robotpiscine.ch.
 robotplanet.ch.
 robotrade.ch.
 robotraining.ch.
-robotrebelsoftware.ch.
 robotreg.ch.
 robotrends.ch.
 robotrent.ch.
@@ -1964973,6 +1965262,7 @@ roland-r-martin.ch.
 roland-ramseier.ch.
 roland-raphael.ch.
 roland-rechtsschutz.ch.
+roland-ribi.ch.
 roland-rubli.ch.
 roland-ruckstuhl.ch.
 roland-saxer.ch.
@@ -1965103,6 +1965393,7 @@ rolandgloor.ch.
 rolandgoetschi.ch.
 rolandgraber.ch.
 rolandgraf.ch.
+rolandgreber.ch.
 rolandgrunder.ch.
 rolandgugerli.ch.
 rolandhaldi.ch.
@@ -1966185,6 +1966476,7 @@ roll-up-alu.ch.
 roll-up.ch.
 roll-ups.ch.
 roll-walker.ch.
+roll-werk.ch.
 roll-xo.ch.
 roll-zaun.ch.
 roll.ch.
@@ -1967217,6 +1967509,7 @@ rom-stahldesign.ch.
 rom.ch.
 rom1.ch.
 rom1961.ch.
+rom3.ch.
 rom4it.ch.
 rom82.ch.
 roma-air.ch.
@@ -1969271,6 +1969564,7 @@ ronjaluette.ch.
 ronjamanser.ch.
 ronjamarthaler.ch.
 ronjameyer.ch.
+ronjamueller.ch.
 ronjaoehen.ch.
 ronjarothfuchs.ch.
 ronjaschweizer.ch.
@@ -1970068,6 +1970362,7 @@ roomtogrow.ch.
 roomtoimprove.ch.
 roomtomove.ch.
 roomtool.ch.
+roomtoplay.ch.
 roomtorent.ch.
 roomtouch.ch.
 roomtour.ch.
@@ -1976255,6 +1976550,7 @@ royalhausgemachtemomos-biel.ch.
 royalhaze.ch.
 royalhc.ch.
 royalheart.ch.
+royalheartsinternational.ch.
 royalheavenstaff.ch.
 royalhelvetic.ch.
 royalherotattoo.ch.
@@ -1976675,6 +1976971,7 @@ royvondrueben.ch.
 roywitzig-plattenlegermeister.ch.
 royyanba.ch.
 royyscapital.ch.
+royz.ch.
 roz.ch.
 roza-audhscoach.ch.
 roza.ch.
@@ -1978569,6 +1978866,7 @@ rsp.ch.
 rsp3d.ch.
 rspa.ch.
 rspaar.ch.
+rspace.ch.
 rspag.ch.
 rspartner.ch.
 rspaysagiste.ch.
@@ -1985228,6 +1985526,7 @@ rush.ch.
 rush13.ch.
 rush4you.ch.
 rushagency.ch.
+rushanera.ch.
 rushbites.ch.
 rushcars.ch.
 rushclean.ch.
@@ -1987459,6 +1987758,7 @@ ryli.ch.
 rylix.ch.
 rylize.ch.
 ryll.ch.
+rylom.ch.
 rylookme.ch.
 rylow-kate.ch.
 rylsee.ch.
@@ -1987584,6 +1987884,7 @@ ryser-it.ch.
 ryser-kurier.ch.
 ryser-ls.ch.
 ryser-manufaktur.ch.
+ryser-mentalhealt.ch.
 ryser-mentalhealth.ch.
 ryser-nautik.ch.
 ryser-office.ch.
@@ -1997369,6 +1997670,7 @@ saldobuddy.ch.
 saldocheck.ch.
 saldofix.ch.
 saldoflow.ch.
+saldofox.ch.
 saldofuchs.ch.
 saldoli.ch.
 saldome.ch.
@@ -2000718,6 +2001020,7 @@ sam-e.ch.
 sam-educ.ch.
 sam-electricite.ch.
 sam-electromenager.ch.
+sam-engineering.ch.
 sam-esg.ch.
 sam-ev.ch.
 sam-events.ch.
@@ -2002105,6 +2002408,7 @@ samfurrer.ch.
 samg.ch.
 samgag.ch.
 samgastro.ch.
+samgate.ch.
 samgati.ch.
 samgatiinstitut.ch.
 samge.ch.
@@ -2005053,6 +2005357,8 @@ sandkopf.ch.
 sandkorn-begleitung.ch.
 sandkorn.ch.
 sandkornbegleitung.ch.
+sandkorntherapie-so.ch.
+sandkorntherapie-zh.ch.
 sandkorntherapie.ch.
 sandkus.ch.
 sandlab.ch.
@@ -2005380,7 +2005686,6 @@ sandra-rutschi.ch.
 sandra-salvatore.ch.
 sandra-schaer.ch.
 sandra-schelbert.ch.
-sandra-schenk.ch.
 sandra-scherrer.ch.
 sandra-scheurer.ch.
 sandra-schibli.ch.
@@ -2005913,7 +2006218,6 @@ sandrasmassagetherapie.ch.
 sandrasmit.ch.
 sandrasmouha.ch.
 sandrasnaegel.ch.
-sandrasnaehcorner.ch.
 sandrasnagelkunstwerk.ch.
 sandrasnotes.ch.
 sandrasollberger.ch.
@@ -2007466,6 +2007770,7 @@ sanique.ch.
 sanireha.ch.
 sanireinigung.ch.
 sanirent.ch.
+saniresort.ch.
 saniroll.ch.
 sanirova.ch.
 sanis-body-space.ch.
@@ -2010684,6 +2010989,7 @@ sapprofis.ch.
 sapprojects.ch.
 sapps.ch.
 sapptv.ch.
+sappx.ch.
 sappy.ch.
 sapr.ch.
 sapra.ch.
@@ -2014102,6 +2014408,7 @@ satter-spatz.ch.
 satterspatz.ch.
 sattgems.ch.
 satti.ch.
+sattino.ch.
 sattis.ch.
 sattisenergie.ch.
 sattlaweg.ch.
@@ -2015372,6 +2015679,7 @@ saurertreffen.ch.
 saurerwerk2.ch.
 saurerwerkzwei.ch.
 saures.ch.
+saurforge.ch.
 sauri.ch.
 saurier.ch.
 sauriercafe.ch.
@@ -2016356,6 +2016664,7 @@ saveursdailleurs-lausanne.ch.
 saveursdailleurs.ch.
 saveursdasaudade.ch.
 saveursdasie.ch.
+saveursdebali.ch.
 saveursdelaferme.ch.
 saveursdenfance.ch.
 saveursdepam.ch.
@@ -2020759,6 +2021068,7 @@ scattina.ch.
 scatto.ch.
 scattolin.ch.
 scattolini.ch.
+scattoro.ch.
 scattr.ch.
 scattrack.ch.
 scatula.ch.
@@ -2022368,7 +2022678,6 @@ schaer-holzag.ch.
 schaer-holzagentur.ch.
 schaer-huttwil.ch.
 schaer-immobilien.ch.
-schaer-inf.ch.
 schaer-informatik-mailservice.ch.
 schaer-informatik.ch.
 schaer-ing.ch.
@@ -2025004,6 +2025313,7 @@ scheidegger-computer.ch.
 scheidegger-dienstleistungen.ch.
 scheidegger-eng.ch.
 scheidegger-engineering.ch.
+scheidegger-events.ch.
 scheidegger-family.ch.
 scheidegger-garage.ch.
 scheidegger-gerueste.ch.
@@ -2025661,7 +2025971,6 @@ schenk-dir-was.ch.
 schenk-dir-zeit.ch.
 schenk-ein-herz.ch.
 schenk-eine-nacht.ch.
-schenk-executivesearch.ch.
 schenk-fahrschule.ch.
 schenk-family-wine.ch.
 schenk-family.ch.
@@ -2025673,7 +2025982,6 @@ schenk-genuss.ch.
 schenk-gesundheit.ch.
 schenk-grindelwald.ch.
 schenk-group.ch.
-schenk-headhunting.ch.
 schenk-heimberg.ch.
 schenk-huegin.ch.
 schenk-immo.ch.
@@ -2025752,7 +2026060,6 @@ schenkegenuss.ch.
 schenkegeschenke.ch.
 schenkeinherz.ch.
 schenkeinmal.ch.
-schenkel-bau.ch.
 schenkel-geomatik.ch.
 schenkel-metallbau.ch.
 schenkel-stall.ch.
@@ -2025878,7 +2026185,6 @@ schenks-manufaktur.ch.
 schenks-shop.ch.
 schenks.ch.
 schenksa.ch.
-schenksearch.ch.
 schenkservice.ch.
 schenkshop.ch.
 schenkstatt.ch.
@@ -2028231,8 +2028537,6 @@ schiraldi.ch.
 schirato-chalet.ch.
 schirato-design.ch.
 schirato-gstaad.ch.
-schirato-horn.ch.
-schirato-moutton.ch.
 schirato-sheep.ch.
 schirato.ch.
 schiratointeriors.ch.
@@ -2037744,6 +2038048,7 @@ schoeneck-remetschwil.ch.
 schoeneck.ch.
 schoeneck20.ch.
 schoenecker.ch.
+schoeneckli.ch.
 schoenedinge.ch.
 schoenedingegmbh.ch.
 schoenedingeshop.ch.
@@ -2043548,7 +2043853,6 @@ schuldenbudget-nein.ch.
 schuldencheck.ch.
 schuldenchecker.ch.
 schuldenexit.ch.
-schuldenfalle.ch.
 schuldenfragen.ch.
 schuldenfrei.ch.
 schuldenhilfe-schweiz.ch.
@@ -2052032,7 +2052336,6 @@ schweizerwanderwege.ch.
 schweizerwappen.ch.
 schweizerwasser.ch.
 schweizerwasserbett.ch.
-schweizerwasserindose.ch.
 schweizerwasserkraft.ch.
 schweizerweb.ch.
 schweizerwebagentur.ch.
@@ -2055660,6 +2055963,7 @@ scoped.ch.
 scopedev.ch.
 scopedevelopment.ch.
 scopedossier.ch.
+scopefly.ch.
 scopego.ch.
 scopeimmo.ch.
 scopeingest.ch.
@@ -2059174,7 +2059478,10 @@ seaflakes.ch.
 seaflask.ch.
 seaflo-swiss.ch.
 seaflo.ch.
+seaflomarine.ch.
+seaflonautic.ch.
 seaflopump.ch.
+seaflopumps.ch.
 seaflow.ch.
 seaflue.ch.
 seafoam.ch.
@@ -2068978,7 +2069285,6 @@ seilrollen.ch.
 seilschaft-bier.ch.
 seilschaft.ch.
 seilschaften.ch.
-seilschaftfuersleben.ch.
 seilscheiben.ch.
 seilschmieren.ch.
 seilsender.ch.
@@ -2070840,6 +2071146,7 @@ select-trips.ch.
 select.ch.
 selecta-city.ch.
 selecta-matratzen.ch.
+selecta-shop.ch.
 selecta.ch.
 selectaag.ch.
 selectacity.ch.
@@ -2071746,6 +2072053,7 @@ selimigroup.ch.
 selimihaustechnik.ch.
 selimipeinture.ch.
 selimireinigung.ch.
+selimis-solutions.ch.
 selimis.ch.
 selimiservice.ch.
 selimkaratekin.ch.
@@ -2072804,6 +2073112,7 @@ semaxin.ch.
 semaya.ch.
 semaza.ch.
 semazen.ch.
+semazenart.ch.
 semazing.ch.
 semazone.ch.
 semba.ch.
@@ -2072997,6 +2073306,7 @@ semimobil.ch.
 semimobile.ch.
 semin.ch.
 semina.ch.
+seminaidee.ch.
 seminaire-bienne.ch.
 seminaire-chambrefiduciaire.ch.
 seminaire-econe.ch.
@@ -2074164,6 +2074474,7 @@ sengers.ch.
 sengerundpartner.ch.
 senges.ch.
 sengevity.ch.
+senggen-eymin.ch.
 senggen.ch.
 senggenhof.ch.
 senggerhof.ch.
@@ -2078957,6 +2079268,7 @@ sereniplus.ch.
 serenis-ems.ch.
 serenis-naef.ch.
 serenis.ch.
+serenisoin.ch.
 serenissimasounds.ch.
 serenissimo-experience.ch.
 serenissimo.ch.
@@ -2079823,6 +2080135,7 @@ serratus.ch.
 serravalle.ch.
 serravalle24.ch.
 serrawine.ch.
+serrax.ch.
 serrdraizes.ch.
 serre-acd.ch.
 serre-bioclimatique.ch.
@@ -2084227,7 +2084540,6 @@ sexanzeigenx.ch.
 sexanzeiger.ch.
 sexanzeigerschweiz.ch.
 sexapp.ch.
-sexappealforyou.ch.
 sexarbeit-ist-arbeit.ch.
 sexarbeit.ch.
 sexarbeiterinnen.ch.
@@ -2089267,6 +2089579,7 @@ shalomevangelicalchurch.ch.
 shalomguzmanreinigungen.ch.
 shalomhof.ch.
 shalomleben.ch.
+shalomtaxi.ch.
 shalonasart.ch.
 shalowa.ch.
 shalpabay.ch.
@@ -2089496,6 +2089809,7 @@ shangrila-tibet.ch.
 shangrila-wtc.ch.
 shangrila.ch.
 shangrilabeer.ch.
+shangrilaecotreks.ch.
 shangrilafoundation.ch.
 shangrilala.ch.
 shangrilatibet.ch.
@@ -2089730,7 +2090044,6 @@ shapearchi.ch.
 shapearchitecture.ch.
 shapebiopharma.ch.
 shapeboutique.ch.
-shapeboxingclub.ch.
 shapecapital.ch.
 shapecities.ch.
 shapecoach.ch.
@@ -2091656,6 +2091969,7 @@ shev.ch.
 sheva.ch.
 shevchenko.ch.
 shevchuk.ch.
+shevek.ch.
 shever.ch.
 shevibecodes.ch.
 shevision.ch.
@@ -2094319,7 +2094633,6 @@ shop-animalssolutions.ch.
 shop-apj.ch.
 shop-apotheke-schweiz.ch.
 shop-apotheke.ch.
-shop-apotheken.ch.
 shop-appenzell.ch.
 shop-arbeitsheim.ch.
 shop-arbeitsschutz.ch.
@@ -2095106,6 +2095419,7 @@ shopfitness.ch.
 shopfitters.ch.
 shopfitting.ch.
 shopfittings.ch.
+shopfix.ch.
 shopfixzone.ch.
 shopflex24.ch.
 shopflix.ch.
@@ -2095845,7 +2096159,6 @@ shopsmart.ch.
 shopsmarter.ch.
 shopsmer.ch.
 shopsmile.ch.
-shopsnickers.ch.
 shopsniper.ch.
 shopsoftware.ch.
 shopsolarfeld.ch.
@@ -2096314,6 +2096627,7 @@ shotseurope.ch.
 shotshop.ch.
 shotshow.ch.
 shotspot.ch.
+shotsss.ch.
 shotsundliebi.ch.
 shotty.ch.
 shotup.ch.
@@ -2096965,6 +2097279,7 @@ shrturl.ch.
 shrty.ch.
 shrub.ch.
 shrug.ch.
+shruggo.ch.
 shrunk.ch.
 shrunkhealth.ch.
 shruti.ch.
@@ -2099767,6 +2100082,7 @@ sickgrip.ch.
 sicking-events.ch.
 sicking.ch.
 sickinga.ch.
+sickingaevents.ch.
 sickinger.ch.
 sickinsight.ch.
 sickl.ch.
@@ -2105252,6 +2105568,7 @@ silkroadmarket.ch.
 silkroadtours.ch.
 silkroadtrading.ch.
 silkroadtrip.ch.
+silkroc.ch.
 silksein.ch.
 silkshade-advisory.ch.
 silkskin-bern.ch.
@@ -2106481,6 +2106798,7 @@ silvesteressen.ch.
 silvesterevent.ch.
 silvesterevents.ch.
 silvesterfeuerwerk.ch.
+silvesterfilm.ch.
 silvestergala.ch.
 silvestergruppe.ch.
 silvesterklausen.ch.
@@ -2106765,6 +2107083,7 @@ silviamuggli.ch.
 silviamutter.ch.
 silvianowak-kinesiologie.ch.
 silvianowak.ch.
+silvianueesch.ch.
 silviaoberstcoaching.ch.
 silviaontour.ch.
 silviapache.ch.
@@ -2107225,6 +2107544,7 @@ simatok.ch.
 simatool.ch.
 simatrain.ch.
 simatron.ch.
+simatronic.ch.
 simattu.ch.
 simature.ch.
 simaviation.ch.
@@ -2109560,6 +2109880,7 @@ simpelhosting.ch.
 simpelict.ch.
 simpeligent.ch.
 simpelio.ch.
+simpelit.ch.
 simpella.ch.
 simpelle.ch.
 simpelpack.ch.
@@ -2110558,6 +2110879,7 @@ simplycookit.ch.
 simplycool.ch.
 simplycoopmobile.ch.
 simplycore.ch.
+simplycosas.ch.
 simplycosmetic.ch.
 simplycovered.ch.
 simplycraft.ch.
@@ -2110831,6 +2111153,7 @@ simpplan.ch.
 simpra.ch.
 simprana.ch.
 simprasuite.ch.
+simprec.ch.
 simpro.ch.
 simprom.ch.
 simprove.ch.
@@ -2111365,6 +2111688,7 @@ sinaodermatt.ch.
 sinaolivia.ch.
 sinapedia.ch.
 sinapersenico.ch.
+sinapes.ch.
 sinapic.ch.
 sinapis.ch.
 sinapps.ch.
@@ -2113188,7 +2113512,6 @@ sinsensan.ch.
 sinsero.ch.
 sinsian.ch.
 sinsin.ch.
-sinskins.ch.
 sinsmart.ch.
 sinsmoke.ch.
 sinso.ch.
@@ -2115198,6 +2115521,7 @@ site-pro.ch.
 site-promo.ch.
 site-q.ch.
 site-rencontre-sexe.ch.
+site-rencontre-suisse.ch.
 site-rencontre.ch.
 site-rencontres-gay.ch.
 site-share.ch.
@@ -2115564,7 +2115888,6 @@ sitewage.ch.
 sitewalk.ch.
 sitewallis.ch.
 siteware.ch.
-sitewat.ch.
 sitewatch360.ch.
 sitewave.ch.
 siteway.ch.
@@ -2119095,6 +2119418,7 @@ skiit.ch.
 skijack.ch.
 skijacke.ch.
 skijaun.ch.
+skijobs.ch.
 skijumpgiants.ch.
 skijumpingcoach.ch.
 skijungfrau.ch.
@@ -2119702,6 +2120026,7 @@ skillt.ch.
 skilltainment.ch.
 skillteam.ch.
 skilltec.ch.
+skilltech.ch.
 skilltest.ch.
 skilltofit.ch.
 skilltracker.ch.
@@ -2121512,6 +2121837,7 @@ skola.ch.
 skolan.ch.
 skolapass.ch.
 skolazmaj.ch.
+skoldrak.ch.
 skole.ch.
 skolelinux.ch.
 skolengo.ch.
@@ -2122996,7 +2123322,6 @@ skymedianextlevel.ch.
 skymedien.ch.
 skymedix.ch.
 skymentor.ch.
-skymessage.ch.
 skymeteo.ch.
 skymeter.ch.
 skymetrics.ch.
@@ -2123446,6 +2123771,7 @@ skywalk1000.ch.
 skywalker-ballon.ch.
 skywalker.ch.
 skywalkers.ch.
+skywallner.ch.
 skywan.ch.
 skywane.ch.
 skyward.ch.
@@ -2125599,6 +2125925,8 @@ slowcom.ch.
 slowcomm.ch.
 slowcommunication.ch.
 slowconnection.ch.
+slowcooker.ch.
+slowcooking.ch.
 slowcow.ch.
 slowcubing.ch.
 slowdate.ch.
@@ -2126562,6 +2126890,7 @@ smakai.ch.
 smakaka.ch.
 smake.ch.
 smakids.ch.
+smakko.ch.
 smakolik.ch.
 smakov.ch.
 smakow.ch.
@@ -2130820,6 +2131149,7 @@ smashpadel.ch.
 smashplan.ch.
 smashplaza.ch.
 smashroom.ch.
+smashrush.ch.
 smashserve.ch.
 smashserveconsulting.ch.
 smashsister.ch.
@@ -2131714,6 +2132044,7 @@ smile-of-hope.ch.
 smile-office.ch.
 smile-on.ch.
 smile-orthodontix.ch.
+smile-partners.ch.
 smile-pen.ch.
 smile-pompes.ch.
 smile-pratteln.ch.
@@ -2131753,7 +2132084,6 @@ smile-umzug-365.ch.
 smile-umzug-express.ch.
 smile-umzug.ch.
 smile-umzugsfirma.ch.
-smile-umzugsservice.ch.
 smile-up-proof.ch.
 smile-up.ch.
 smile-verein.ch.
@@ -2132011,6 +2132341,8 @@ smileonline.ch.
 smilepack.ch.
 smilepaint.ch.
 smilepartner.ch.
+smilepartners.ch.
+smilepartnersinternational.ch.
 smilepass.ch.
 smilepath.ch.
 smilepay.ch.
@@ -2132104,7 +2132436,6 @@ smileumzug-express.ch.
 smileumzug.ch.
 smileumzug24.ch.
 smileumzugsfirma.ch.
-smileumzugsservice.ch.
 smileundstyle.ch.
 smileunion.ch.
 smileup.ch.
@@ -2134860,6 +2135191,7 @@ snid.ch.
 sniddy.ch.
 snider.ch.
 snieckus.ch.
+sniederer.ch.
 snieditions.ch.
 snieulettes.ch.
 snif.ch.
@@ -2137185,7 +2137517,6 @@ sochice.ch.
 sochimey.ch.
 sochinn.ch.
 sochl.ch.
-socho.ch.
 sochoc.ch.
 sochou.ch.
 sochs.ch.
@@ -2138966,7 +2139297,6 @@ soesli.ch.
 soespuff.ch.
 soest.ch.
 soet.ch.
-soetwilli.ch.
 soeur-emmanuelle.ch.
 soeur.ch.
 soeuratelier.ch.
@@ -2139107,7 +2139437,6 @@ sofamuscle.ch.
 sofamusic.ch.
 sofamuskel.ch.
 sofanova.ch.
-sofanow.ch.
 sofaonze.ch.
 sofaopenairkino.ch.
 sofaoutlet.ch.
@@ -2139776,6 +2140105,7 @@ softcarehouse.ch.
 softcarrier.ch.
 softcarwash.ch.
 softcash.ch.
+softcat.ch.
 softcenter.ch.
 softcheck.ch.
 softchewy.ch.
@@ -2144902,7 +2145232,6 @@ soledelsud.ch.
 soledemaria.ch.
 soleden.ch.
 soledesign.ch.
-soledor-fitness.ch.
 soledor.ch.
 soledtec.ch.
 soledum.ch.
@@ -2147923,7 +2148252,6 @@ solvioran.ch.
 solviq.ch.
 solvira.ch.
 solviraservice.ch.
-solviro.ch.
 solvirox.ch.
 solvis-coaching.ch.
 solvis.ch.
@@ -2149396,6 +2149724,7 @@ somp-sopk.ch.
 sompex.ch.
 sompfguugger.ch.
 sompiiny.ch.
+sompir.ch.
 sompofoundation.ch.
 sompoirier.ch.
 somposts.ch.
@@ -2149744,7 +2150073,6 @@ sonderfahrzeuge.ch.
 sonderfall.ch.
 sonderformat.ch.
 sonderfoto.ch.
-sondergedanken.ch.
 sondergehaeuse-profi.ch.
 sondergehaeuse-profis.ch.
 sondergehaeuse.ch.
@@ -2151014,7 +2151342,6 @@ sonnenart.ch.
 sonnenaufgang.ch.
 sonnenbad-schoenhalde.ch.
 sonnenbad.ch.
-sonnenbaer.ch.
 sonnenbalkon.ch.
 sonnenbank.ch.
 sonnenbau.ch.
@@ -2154762,6 +2155089,7 @@ sosapprentis.ch.
 sosarec.ch.
 sosarmband.ch.
 sosartenvielfalt.ch.
+sosartisan.ch.
 sosarzt.ch.
 sosashop.ch.
 sosath-fassadenbau.ch.
@@ -2157504,7 +2157832,6 @@ sous-marin-jaune.ch.
 sous-marin.ch.
 sous-marinjaune.ch.
 sous-moron.ch.
-sous-nos-etoiles.ch.
 sous-photografie.ch.
 sous-soul.ch.
 sous-titrage.ch.
@@ -2162817,6 +2163144,7 @@ spcsolar.ch.
 spct.ch.
 spcte.ch.
 spctr.ch.
+spctuning.ch.
 spcv-gkpw.ch.
 spcv.ch.
 spcv2.ch.
@@ -2164933,6 +2165261,7 @@ spenden-afrika.ch.
 spenden-aktion.ch.
 spenden-aus-leidenschaft.ch.
 spenden-boutique.ch.
+spenden-check.ch.
 spenden-grunliberale.ch.
 spenden-info.ch.
 spenden-kompass.ch.
@@ -2164962,6 +2165291,7 @@ spendenbrief-check.ch.
 spendenbrief.ch.
 spendenbuch.ch.
 spendenbuchhaltung.ch.
+spendencheck.ch.
 spendencode.ch.
 spendencompass.ch.
 spendencrm.ch.
@@ -2165882,6 +2166212,7 @@ spf-2028.ch.
 spf-2029.ch.
 spf-academy.ch.
 spf-baselland.ch.
+spf-comitante.ch.
 spf-compleris.ch.
 spf-conseils.ch.
 spf-consulting.ch.
@@ -2167773,6 +2168104,7 @@ spielgruppelinden.ch.
 spielgruppeliri.ch.
 spielgruppeluftibus.ch.
 spielgruppemadiswil.ch.
+spielgruppemagicofiore.ch.
 spielgruppemaienfeld.ch.
 spielgruppemamo.ch.
 spielgruppemastrils.ch.
@@ -2173924,7 +2174256,6 @@ sponpal.ch.
 spons.ch.
 sponser-asia.ch.
 sponser.ch.
-sponserprotein.ch.
 sponsify.ch.
 sponsino.ch.
 sponsio.ch.
@@ -2181091,7 +2181422,6 @@ squal.ch.
 squalan.ch.
 squale.ch.
 squalepictures.ch.
-squalewatches.ch.
 squality.ch.
 squall.ch.
 squalli.ch.
@@ -2181408,7 +2181738,6 @@ squishharmony.ch.
 squishies.ch.
 squishmallows.ch.
 squishopia.ch.
-squishou.ch.
 squishy.ch.
 squishyaxolotl.ch.
 squishybar.ch.
@@ -2184466,6 +2184795,7 @@ st73.ch.
 st8.ch.
 st95.ch.
 sta-ag.ch.
+sta-certflow.ch.
 sta-echallens.ch.
 sta-er-n.ch.
 sta-fin.ch.
@@ -2184981,6 +2185311,7 @@ stadelhofen.ch.
 stadelhofenapotheke.ch.
 stadelhofer.ch.
 stadelhofers.ch.
+stadelin.ch.
 stadelkaese.ch.
 stadelma.ch.
 stadelmaa.ch.
@@ -2187228,6 +2187559,7 @@ staffscore.ch.
 staffsourcing.ch.
 staffsschweiz.ch.
 staffstaff.ch.
+stafftic.ch.
 stafftimes.ch.
 stafftool.ch.
 staffup.ch.
@@ -2189116,6 +2189448,7 @@ stamps24.ch.
 stamps4you.ch.
 stampsbibel.ch.
 stampstudio.ch.
+stampt-creation.ch.
 stampt.ch.
 stamptattoo.ch.
 stampu.ch.
@@ -2191181,6 +2191514,7 @@ starlink-switzerland.ch.
 starlink.ch.
 starlinkcloud.ch.
 starlinkinstallation.ch.
+starlinkinternet.ch.
 starlinkmieten.ch.
 starlinkmobile.ch.
 starlinks.ch.
@@ -2191390,6 +2191724,7 @@ starproject.ch.
 starprotect.ch.
 starpub.ch.
 starpublish.ch.
+starpvm.ch.
 starq.ch.
 starqi.ch.
 starqube.ch.
@@ -2199834,7 +2200169,6 @@ stella-flor.ch.
 stella-flueh.ch.
 stella-gastro.ch.
 stella-hairstyle.ch.
-stella-handwerk.ch.
 stella-haustechnik.ch.
 stella-hotel.ch.
 stella-leone.ch.
@@ -2201083,6 +2201417,7 @@ stepcloud.ch.
 stepcoach.ch.
 stepcoaching.ch.
 stepcom.ch.
+stepcompass.ch.
 stepconsulting.ch.
 stepcraft.ch.
 stepcube.ch.
@@ -2202994,6 +2203329,7 @@ sternflocken.ch.
 sternflug.ch.
 sternfreunde.ch.
 sternfrucht.ch.
+sternfurt.ch.
 sterngarage-plus.ch.
 sterngarage-uzwil.ch.
 sterngarage.ch.
@@ -2216525,6 +2216861,7 @@ streetwork-aargau.ch.
 streetwork-verlag.ch.
 streetwork.ch.
 streetworkbasel.ch.
+streetworkbern.ch.
 streetworker.ch.
 streetworkers.ch.
 streetworkout.ch.
@@ -2218610,7 +2218947,6 @@ strong-hirsch.ch.
 strong-horse.ch.
 strong-kaya.ch.
 strong-magnets.ch.
-strong-mind.ch.
 strong-minds.ch.
 strong-motion.ch.
 strong-performance.ch.
@@ -2220378,7 +2220714,6 @@ studer-haushalt.ch.
 studer-heizungsservice.ch.
 studer-holzbildhauer.ch.
 studer-holzfachmann.ch.
-studer-home.ch.
 studer-hufpflege.ch.
 studer-ict.ch.
 studer-immo.ch.
@@ -2220882,6 +2221217,7 @@ studio-artfizz.ch.
 studio-arve.ch.
 studio-as.ch.
 studio-aschwanden.ch.
+studio-asoko.ch.
 studio-asphalte.ch.
 studio-assemblage.ch.
 studio-associato.ch.
@@ -2221265,6 +2221601,7 @@ studio-louve.ch.
 studio-louve8.ch.
 studio-love.ch.
 studio-lowcost.ch.
+studio-lrx.ch.
 studio-ltd.ch.
 studio-lucerne.ch.
 studio-luluche.ch.
@@ -2223851,6 +2224188,7 @@ studiosigrist.ch.
 studiosihle.ch.
 studiosilk.ch.
 studiosilvestri.ch.
+studiosimona.ch.
 studiosimonberger.ch.
 studiosimsim.ch.
 studiosingh.ch.
@@ -2224475,7 +2224813,6 @@ studymed.ch.
 studymentors.ch.
 studymenu.ch.
 studymonitor.ch.
-studynap.ch.
 studynextai.ch.
 studynity.ch.
 studynow.ch.
@@ -2226240,7 +2226577,6 @@ styleclinic.ch.
 styleclips.ch.
 stylecoach.ch.
 stylecolor.ch.
-stylecommunications.ch.
 styleconnection.ch.
 styleconspiracy.ch.
 styleconsultant.ch.
@@ -2226954,6 +2227290,7 @@ sube22consulting.ch.
 subeco.ch.
 subeez.ch.
 subentrante.ch.
+subentroappartamento.ch.
 subentu.ch.
 subepro.ch.
 suber-rynach.ch.
@@ -2229121,7 +2229458,6 @@ sugarcake.ch.
 sugarcanes.ch.
 sugarcasino.ch.
 sugarcloud.ch.
-sugarclub.ch.
 sugarconnect.ch.
 sugarcraftschool.ch.
 sugarcrm.ch.
@@ -2229335,7 +2229671,6 @@ suhaarschneiderei.ch.
 suhas.ch.
 suhbah.ch.
 suhe.ch.
-suhha.ch.
 suhiboss.ch.
 suhini.ch.
 suhisalzmann.ch.
@@ -2229918,7 +2230253,6 @@ suisse-infos.ch.
 suisse-ing-jahresbericht.ch.
 suisse-ing-stiftung.ch.
 suisse-ing.ch.
-suisse-initiative.ch.
 suisse-innovation.ch.
 suisse-insecte.ch.
 suisse-insekt.ch.
@@ -2233964,7 +2234298,6 @@ sunnechinde.ch.
 sunnechinder.ch.
 sunnechraft.ch.
 sunnedoerfli.ch.
-sunnee.ch.
 sunneegge.ch.
 sunneenergie.ch.
 sunnefaeld.ch.
@@ -2235272,7 +2235605,6 @@ supabetschweiz.ch.
 supach.ch.
 supaclean.ch.
 supacognition.ch.
-supacolour.ch.
 supacrew.ch.
 supad.ch.
 supadub.ch.
@@ -2236626,7 +2236958,6 @@ supernova-sports.ch.
 supernova.ch.
 supernovabrewing.ch.
 supernovaexpress.ch.
-supernovalove.ch.
 supernovameltdown.ch.
 supernovamusic.ch.
 supernovap.ch.
@@ -2237089,6 +2237420,7 @@ supervhs.ch.
 supervif.ch.
 superville.ch.
 supervin.ch.
+supervino.ch.
 supervise-consulting.ch.
 supervise.ch.
 supervised.ch.
@@ -2237749,7 +2238081,6 @@ supportervereinigung-fcegg.ch.
 supportervereinigung.ch.
 supportexperten.ch.
 supportfactory.ch.
-supportflorafauna.ch.
 supportflux.ch.
 supportforchildren.ch.
 supportforlife.ch.
@@ -2241785,6 +2242116,7 @@ suvo-zo.ch.
 suvo-zs.ch.
 suvor.ch.
 suvorox.ch.
+suvra.ch.
 suvre.ch.
 suvretta-architects.ch.
 suvretta-architekten.ch.
@@ -2253093,7 +2253425,6 @@ swiss-protection-services.ch.
 swiss-protection-solutions.ch.
 swiss-protection.ch.
 swiss-protein.ch.
-swiss-proteine.ch.
 swiss-protocore.ch.
 swiss-proton.ch.
 swiss-provider.ch.
@@ -2255781,6 +2256112,7 @@ swissalarm.ch.
 swissalarmanlagen.ch.
 swissalarme.ch.
 swissalb.ch.
+swissalbanian.ch.
 swissalbaniannetwork.ch.
 swissalbmed.ch.
 swissalbs.ch.
@@ -2255968,6 +2256300,7 @@ swissalpsjerky.ch.
 swissalpslovers.ch.
 swissalpslux.ch.
 swissalpsmall.ch.
+swissalpsmustafa.ch.
 swissalpsproperty.ch.
 swissalpsresort.ch.
 swissalpsresorts.ch.
@@ -2256431,6 +2256764,7 @@ swissatwork.ch.
 swissaua.ch.
 swissaubracbeef.ch.
 swissauctio.ch.
+swissauctionbuyer.ch.
 swissauctioneer.ch.
 swissauctioneers.ch.
 swissauctions.ch.
@@ -2256902,7 +2257236,6 @@ swissbcinsights.ch.
 swissbd.ch.
 swissbdb.ch.
 swissbe.ch.
-swissbea.ch.
 swissbeach.ch.
 swissbeachclean.ch.
 swissbeaches.ch.
@@ -2259587,6 +2259920,7 @@ swisscosmeticlab.ch.
 swisscosmeticlabs.ch.
 swisscosmetics.ch.
 swisscosmeticschool.ch.
+swisscosmeticsco.ch.
 swisscosmeticsgva.ch.
 swisscosmeticslab.ch.
 swisscosmeticslabs.ch.
@@ -2260847,6 +2261181,7 @@ swissdos.ch.
 swissdose.ch.
 swissdoska.ch.
 swissdossier.ch.
+swissdossiercheck.ch.
 swissdosto.ch.
 swissdot.ch.
 swissdota.ch.
@@ -2263528,7 +2263863,6 @@ swisshandyman.ch.
 swisshanf-ag.ch.
 swisshanf-production.ch.
 swisshanf.ch.
-swisshangers.ch.
 swisshanggliding.ch.
 swisshans.ch.
 swisshappinesscircle.ch.
@@ -2263885,7 +2264219,6 @@ swissholidayservices.ch.
 swissholidaystars.ch.
 swissholisticbeauty.ch.
 swissholisticconcepts.ch.
-swissholistics.ch.
 swissholm.ch.
 swissholo.ch.
 swissholotropic.ch.
@@ -2269351,7 +2269684,6 @@ swisspokerchips.ch.
 swisspokercircle.ch.
 swisspokerclub.ch.
 swisspokercup.ch.
-swisspokerdealer.ch.
 swisspokerfed.ch.
 swisspokerfestival.ch.
 swisspokerleague.ch.
@@ -2271259,6 +2271591,7 @@ swissschoolofski.ch.
 swissschoolofyoga.ch.
 swissschools.ch.
 swissschop.ch.
+swissschott.ch.
 swissschutz.ch.
 swissscience.ch.
 swissscienceaward.ch.
@@ -2272705,6 +2273038,7 @@ swissting.ch.
 swisstinnitus.ch.
 swisstinte.ch.
 swisstinvest.ch.
+swisstinychalet.ch.
 swisstinyhome.ch.
 swisstip.ch.
 swisstipp.ch.
@@ -2273691,7 +2274025,6 @@ swissvino.ch.
 swissvintage.ch.
 swissvintageplug.ch.
 swissvintageposter.ch.
-swissvintagestudio.ch.
 swissvintagewatch.ch.
 swissvintagewatches.ch.
 swissvintageworld.ch.
@@ -2280259,6 +2280592,7 @@ systemvision.ch.
 systemwaende.ch.
 systemwand.ch.
 systemwandler.ch.
+systemwartung.ch.
 systemwasser.ch.
 systemwat.ch.
 systemwatch.ch.
@@ -2286609,6 +2286943,7 @@ talentboerse.ch.
 talentbooster.ch.
 talentbox.ch.
 talentbridge-consulting.ch.
+talentbridge.ch.
 talentbridgejobs.ch.
 talentcafe.ch.
 talentcall.ch.
@@ -2287476,6 +2287811,7 @@ talo-giudice.ch.
 talo-office.ch.
 talo-plus.ch.
 talo.ch.
+taloa.ch.
 taloc.ch.
 talocasa.ch.
 talogani.ch.
@@ -2287613,6 +2287949,7 @@ talvogne.ch.
 talvolta-quartett.ch.
 talvora.ch.
 talvuniq.ch.
+talwaerts.ch.
 talweg-beratung.ch.
 talweg-bureau.ch.
 talweg.ch.
@@ -2288194,6 +2288531,7 @@ tamia.ch.
 tamianddomi.ch.
 tamianopauli.ch.
 tamiart.ch.
+tamias.ch.
 tamibi-relax.ch.
 tamico.ch.
 tamiero.ch.
@@ -2291663,7 +2292001,6 @@ taos.ch.
 taosana.ch.
 taosdesign.ch.
 taosflow.ch.
-taoss-swiss.ch.
 taoss.ch.
 taostimepieces.ch.
 taoswatches.ch.
@@ -2300188,6 +2300525,7 @@ tcgturniere.ch.
 tcgultimate.ch.
 tcguniverse.ch.
 tcgvault.ch.
+tcgvaultswitzerland.ch.
 tcgverify.ch.
 tcgwat.ch.
 tcgwebdesign.ch.
@@ -2303493,6 +2303831,7 @@ teamaxxeva.ch.
 teamazing.ch.
 teamb.ch.
 teambaba.ch.
+teambaccino.ch.
 teambachi.ch.
 teambackers.ch.
 teambaden.ch.
@@ -2306786,7 +2307125,6 @@ technomad.ch.
 technomag-shop.ch.
 technomag.ch.
 technomagshop.ch.
-technomaks.ch.
 technomancer.ch.
 technomancy.ch.
 technomania.ch.
@@ -2310625,6 +2310963,7 @@ telepiu.ch.
 telepixel.ch.
 telepizza-ebikon.ch.
 telepizza.ch.
+telepizzakebab.ch.
 teleplus.ch.
 telepneumo.ch.
 telepo.ch.
@@ -2311091,6 +2311430,7 @@ tellarius.ch.
 tellart.ch.
 tellastory.ch.
 tellastorygames.ch.
+tellavell.ch.
 tellavita.ch.
 tellawyers.ch.
 tellbank.ch.
@@ -2316757,6 +2317097,7 @@ terres-rouges.ch.
 terres-saintes.ch.
 terres-sauvages.ch.
 terres-vaudoises.ch.
+terres.ch.
 terresa.ch.
 terresacree.ch.
 terresaint.ch.
@@ -2318744,6 +2319085,7 @@ testing-development.ch.
 testing-for-real-now.ch.
 testing-knowhow.ch.
 testing-mail.ch.
+testing-md.ch.
 testing-nh.ch.
 testing-niklashasler.ch.
 testing.ch.
@@ -2319516,6 +2319858,8 @@ teuer-nutzlos-ungerecht.ch.
 teuer.ch.
 teuere-verbote-nein.ch.
 teuerung.ch.
+teuerungsprofil.ch.
+teuerungsradar.ch.
 teuerungswelle.ch.
 teufbach-alpakas-muotathal.ch.
 teufel-audio.ch.
@@ -2329206,7 +2329550,6 @@ thefrenchproject.ch.
 thefrenchstyle.ch.
 thefrenchteacher.ch.
 thefrenchway.ch.
-thefrequency.ch.
 thefrescos.ch.
 thefresh.ch.
 thefreshconnection.ch.
@@ -2329598,6 +2329941,7 @@ thegoodwater.ch.
 thegoodway.ch.
 thegooglestore.ch.
 thegorgeousdog.ch.
+thegospel.ch.
 thegospelcall.ch.
 thegospelshow-sg.ch.
 thegospelshow.ch.
@@ -2330135,7 +2330479,6 @@ thehouse-artoffashion.ch.
 thehouse-neuchatel.ch.
 thehouse.ch.
 thehouseagency.ch.
-thehousebarber.ch.
 thehousecastle.ch.
 thehousecbd.ch.
 thehousecoffee.ch.
@@ -2332534,6 +2332877,7 @@ theosrep.ch.
 theosreparaturen.ch.
 theosrepaturen.ch.
 theosshirts.ch.
+theosswalds.ch.
 theostauffer.ch.
 theosteimer.ch.
 theostich.ch.
@@ -2338654,6 +2338998,7 @@ thinkingabout.ch.
 thinkingbeyonddomains.ch.
 thinkingbeyondtomorrow.ch.
 thinkingbig.ch.
+thinkingcore.ch.
 thinkingdesign.ch.
 thinkingdog.ch.
 thinkingdoor.ch.
@@ -2349156,6 +2349501,7 @@ tildeceramique.ch.
 tildedesign.ch.
 tildeholistique.ch.
 tildex.ch.
+tildok.ch.
 tildoo.ch.
 tildy.ch.
 tile-art-gmbh.ch.
@@ -2350949,6 +2351295,7 @@ timez.ch.
 timezone.ch.
 timezoner.ch.
 timezoo.ch.
+timfederspiel.ch.
 timfibre.ch.
 timfischer.ch.
 timfocus.ch.
@@ -2352469,6 +2352816,7 @@ tinto.ch.
 tintobar.ch.
 tintolino.ch.
 tintometer.ch.
+tintomo.ch.
 tintore.ch.
 tintori.ch.
 tintou.ch.
@@ -2363536,6 +2363884,7 @@ top-fleuriste.ch.
 top-floor.ch.
 top-flop.ch.
 top-florist.ch.
+top-flyer.ch.
 top-forever-aloe.ch.
 top-foto-reportagen.ch.
 top-foto.ch.
@@ -2365022,6 +2365371,7 @@ topfugen-ag.ch.
 topfugenabdichtung.ch.
 topfugentechnik.ch.
 topfuite.ch.
+topfundbeet.ch.
 topfunddeckel.ch.
 topfundpalme.ch.
 topfundpflanze.ch.
@@ -2365196,6 +2365546,7 @@ tophypothek.ch.
 topi.ch.
 topia.ch.
 topiari.ch.
+topiary-art.ch.
 topiary.ch.
 topibschool.ch.
 topibschools.ch.
@@ -2366612,6 +2366963,7 @@ tor-finelyra.ch.
 tor-forum.ch.
 tor-heilberatung.ch.
 tor-info.ch.
+tor-montage.ch.
 tor-mueller.ch.
 tor-pilot.ch.
 tor-profi.ch.
@@ -2370922,6 +2371274,7 @@ tphs.ch.
 tphysio.ch.
 tpi-beratungen.ch.
 tpi-consult.ch.
+tpi-evaluator.ch.
 tpi-immobilier.ch.
 tpi-modellauto.ch.
 tpi-modellautos.ch.
@@ -2371633,7 +2371986,6 @@ trachtendirndlshop.ch.
 trachtendreams.ch.
 trachtenessen.ch.
 trachtenfest2010.ch.
-trachtenfestzuerich.ch.
 trachtenflueelen.ch.
 trachtengeschaeft.ch.
 trachtengruppe-alpnach.ch.
@@ -2375910,6 +2376262,7 @@ transfersvip.ch.
 transferswiss.ch.
 transfersysteme.ch.
 transfert-aeroport-saifi.ch.
+transfert-aeroport.ch.
 transfert-droits-a-batir.ch.
 transfert-dtf.ch.
 transfert-dtfuv.ch.
@@ -2378455,7 +2378808,6 @@ trauerspenden.ch.
 trauerspirale.ch.
 trauerspruch.ch.
 trauerstein.ch.
-trauertelefon.ch.
 trauertexte.ch.
 trauertodundleben.ch.
 trauertraeff.ch.
@@ -2378765,6 +2379117,7 @@ traumapsychotherapie.ch.
 traumarbeit.ch.
 traumarbeitgeber.ch.
 traumarchitektur.ch.
+traumaready.ch.
 traumarecovery.ch.
 traumaregister.ch.
 traumarelease.ch.
@@ -2383416,7 +2383769,6 @@ tresor-ai.ch.
 tresor-bau.ch.
 tresor-brasse-cailloux.ch.
 tresor-burgdorf.ch.
-tresor-de-tolga.ch.
 tresor-e.ch.
 tresor-events.ch.
 tresor-immo.ch.
@@ -2383456,7 +2383808,6 @@ tresorbar.ch.
 tresorbau.ch.
 tresordemiel.ch.
 tresordesvikings.ch.
-tresordetolga.ch.
 tresordhimalaya.ch.
 tresordirekt.ch.
 tresordiscount.ch.
@@ -2390044,6 +2390395,7 @@ trouve-moi.ch.
 trouve-ton-appart.ch.
 trouve-un-job.ch.
 trouve.ch.
+trouveaccessible.ch.
 trouveavocat.ch.
 trouvechaussureatonpied.ch.
 trouvedate.ch.
@@ -2390501,6 +2390853,7 @@ truck-traiteur.ch.
 truck-tuning.ch.
 truck-wash.ch.
 truck-xpert.ch.
+truck.ch.
 truck1-fr.ch.
 truck1.ch.
 truck2ouf.ch.
@@ -2391265,6 +2391618,7 @@ trueswiss.ch.
 trueswissrocks.ch.
 truesynth.ch.
 truet.ch.
+truetag.ch.
 truetalent.ch.
 truetalentpartner.ch.
 truetalentpartners.ch.
@@ -2393301,6 +2393655,7 @@ tschaupapier.ch.
 tschaupe.ch.
 tschaupi.ch.
 tschauschtau.ch.
+tschausepp.ch.
 tschaustau.ch.
 tschaustudio.ch.
 tschauu.ch.
@@ -2395383,7 +2395738,6 @@ tuan.ch.
 tuana-crescentia.ch.
 tuana-group.ch.
 tuana-schweiz.ch.
-tuana.ch.
 tuanafinefood-bubendorf.ch.
 tuanapizza.ch.
 tuani.ch.
@@ -2395630,7 +2395984,6 @@ tucci.ch.
 tuccillo.ch.
 tuccimei.ch.
 tuccinsema.ch.
-tucciorenovations.ch.
 tuccmeister.ch.
 tuce.ch.
 tucguhl.ch.
@@ -2397077,6 +2397430,7 @@ tuning-for-volvo.ch.
 tuning-forum.ch.
 tuning-garage.ch.
 tuning-konfigurator.ch.
+tuning-lizenz.ch.
 tuning-markt.ch.
 tuning-online.ch.
 tuning-outlet.ch.
@@ -2397086,6 +2397440,7 @@ tuning-schmiede.ch.
 tuning-schweiz.ch.
 tuning-shop.ch.
 tuning-shop24.ch.
+tuning-spirit.ch.
 tuning-suisse.ch.
 tuning-svizzera.ch.
 tuning-switzerland.ch.
@@ -2397447,6 +2397802,7 @@ turaco.ch.
 turacofilm.ch.
 turacos.ch.
 turail.ch.
+turais.ch.
 turalija.ch.
 turalon.ch.
 turamaliproject.ch.
@@ -2401142,6 +2401498,7 @@ twilitebea.ch.
 twill.ch.
 twilli.ch.
 twim.ch.
+twimarfi.ch.
 twimly.ch.
 twimm.ch.
 twin-busch.ch.
@@ -2404442,6 +2404799,7 @@ uciworldtour.ch.
 ucj.ch.
 ucjg-vevey.ch.
 ucjg.ch.
+ucju.ch.
 uck.ch.
 uckerlux.ch.
 ucl.ch.
@@ -2410384,7 +2410742,6 @@ umut.ch.
 umutarslan.ch.
 umutoys.ch.
 umuzgai.ch.
-umv-basel.ch.
 umv.ch.
 umverkehr.ch.
 umverpackung.ch.
@@ -2411776,6 +2412133,7 @@ umzugsrabatt.ch.
 umzugsradar.ch.
 umzugsratgeber.ch.
 umzugsrechner.ch.
+umzugsreich.ch.
 umzugsrein.ch.
 umzugsreiniger.ch.
 umzugsreinigung-24.ch.
@@ -2417248,7 +2417606,6 @@ universalcapital.ch.
 universalcar.ch.
 universalcardclub.ch.
 universalcare.ch.
-universalcarwash.ch.
 universalchange.ch.
 universalchannel.ch.
 universalcoin.ch.
@@ -2418617,6 +2418974,7 @@ unsere-worte.ch.
 unsere-zukunft-schweiz.ch.
 unsere-zukunft.ch.
 unsere.ch.
+unsere2rappen.ch.
 unsere3a.ch.
 unsereadresse.ch.
 unsereanfrage.ch.
@@ -2421156,7 +2421514,6 @@ update-gmbh.ch.
 update-lifestyle.ch.
 update-medecine-laboratoire.ch.
 update-nutrition.ch.
-update-protein.ch.
 update-rc-schrauben.ch.
 update-service.ch.
 update.ch.
@@ -2421473,7 +2421830,6 @@ uplow.ch.
 uplusk.ch.
 upluswe.ch.
 uplvl.ch.
-uply.ch.
 upm-kymmene.ch.
 upm.ch.
 upmaas.ch.
@@ -2422212,6 +2422568,7 @@ urabstimmig.ch.
 urabstimmung-online.ch.
 urabstimmung.ch.
 uracockpit.ch.
+uraconsulting.ch.
 uradittri.ch.
 uradix.ch.
 urag.ch.
@@ -2426855,7 +2427212,6 @@ us-cars-mieten.ch.
 us-cars-team.ch.
 us-cars.ch.
 us-carshop.ch.
-us-classic-trucks.ch.
 us-classics.ch.
 us-consult.ch.
 us-consulting.ch.
@@ -2428583,7 +2428939,6 @@ uthalmann-gmbh.ch.
 uthalmann-kaminfeger-gmbh.ch.
 uthalmann-kaminfeger.ch.
 uthalmanngmbh.ch.
-uthara.ch.
 uthavi.ch.
 uthayakumar.ch.
 uthayaselvam.ch.
@@ -2431549,7 +2431904,6 @@ vaimo.ch.
 vain.ch.
 vainard.ch.
 vainaturler.ch.
-vainqueur.ch.
 vainstitute.ch.
 vaintec.ch.
 vaio-center.ch.
@@ -2433077,7 +2433431,6 @@ valentindiezi.ch.
 valentindobler.ch.
 valentindomgjoni.ch.
 valentindora.ch.
-valentine-aligate.ch.
 valentine-cailler.ch.
 valentine-demole.ch.
 valentine-dubus-mezzo.ch.
@@ -2433674,6 +2434027,7 @@ valete.ch.
 valeterna.ch.
 valeth.ch.
 valetis.ch.
+valetmobility.ch.
 valetpark.ch.
 valetparking.ch.
 valetparking4you.ch.
@@ -2434265,6 +2434619,7 @@ valjardin.ch.
 valjean.ch.
 valjet-etter.ch.
 valjetting.ch.
+valjo.ch.
 valjob.ch.
 valjoie.ch.
 valjorat.ch.
@@ -2437867,7 +2438222,6 @@ vaper-shop.ch.
 vaper-ware.ch.
 vaper-world.ch.
 vaper.ch.
-vaperadar.ch.
 vaperechargeable.ch.
 vaperecycler.ch.
 vaperheaven.ch.
@@ -2440190,6 +2440544,7 @@ vaybee.ch.
 vaycard.ch.
 vaycomm.ch.
 vayd.ch.
+vayden.ch.
 vayema.ch.
 vayemo.ch.
 vayen.ch.
@@ -2442620,7 +2442975,6 @@ vegan-plus.ch.
 vegan-powerfood.ch.
 vegan-probieren.ch.
 vegan-protein.ch.
-vegan-proteine.ch.
 vegan-raclette.ch.
 vegan-runner.ch.
 vegan-runners.ch.
@@ -2444427,6 +2444781,7 @@ velo-projekt.ch.
 velo-promo.ch.
 velo-public.ch.
 velo-putzen.ch.
+velo-quietsch.ch.
 velo-ra.ch.
 velo-racer.ch.
 velo-raketen.ch.
@@ -2449956,6 +2450311,7 @@ veredelung.ch.
 veredelungen.ch.
 veredis.ch.
 veredlung.ch.
+veredus.ch.
 verees.ch.
 veregen.ch.
 vereidigte-uebersetzung.ch.
@@ -2451273,6 +2451629,7 @@ verenta.ch.
 verenum.ch.
 vereo.ch.
 vereon.ch.
+vereprobatus.ch.
 vererben.ch.
 vererbung.ch.
 veres.ch.
@@ -2455280,6 +2455637,7 @@ version-demo.ch.
 version-mode.ch.
 version1.ch.
 version3.ch.
+version7.ch.
 versionb.ch.
 versionco.ch.
 versiondart.ch.
@@ -2456915,6 +2457273,7 @@ verymuch.ch.
 verynew.ch.
 verynews.ch.
 verynice.ch.
+verynize.ch.
 veryosteopathie.ch.
 verypay.ch.
 verypersonal.ch.
@@ -2458684,6 +2459043,7 @@ vetsuxess.ch.
 vetsync.ch.
 vetta-os.ch.
 vetta.ch.
+vetta26.ch.
 vettacfo.ch.
 vettai.ch.
 vettas-fs.ch.
@@ -2460754,6 +2461114,7 @@ viaplay.ch.
 viaplus.ch.
 viapontis.ch.
 viaporta.ch.
+viaportal.ch.
 viapos.ch.
 viapositiva.ch.
 viapost.ch.
@@ -2463272,7 +2463633,6 @@ videote.ch.
 videoteam.ch.
 videotec.ch.
 videoteca.ch.
-videotech.ch.
 videotechnik.ch.
 videotechniker.ch.
 videotelefon.ch.
@@ -2463912,6 +2464272,7 @@ viera.ch.
 vierabigbier.ch.
 vieracht.ch.
 vierag.ch.
+vieraugen.ch.
 vieraugenprinzip.ch.
 vierbeiner-erleben.ch.
 vierbeiner.ch.
@@ -2465745,7 +2466106,6 @@ villaadria.ch.
 villaagatha.ch.
 villaallegria.ch.
 villaalma.ch.
-villaamari.ch.
 villaamberg.ch.
 villaamsee.ch.
 villaangelica.ch.
@@ -2467424,6 +2467784,8 @@ vincentamstutz.ch.
 vincentandalessio.ch.
 vincentandrist.ch.
 vincentarlettaz.ch.
+vincentaurel.ch.
+vincentaurelkoch.ch.
 vincentaveni.ch.
 vincentbailly.ch.
 vincentbarbay.ch.
@@ -2467499,6 +2467861,7 @@ vincentjc.ch.
 vincentjost.ch.
 vincentklein.ch.
 vincentkobel.ch.
+vincentkoch.ch.
 vincentkohler.ch.
 vincentkuonen.ch.
 vincentlachmann-business.ch.
@@ -2467903,7 +2468266,6 @@ vinetvivre.ch.
 vinevision.ch.
 vineworld.ch.
 vinex.ch.
-vinexfilms.ch.
 vinexio-atelier.ch.
 vinexio.ch.
 vinexpo.ch.
@@ -2471774,7 +2472136,6 @@ virtualtrunk.ch.
 virtualtrustee.ch.
 virtualuniversity.ch.
 virtualvalley.ch.
-virtualvalue.ch.
 virtualvaults.ch.
 virtualventures.ch.
 virtualvision.ch.
@@ -2472329,6 +2472690,7 @@ visani.ch.
 visanimarco.ch.
 visanne.ch.
 visano.ch.
+visanove.ch.
 visaonline.ch.
 visaostudios.ch.
 visapath.ch.
@@ -2473684,7 +2474046,6 @@ visionophtalmologie.ch.
 visionory.ch.
 visionos.ch.
 visionost.ch.
-visionova.ch.
 visionpage.ch.
 visionparadeplatz.ch.
 visionpartner.ch.
@@ -2475417,6 +2475778,7 @@ visup-prod.ch.
 visup.ch.
 visuparcours.ch.
 visuphi.ch.
+visupic.ch.
 visuq.ch.
 visura-celina.ch.
 visura.ch.
@@ -2475958,7 +2476320,6 @@ vitafunke.ch.
 vitafusion.ch.
 vitafutura.ch.
 vitafy-brands.ch.
-vitafy-protein.ch.
 vitafy.ch.
 vitafybrands.ch.
 vitafynaturals.ch.
@@ -2478218,6 +2478579,7 @@ vitrierurgence-g7.ch.
 vitrierurgencegeneve.ch.
 vitrifrigo.ch.
 vitrify.ch.
+vitrilla.ch.
 vitrimap.ch.
 vitrin.ch.
 vitrina.ch.
@@ -2482380,6 +2482742,7 @@ vocalnight.ch.
 vocalperformance.ch.
 vocalperformanceschool.ch.
 vocalpower.ch.
+vocalpsy.ch.
 vocals-night.ch.
 vocals-online.ch.
 vocalsandsounds.ch.
@@ -2486568,12 +2486931,14 @@ volumentomografie.ch.
 volumentomographie-basel.ch.
 volumentomographie-sg.ch.
 volumentomographie-uster.ch.
+volumentradingacademy.ch.
 volumenvlies.ch.
 volumeria.ch.
 volumeszurich.ch.
 volumetrader.ch.
 volumetrading-ronnieattard.ch.
 volumetrading.ch.
+volumetradingacademy.ch.
 volumetradingronnieattard.ch.
 volumetrix.ch.
 volumia.ch.
@@ -2488909,7 +2489274,6 @@ vorex.ch.
 vorfa-bim.ch.
 vorfa-plast.ch.
 vorfa.ch.
-vorfab.ch.
 vorfabrikation.ch.
 vorfabrizierte-dachelemente.ch.
 vorfahaus.ch.
@@ -2490248,6 +2490612,7 @@ vossenwheelsswitzerland.ch.
 vossenyoga.ch.
 vossestein.ch.
 vossfarming.ch.
+vossgroup.ch.
 vosshelge.ch.
 vossi.ch.
 vossington.ch.
@@ -2495083,6 +2495448,7 @@ vvuri.ch.
 vvv-events.ch.
 vvv-hypnose.ch.
 vvv-i.ch.
+vvv-trading.ch.
 vvv.ch.
 vvver.ch.
 vvvillmergen.ch.
@@ -2495091,6 +2495457,7 @@ vvvisuals.ch.
 vvvm.ch.
 vvvob.ch.
 vvvote.ch.
+vvvtrading.ch.
 vvvv.ch.
 vvvvoyages.ch.
 vvvvventum.ch.
@@ -2495813,6 +2496180,7 @@ vyro-digital.ch.
 vyro-visuals.ch.
 vyro.ch.
 vyrobix.ch.
+vyron-racing.ch.
 vyron.ch.
 vyronsports.ch.
 vyrox.ch.
@@ -2497774,6 +2498142,7 @@ waehrungskurse.ch.
 waehrungsrechner.ch.
 waehrungstourismus.ch.
 waehrungsumrechner.ch.
+waehry.ch.
 waeichbaecher.ch.
 waein.ch.
 waeka.ch.
@@ -2499327,6 +2499696,8 @@ wahlergebnis.ch.
 wahlern.ch.
 wahlfach-rheinhof.ch.
 wahlfach.ch.
+wahlfachdesign.ch.
+wahlfachorganisation.ch.
 wahlfachplanung.ch.
 wahlfamilie.ch.
 wahlfarb.ch.
@@ -2503808,6 +2504179,7 @@ waltidach.ch.
 waltidux.ch.
 waltier.ch.
 waltierengineering.ch.
+waltifeuer.ch.
 waltiga.ch.
 waltigrimm.ch.
 waltigrob.ch.
@@ -2503961,6 +2504333,7 @@ wam-art.ch.
 wam-bringts.ch.
 wam-consulting.ch.
 wam-engineering.ch.
+wam-gafina.ch.
 wam-gmbh.ch.
 wam-ing.ch.
 wam-invest.ch.
@@ -2504246,6 +2504619,7 @@ wandelerhof.ch.
 wandelerstocker.ch.
 wandelfabrik.ch.
 wandelfrau.ch.
+wandelfrei.ch.
 wandelgestalten.ch.
 wandelgroup.ch.
 wandelhalle.ch.
@@ -2504427,6 +2504801,7 @@ wanderfit.ch.
 wanderfitzig.ch.
 wanderfizz.ch.
 wanderflieger.ch.
+wanderflirt.ch.
 wanderfloh.ch.
 wanderflow.ch.
 wanderforum.ch.
@@ -2505170,6 +2505545,7 @@ wangerslandmetzg.ch.
 wanghof.ch.
 wanghong.ch.
 wangji.ch.
+wangkaya88.ch.
 wangkhar.ch.
 wanglen.ch.
 wangler-hr.ch.
@@ -2505662,6 +2506038,7 @@ wardis.ch.
 wardkhouzampiano.ch.
 wardley-mapping.ch.
 wardogs.ch.
+wardolin.ch.
 wardow.ch.
 wardowl.ch.
 wardoyo.ch.
@@ -2506742,6 +2507119,7 @@ wascom.ch.
 wascomconsulting.ch.
 wascosa.ch.
 wascotec.ch.
+wascovi.ch.
 wasd.ch.
 wasda.ch.
 wasdas.ch.
@@ -2509472,7 +2509850,6 @@ watermonster.ch.
 watermoon.ch.
 watermotion.ch.
 watermountain.ch.
-waternest.ch.
 waternymph.ch.
 wateroak.ch.
 waterone.ch.
@@ -2510616,7 +2510993,6 @@ waytechlms.ch.
 wayto.ch.
 waytobee.ch.
 waytobloom.ch.
-waytogo.ch.
 waytogreenit.ch.
 waytogrow.ch.
 waytoinclusivity.ch.
@@ -2512628,6 +2513004,7 @@ wearmantis.ch.
 wearme.ch.
 wearmint.ch.
 wearmocka.ch.
+wearnaia.ch.
 wearnaya.ch.
 wearnimi.ch.
 wearnothing.ch.
@@ -2513521,6 +2513898,7 @@ web-your-business.ch.
 web-zeiterfassung.ch.
 web-zeitschrift.ch.
 web-zeitschriften.ch.
+web-zentralschweiz.ch.
 web-zertifizierung.ch.
 web-zimmer.ch.
 web-zone.ch.
@@ -2513950,6 +2514328,7 @@ webarchives.ch.
 webarchiveswitzerland.ch.
 webarchivschweiz.ch.
 webarea.ch.
+webareal.ch.
 webaria.ch.
 webario.ch.
 webaris.ch.
@@ -2514108,7 +2514487,6 @@ webbild.ch.
 webbilling.ch.
 webbing.ch.
 webbiometrics.ch.
-webbird.ch.
 webbix.ch.
 webbiz.ch.
 webble.ch.
@@ -2517182,6 +2517560,7 @@ webquick.ch.
 webquill.ch.
 webr.ch.
 webra.ch.
+webrabbit.ch.
 webradar.ch.
 webradar24.ch.
 webradio.ch.
@@ -2517574,6 +2517953,7 @@ websens.ch.
 websensation.ch.
 websense.ch.
 websensor.ch.
+webseodesign.ch.
 webseosea.ch.
 webseotec.ch.
 websep.ch.
@@ -2519820,6 +2520200,7 @@ wedoit.ch.
 wedoit4u.ch.
 wedolifting.ch.
 wedolina.ch.
+wedomedia.ch.
 wedomirror.ch.
 wedomovies.ch.
 wedonews.ch.
@@ -2523241,7 +2523622,6 @@ weingart.ch.
 weingarten-olten.ch.
 weingarten-uetikon.ch.
 weingarten.ch.
-weingartenderzukunft.ch.
 weingartenimmobilien.ch.
 weingartenpraxis.ch.
 weingartenstrasse.ch.
@@ -2526436,6 +2526816,7 @@ wellness-company.ch.
 wellness-comparatif.ch.
 wellness-comparazione.ch.
 wellness-concept.ch.
+wellness-connect.ch.
 wellness-cube.ch.
 wellness-dachlissen.ch.
 wellness-day-spa.ch.
@@ -2527068,6 +2527449,7 @@ wellset.ch.
 wellsexness.ch.
 wellsfargo.ch.
 wellshape.ch.
+wellshop.ch.
 wellskiing.ch.
 wellsleep.ch.
 wellsleeper.ch.
@@ -2527717,6 +2528099,7 @@ weltenkompass.ch.
 weltenlehren-digital.ch.
 weltenlehren.ch.
 weltenmann.ch.
+weltenperlen.ch.
 weltenpfleger-pohlenz.ch.
 weltenrad.ch.
 weltenraum.ch.
@@ -2530997,6 +2531380,7 @@ werkmeister-matratzen.ch.
 werkmeister-schlafkultur.ch.
 werkmeister-schlafsysteme.ch.
 werkmeister.ch.
+werkmemo.ch.
 werkmentoring.ch.
 werkmetall.ch.
 werkmit.ch.
@@ -2534307,6 +2534691,7 @@ wetterwebcams.ch.
 wetterwecker.ch.
 wetterweggis.ch.
 wetterwelt.ch.
+wetterwerk.ch.
 wetterwerte.ch.
 wetterwetzikon.ch.
 wetterwichtel.ch.
@@ -2537569,6 +2537954,7 @@ whitney.ch.
 whitneycarrington.ch.
 whitneylaurence.ch.
 whitneymarie.ch.
+whitopus.ch.
 whitsummitcap.ch.
 whittaker.ch.
 whitten.ch.
@@ -2537857,6 +2538243,7 @@ whtspc.ch.
 whtvr.ch.
 whtwo.ch.
 whu.ch.
+whub.ch.
 whuber.ch.
 whugento.ch.
 whundervoll.ch.
@@ -2539895,6 +2540282,7 @@ wiesenhof-oppikon.ch.
 wiesenhof.ch.
 wiesenhofweg.ch.
 wiesenhuepfer.ch.
+wiesenjournal.ch.
 wiesenkaese.ch.
 wiesenkinder.ch.
 wiesenkino.ch.
@@ -2544784,7 +2545172,6 @@ windlin.ch.
 windline.ch.
 windlingastro.ch.
 windlinlaw.ch.
-windlins-pferde.ch.
 windlive.ch.
 windlo.ch.
 windlocator.ch.
@@ -2550585,6 +2550972,7 @@ wirtechor.ch.
 wirtechorbremgarten.ch.
 wirtechorluzern.ch.
 wirtechorzug.ch.
+wirtefachpruefung.ch.
 wirtefachschule.ch.
 wirteilnehmer.ch.
 wirtekurs-bern.ch.
@@ -2552185,6 +2552573,7 @@ wissenstransferzentrum-basel.ch.
 wissenstransferzentrum-zuerich.ch.
 wissenstransferzentrumbasel.ch.
 wissenstransferzentrumzuerich.ch.
+wissenstresor.ch.
 wissensvermittlung.ch.
 wissensvisualisierung.ch.
 wissenswandler.ch.
@@ -2552452,6 +2552841,7 @@ withersswitzerland.ch.
 witheve.ch.
 withfin.ch.
 withfrankl.ch.
+withgaza.ch.
 withgoodcompany.ch.
 withgrace.ch.
 withholdingtax.ch.
@@ -2563053,7 +2563443,6 @@ worldcitytrail.ch.
 worldclass.ch.
 worldclassbeer.ch.
 worldclassgolf.ch.
-worldclasstv.ch.
 worldclassworkplace.ch.
 worldclassworkplaces.ch.
 worldcleaning.ch.
@@ -2564538,7 +2564927,6 @@ wowas.ch.
 wowasin.ch.
 wowaswann.ch.
 wowaswer.ch.
-wowaszuerich.ch.
 wowattitude.ch.
 wowatwork.ch.
 wowaweg.ch.
@@ -2566922,6 +2567310,7 @@ wuest-immo.ch.
 wuest-immobilien.ch.
 wuest-immobilienprojekte.ch.
 wuest-insights.ch.
+wuest-karl.ch.
 wuest-logins.ch.
 wuest-management.ch.
 wuest-metall-technology.ch.
@@ -2571033,6 +2571422,7 @@ x-corp.ch.
 x-country-eigenthal.ch.
 x-country.ch.
 x-cover.ch.
+x-crew.ch.
 x-cube.ch.
 x-cyber.ch.
 x-cycles.ch.
@@ -2572052,7 +2572442,6 @@ xatomic.ch.
 xatrop.ch.
 xattack-schaedlingsbekaempfung.ch.
 xatwork.ch.
-xau.ch.
 xauce.ch.
 xauction.ch.
 xauk.ch.
@@ -2572167,7 +2572556,6 @@ xay.ch.
 xaya.ch.
 xayarallye.ch.
 xaynu.ch.
-xaz.ch.
 xb-42.ch.
 xb-coaching.ch.
 xb-kanaltechnik.ch.
@@ -2572452,7 +2572840,6 @@ xcess.ch.
 xcfly.ch.
 xcg.ch.
 xch.ch.
-xchain.ch.
 xchainflov.ch.
 xchange-360.ch.
 xchange-design.ch.
@@ -2572573,6 +2572960,7 @@ xcr.ch.
 xcraft.ch.
 xcrate.ch.
 xcrettenand.ch.
+xcrew.ch.
 xcrm.ch.
 xcross.ch.
 xcruise.ch.
@@ -2583791,7 +2584179,6 @@ xn--caf-himugug-u8a1d.ch.
 xn--caf-in-dva.ch.
 xn--caf-intermezzo-dkb.ch.
 xn--caf-jolie-d4a.ch.
-xn--caf-l-6ra4a.ch.
 xn--caf-l-dsax.ch.
 xn--caf-luzern-d7a.ch.
 xn--caf-mara-d1a.ch.
@@ -2588204,6 +2588591,7 @@ xn--dwrchi-cua.ch.
 xn--dynamische-abnahmevergtung-k0c.ch.
 xn--dynamische-einspeisevergtung-p7c.ch.
 xn--dynamowiggfisch-9kb.ch.
+xn--dz-xka.ch.
 xn--dzonage-bya.ch.
 xn--e-amtsbro-w9a.ch.
 xn--e-auszge-c6a.ch.
@@ -2588729,6 +2589117,7 @@ xn--eiswrfel-box-glb.ch.
 xn--eiswrfel-discount-52b.ch.
 xn--eiswrfel-service-mzb.ch.
 xn--eiswrfelbereiter-mzb.ch.
+xn--eiswrfelmaschine-mieten-fpc.ch.
 xn--eiswrfelmaschine-mzb.ch.
 xn--eiswrfelmaschinen-52b.ch.
 xn--eiswrfelservice-2vb.ch.
@@ -2589040,6 +2589429,7 @@ xn--empreintemnages-knb.ch.
 xn--empreintes-ergothrapie-r8b.ch.
 xn--emrit-hra.ch.
 xn--ems-genve-63a.ch.
+xn--emsschtz-c6a.ch.
 xn--enbloc-bro-heb.ch.
 xn--enchant-hya.ch.
 xn--enchant-ref-hbb.ch.
@@ -2597307,7 +2597697,6 @@ xn--grnesbndnis-uhbe.ch.
 xn--grneschnauze-elb.ch.
 xn--grneschweiz-uhb.ch.
 xn--grnesdach-r9a.ch.
-xn--grneseele-r9a.ch.
 xn--grnesei-o2a.ch.
 xn--grneseiten-beb.ch.
 xn--grnesgallustal-hsb.ch.
@@ -2597759,6 +2598148,7 @@ xn--gsche-kva.ch.
 xn--gschedate-q9a.ch.
 xn--gschenen24-ecb.ch.
 xn--gschenkldeli-ncb.ch.
+xn--gschftli-3za.ch.
 xn--gschftrennt-o8a.ch.
 xn--gschi-graa.ch.
 xn--gschiirt-6zab.ch.
@@ -2598440,7 +2598830,6 @@ xn--handwrcherei-kcb.ch.
 xn--handwrk-9wa.ch.
 xn--handwrk-liestal-4kb.ch.
 xn--handwrker-z2a.ch.
-xn--handwrkerziimer-4kb.ch.
 xn--handwrkr-4zac.ch.
 xn--handwrksgnuss-ffb.ch.
 xn--handwrmer-z2a.ch.
@@ -2599656,6 +2600045,7 @@ xn--hhenhandwerk-4ib.ch.
 xn--hhenhandwerker-vpb.ch.
 xn--hhenklinik-ecb.ch.
 xn--hhenkurve-07a.ch.
+xn--hhenlinie-07a.ch.
 xn--hhenlinien-ecb.ch.
 xn--hhenluft-n4a.ch.
 xn--hhenmesser-ecb.ch.
@@ -2601050,7 +2601440,6 @@ xn--hrgerte-0-franken-uqb15a.ch.
 xn--hrgerte-9wa1n.ch.
 xn--hrgerte-akustik-4kb51a.ch.
 xn--hrgerte-akustiker-uqb15a.ch.
-xn--hrgerte-batterie-znb33a.ch.
 xn--hrgerte-batterien-am-billigsten-uvc30d.ch.
 xn--hrgerte-berater-4kb51a.ch.
 xn--hrgerte-grossmann-uqb15a.ch.
@@ -2607461,7 +2607850,6 @@ xn--kunststbli-geb.ch.
 xn--kunststck-w9a.ch.
 xn--kunststcke-geb.ch.
 xn--kunststoff-zune-clb.ch.
-xn--kunststoffdbel-qsb.ch.
 xn--kunststoffgehuse-7nb.ch.
 xn--kunststofflsungen-9zb.ch.
 xn--kunststoffschluche-ytb.ch.
@@ -2611882,7 +2612270,6 @@ xn--meine-tglichen-gedanken-17b.ch.
 xn--meine-verhtung-psb.ch.
 xn--meine-vermgensverwaltung-uoc.ch.
 xn--meine-wirbelsule-im-licht-xec.ch.
-xn--meine-zhne-w5a.ch.
 xn--meine4sule-w5a.ch.
 xn--meineaussenkche-bwb.ch.
 xn--meinebettwsche-fib.ch.
@@ -2611916,7 +2612303,6 @@ xn--meinewirbelsuleimlicht-c5b.ch.
 xn--meinewsche-v5a.ch.
 xn--meinezahnbrste-psb.ch.
 xn--meinezauberkrfte-7nb.ch.
-xn--meinezhne-02a.ch.
 xn--meingepck-12a.ch.
 xn--meingeri-3za.ch.
 xn--meingeschft-t8a.ch.
@@ -2614654,7 +2615040,6 @@ xn--naguchuer-02a.ch.
 xn--naguwrchstatt-ffb.ch.
 xn--nahrungs-ergnzung-1qb.ch.
 xn--nahrungsergnzung-5nb.ch.
-xn--nahrungsergnzung-schweiz-0bc.ch.
 xn--nahrungsergnzung24-vtb.ch.
 xn--nahrungsergnzungabo-qwb.ch.
 xn--nahrungsergnzungen-vtb.ch.
@@ -2616981,6 +2617366,7 @@ xn--parfmgroup-deb.ch.
 xn--parfmmuseum-whb.ch.
 xn--parfmprobe-deb.ch.
 xn--parfmproben-whb.ch.
+xn--parfmratgeber24-2vb.ch.
 xn--parfms-6ya.ch.
 xn--parfmsale-t9a.ch.
 xn--parfmshop-t9a.ch.
@@ -2628649,6 +2629035,7 @@ xn--stdele-cua.ch.
 xn--stdeli-4ya.ch.
 xn--stdeli-cua.ch.
 xn--stdelihof-w2a.ch.
+xn--stdelin-6wa.ch.
 xn--stdelipark-r5a.ch.
 xn--stderfahrschule-1kb.ch.
 xn--stdi-1ra.ch.
@@ -2634902,7 +2635289,6 @@ xn--weinbaupfhle-ocb.ch.
 xn--weinberggenve-6gb.ch.
 xn--weine-zrich-zhb.ch.
 xn--weinfachgeschft-dlb.ch.
-xn--weinfhrer-u9a.ch.
 xn--weinflsterer-ilb.ch.
 xn--weinfrhling-yhb.ch.
 xn--weinfrst-b6a.ch.
@@ -2636073,7 +2636459,6 @@ xn--wortwrtlich-vfb.ch.
 xn--wortwrts-4za.ch.
 xn--wottschlmpe-s8a.ch.
 xn--wow-zrich-u9a.ch.
-xn--wowaszrich-feb.ch.
 xn--wowmuseumzrich-psb.ch.
 xn--wowzrich-95a.ch.
 xn--wp-agentur-zrich-uzb.ch.
@@ -2637490,6 +2637875,7 @@ xn--zgelservicezrich-jzbl.ch.
 xn--zgelshop-65a.ch.
 xn--zgelstart-q9a.ch.
 xn--zgeltransport-wob.ch.
+xn--zgeltrio-65a.ch.
 xn--zgelunternehmen-bern-pec.ch.
 xn--zgelunternehmen-info-pec.ch.
 xn--zgelunternehmen-luzern-slc.ch.
@@ -2640677,7 +2641063,6 @@ xsummit.ch.
 xsun.ch.
 xsund-ruum.ch.
 xsund-tanka.ch.
-xsund-zwaeg.ch.
 xsund.ch.
 xsund24.ch.
 xsundfit.ch.
@@ -2643066,6 +2643451,7 @@ yammer.ch.
 yammi-eis.ch.
 yammy-events.ch.
 yammy.ch.
+yamna.ch.
 yamnet.ch.
 yamnord.ch.
 yamnuska.ch.
@@ -2643277,6 +2643663,7 @@ yanicschmid.ch.
 yanicstutz.ch.
 yanido.ch.
 yanig.ch.
+yanik-chassain.ch.
 yanik-howald.ch.
 yanik-kessler.ch.
 yanik-saner.ch.
@@ -2643455,6 +2643842,7 @@ yannh.ch.
 yannhamida.ch.
 yannhunkeler.ch.
 yanni.ch.
+yanniaweddings.ch.
 yannic-reber.ch.
 yannic-wick.ch.
 yannic.ch.
@@ -2645312,6 +2645700,7 @@ yens24.ch.
 yenso.ch.
 yenssushiasiancuisine.ch.
 yentar-bau.ch.
+yentchy.ch.
 yentreve.ch.
 yenus.ch.
 yeo.ch.
@@ -2645995,7 +2646384,6 @@ yhinnen.ch.
 yhinvest.ch.
 yhiqf.ch.
 yhj.ch.
-yhl.ch.
 yhm.ch.
 yhmdev.ch.
 yhncm.ch.
@@ -2646216,7 +2646604,6 @@ yinde-clean.ch.
 yindeclean.ch.
 yindee-thai-massage.ch.
 yindee-thaifood.ch.
-yindeservice.ch.
 yindi.ch.
 yinella.ch.
 yinempowerment.ch.
@@ -2646301,7 +2646688,6 @@ yinyang-pferdeteam.ch.
 yinyang-pharma.ch.
 yinyang-pully.ch.
 yinyang-shop.ch.
-yinyang-tanzstudio.ch.
 yinyang-therapies.ch.
 yinyang-trias.ch.
 yinyang.ch.
@@ -2648567,6 +2648953,7 @@ yogamitzofia.ch.
 yogamma.ch.
 yogamobil.ch.
 yogamoment.ch.
+yogamomente.ch.
 yogamoments.ch.
 yogamond.ch.
 yogamonika.ch.
@@ -2650556,6 +2650943,7 @@ youlivewecare.ch.
 youllsee.ch.
 youlodge.ch.
 youlong.ch.
+youlook-crown.ch.
 youlook-furniture.ch.
 youlook-furnitures.ch.
 youlook.ch.
@@ -2650916,6 +2651304,7 @@ youngstar.ch.
 youngstargames.ch.
 youngstarmanagement.ch.
 youngstars-fussball.ch.
+youngstars-race.ch.
 youngstars.ch.
 youngstarsbasel.ch.
 youngsteracademy.ch.
@@ -2651840,7 +2652229,6 @@ yourfreelance.ch.
 yourfrenchteacher.ch.
 yourfrenchwine.ch.
 yourfriends.ch.
-yourfrog.ch.
 yourfront.ch.
 yourfund.ch.
 yourfuneral.ch.
@@ -2652433,7 +2652821,6 @@ yourswissway.ch.
 yourswitzerland.ch.
 yourswitzerlandelopement.ch.
 yourtable.ch.
-yourtake.ch.
 yourtakeaway.ch.
 yourtalent.ch.
 yourtamoil.ch.
@@ -2653090,7 +2653477,6 @@ ypppag.ch.
 ypptech.ch.
 ypptechtoiture.ch.
 ypr.ch.
-ypra.ch.
 yprotect.ch.
 yps-club.ch.
 yps-swim-academy.ch.
@@ -2656056,6 +2656442,7 @@ zackmade.ch.
 zackmail.ch.
 zackmatt.ch.
 zackmedia.ch.
+zackmeins.ch.
 zackoffice.ch.
 zackonline.ch.
 zackopacko.ch.
@@ -2656603,6 +2656990,9 @@ zahlenkueche.ch.
 zahlenlabor.ch.
 zahlenland.ch.
 zahlenlernen.ch.
+zahlenliebe-eberle.ch.
+zahlenliebe.ch.
+zahlenliebeeberle.ch.
 zahlenlotto.ch.
 zahlenlupe.ch.
 zahlenmacher.ch.
@@ -2664314,6 +2664704,7 @@ zehnle.ch.
 zehnleitsaetze.ch.
 zehnmaldrei.ch.
 zehnplus.ch.
+zehntakt.ch.
 zehntebern.ch.
 zehntel.ch.
 zehnten-massage.ch.
@@ -2666034,6 +2666425,7 @@ zelmag.ch.
 zelmar.ch.
 zelmer.ch.
 zelmio.ch.
+zelmora.ch.
 zelo-epicerie.ch.
 zelo-impact.ch.
 zelo-sa.ch.
@@ -2668855,6 +2669247,7 @@ zerhostudio.ch.
 zeri-nates.ch.
 zeria.ch.
 zeriai.ch.
+zericollection.ch.
 zerii.ch.
 zerilli.ch.
 zerin.ch.
@@ -2669268,6 +2669661,7 @@ zero2sixty.ch.
 zero3.ch.
 zero41.ch.
 zero42.ch.
+zero4werk.ch.
 zero5.ch.
 zero500.ch.
 zero81.ch.
@@ -2672274,6 +2672668,7 @@ zigzagvisuals.ch.
 zigzagzoug.ch.
 zigzagzuri.ch.
 zigzagzurich.ch.
+zigzo.ch.
 zih.ch.
 zihabeaute.ch.
 zihaiguo.ch.
@@ -2679703,6 +2680098,7 @@ zuegeltag.ch.
 zuegelteam.ch.
 zuegelteamschweiz.ch.
 zuegeltipps.ch.
+zuegeltrio.ch.
 zuegelundputz.ch.
 zuegelunternehmen-aargau.ch.
 zuegelunternehmen-basel.ch.
@@ -2680535,6 +2680931,7 @@ zueri-kultur.ch.
 zueri-kurier.ch.
 zueri-lachs.ch.
 zueri-laedt-auf.ch.
+zueri-legaende.ch.
 zueri-leimbach.ch.
 zueri-leu.ch.
 zueri-liebi.ch.
@@ -2682612,6 +2683009,7 @@ zugelfirma-24.ch.
 zugelfirma.ch.
 zugeli.ch.
 zugelmann.ch.
+zugeltrio.ch.
 zugemblem.ch.
 zugenmaier.ch.
 zugentlastung.ch.
@@ -2686308,6 +2686706,7 @@ zurichexperience.ch.
 zurichexpress.ch.
 zuricheyemd.ch.
 zurichfacts.ch.
+zurichfahrschule.ch.
 zurichfamilie.ch.
 zurichfashion.ch.
 zurichfashionday.ch.
@@ -2686743,6 +2687142,7 @@ zurichunited.ch.
 zurichuniversity.ch.
 zurichvalley.ch.
 zurichvaults.ch.
+zurichvegan.ch.
 zurichversicherung.ch.
 zurichversicherungen.ch.
 zurichvibes.ch.
@@ -2687412,6 +2687812,7 @@ zustandsuntersuchungen.ch.
 zustellcheck.ch.
 zustelldienst.ch.
 zusteller.ch.
+zustellinfo.ch.
 zustelljob.ch.
 zustellpartner.ch.
 zustellserver.ch.
